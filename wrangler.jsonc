@@ -12,7 +12,7 @@
     { "binding": "DB", "database_name": "fundament", "database_id": "4a2e4b53-d32e-46d5-9b1b-c2ad4abc664b" }
   ],
   // Cloudflare Access: Team-Name und Audience-Tag (nicht geheim). Ohne beide Werte lehnt /api/state ab.
-  "vars": { "ACCESS_TEAM": "", "ACCESS_AUD": "" },
+  "vars": { "ACCESS_TEAM": "fragrant-lake-0acd", "ACCESS_AUD": "56939d3dab5c1e01831ec337b2bf315171c602585374f9febbc6b971b64e44af" },
   "workers_dev": true,
   "preview_urls": false,
   "observability": { "enabled": true }
