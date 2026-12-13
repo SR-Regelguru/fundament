@@ -1,8 +1,8 @@
 /* Fundament – Service Worker: Netz zuerst, Cache als Rückfall. /api wird nie gecacht. */
-var CACHE = 'fundament-v1';
-var CORE = ['./', 'css/app.css?v=1', 'js/store.js?v=1', 'js/rechner.js?v=1', 'js/app.js?v=1',
-  'data/zahlen.js?v=1', 'data/karten1.js?v=1', 'data/karten2.js?v=1', 'data/karten3.js?v=1',
-  'data/lektionen.js?v=1', 'data/praxis.js?v=1', 'data/wissen.js?v=1', 'manifest.webmanifest',
+var CACHE = 'fundament-v2';
+var CORE = ['./', 'css/app.css?v=2', 'js/store.js?v=2', 'js/rechner.js?v=1', 'js/app.js?v=2',
+  'data/zahlen.js?v=2', 'data/karten1.js?v=1', 'data/karten2.js?v=1', 'data/karten3.js?v=1',
+  'data/lektionen.js?v=1', 'data/praxis.js?v=1', 'data/wissen.js?v=2', 'data/briefing.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {

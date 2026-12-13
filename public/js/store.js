@@ -35,7 +35,8 @@
       glossarEigen: [], // {t, e}
       checks: {},       // checklisten-id -> {item: bool}
       notes: {},        // frei
-      resume: null      // {route, label, ts}
+      resume: null,     // {route, label, ts}
+      briefRead: {}     // Briefing-ID -> ts gelesen
     };
   }
 

@@ -4,7 +4,7 @@
   var S = window.Store, Z = window.F_ZAHLEN, P = window.F_PRAXIS, W = window.F_WISSEN, RE = window.F_RECHNER;
   var view = document.getElementById('view');
   var START_JOB = '2027-01-04';
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
 
   // ---------- Daten ----------
   var CARDS = (window.F_KARTEN || []).map(function (k) { return { id: k[0], l: k[1], lv: k[2], q: k[3], a: k[4], x: k[5], d: k[6] }; });
@@ -29,6 +29,7 @@
   function st() { return S.state; }
   function minsToday() { return Math.floor(((st().time[today()] || 0) + timer.pending) / 60); }
   function back(href, label) { return '<a class="back" href="' + href + '">‹ ' + esc(label) + '</a>'; }
+  function nb(t) { return esc(t).replace(/ (%|€)/g, '\u00a0$1'); }
   function badge(status) { var t = { gilt: 'gilt', beschlossen: 'beschlossen', geplant: 'geplant', prognose: 'Prognose', entwurf: 'Entwurf', vorschlag: 'Vorschlag' }[status] || status; return '<span class="badge b-' + status + '">' + t + '</span>'; }
 
   // ---------- Verzögerte Texteingaben (sicher gespeichert) ----------
@@ -151,6 +152,29 @@
     return n;
   }
 
+  // ---------- Briefing ----------
+  function briefings() {
+    var now = Date.now();
+    return (window.F_BRIEFING || []).filter(function (b) { return !b.ab || Date.parse(b.ab) <= now; })
+      .sort(function (a, b) { return Date.parse(b.ab || 0) - Date.parse(a.ab || 0); });
+  }
+  function briefRead(id) { return !!(st().briefRead || {})[id]; }
+  var THEMA = { 'Rente': '#1f3a5f', 'Pflege': '#2f7d5b', 'Altersvorsorgedepot': '#a8834a', 'Steuer': '#6b4f8a', 'Öffentlicher Dienst': '#2c5282', 'Erbschaftsteuer': '#7a4a2a', 'Württembergische': '#b3412e' };
+  function renderBriefing(id) {
+    var list = briefings(), b = list.filter(function (x) { return x.id === id; })[0];
+    if (!b) { location.hash = '#/wissen/briefing'; return; }
+    if (!briefRead(b.id)) S.change(function (s) { s.briefRead = s.briefRead || {}; s.briefRead[b.id] = Date.now(); });
+    setResume('#/briefing/' + b.id, 'Briefing KW ' + b.kw);
+    var html = back('#/wissen/briefing', 'Alle Briefings') + '<div class="eyebrow">Wochenbriefing · KW ' + b.kw + ' · ' + esc(b.zeitraum) + '</div><h1>' + esc(b.titel) + '</h1><p class="muted2">' + nb(b.intro) + '</p>';
+    html += b.meldungen.map(function (m) {
+      return '<div class="card"><div class="row" style="margin-bottom:4px"><span class="eyebrow grow" style="margin:0;color:' + (THEMA[m.thema] || 'var(--ink3)') + '">' + esc(m.thema) + '</span>' + (m.status && m.status !== 'info' ? badge(m.status) : '') + '</div><h3>' + esc(m.titel) + '</h3><p>' + nb(m.text) + '</p>' +
+        (m.beratung ? '<div class="card tint flat" style="margin:8px 0;padding:10px 12px"><div class="eyebrow">Für die Beratung</div><div>' + nb(m.beratung) + '</div></div>' : '') +
+        (m.quellen && m.quellen.length ? '<div class="note">Quelle: ' + m.quellen.map(function (q) { return '<a href="' + esc(q.u) + '" target="_blank" rel="noopener">' + esc(q.t) + '</a>'; }).join(' · ') + '</div>' : '') + '</div>';
+    }).join('');
+    if (b.zahlen && b.zahlen.length) html += '<div class="card gold"><div class="eyebrow">Vorschläge für den Spickzettel</div>' + b.zahlen.map(function (z) { return '<p><b>' + esc(z.k) + ':</b> ' + nb(z.vorschlag) + (z.grund ? ' <small class="muted">(' + esc(z.grund) + ')</small>' : '') + '</p>'; }).join('') + '<p class="note">Übernommen wird erst nach deiner Bestätigung im Chat.</p></div>';
+    view.innerHTML = html;
+  }
+
   // ---------- Router ----------
   var sess = {};
   function parts() { return (location.hash || '#/heute').replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent); }
@@ -158,7 +182,7 @@
     var p = parts(), tab = p[0] || 'heute';
     document.querySelectorAll('#tabs a').forEach(function (a) {
       var t = a.getAttribute('data-tab');
-      a.classList.toggle('on', t === tab || (t === 'lernen' && (tab === 'lektion' || tab === 'karten' || tab === 'quiz')));
+      a.classList.toggle('on', t === tab || (t === 'lernen' && (tab === 'lektion' || tab === 'karten' || tab === 'quiz')) || (t === 'wissen' && tab === 'briefing'));
     });
     var fn = ROUTES[tab] || ROUTES.heute;
     try { fn(p); } catch (e) { console.error(e); view.innerHTML = '<div class="card"><h2>Hoppla</h2><p>Diese Ansicht konnte nicht geladen werden.</p><p class="note">' + esc(e.message) + '</p><a class="btn" href="#/heute">Zur Startseite</a></div>'; }
@@ -166,6 +190,7 @@
   window.addEventListener('hashchange', function () { flushAll(); closeSheet(); render(); window.scrollTo(0, 0); });
 
   var ROUTES = {};
+  ROUTES.briefing = function (p) { renderBriefing(p[1]); };
 
   // ---------- HEUTE ----------
   function ringSvg(pct) {
@@ -189,6 +214,11 @@
     var les = todaysLesson(), late = lateLessons(), due = dueCards();
     var html = '<div class="eyebrow">' + dateDE(t, true) + '</div><h1>' + gruss + (s.settings.name ? ', ' + esc(s.settings.name) : '') + '</h1><p class="muted2">' + phase + '</p>';
     html += '<div class="card"><div class="hero"><div class="ring" id="ringBox"></div><div class="grow"><div class="row"><div class="grow"><div class="stat">' + streak() + '</div><div class="statl">Tage in Folge</div></div><div class="grow"><div class="stat">' + due.length + '</div><div class="statl">Karten fällig</div></div></div><div class="sp"></div>' + weekBars() + '</div></div></div>';
+    var bl = briefings();
+    if (bl.length) {
+      var nb = bl[0], unread = !briefRead(nb.id);
+      html += '<a class="card ' + (unread ? 'gold' : 'flat') + '" style="display:block;text-decoration:none;color:inherit" href="#/briefing/' + nb.id + '"><div class="eyebrow">' + (unread ? '● Neu · ' : '') + 'Wochenbriefing KW ' + nb.kw + ' · ca. 5 Min.</div><b>' + esc(nb.titel) + '</b></a>';
+    }
     if (s.resume && s.resume.route && ('#' + parts().join('/')) !== s.resume.route && (Date.now() - s.resume.ts) < 3 * 864e5) {
       html += '<a class="card tint" style="display:block;text-decoration:none;color:inherit" href="' + esc(s.resume.route) + '"><div class="eyebrow">Weiter, wo du warst</div><b>' + esc(s.resume.label) + '</b></a>';
     }
@@ -622,7 +652,7 @@
       view.innerHTML = back('#/wissen/rechner', 'Rechner') + '<div id="rc"></div>';
       RE.render(p[2], view.querySelector('#rc')); return;
     }
-    var html = '<h1>Wissen</h1><div class="seg" style="margin-bottom:12px">' + [['zahlen', 'Zahlen'], ['rechner', 'Rechner'], ['glossar', 'Glossar'], ['radar', 'Radar'], ['quellen', 'Quellen']].map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>';
+    var html = '<h1>Wissen</h1><div class="seg" style="margin-bottom:12px">' + [['zahlen', 'Zahlen'], ['briefing', 'Briefing'], ['rechner', 'Rechner'], ['glossar', 'Glossar'], ['radar', 'Radar'], ['quellen', 'Quellen']].map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>';
     if (tab === 'zahlen') {
       html += '<p class="muted2">Spickzettel Zahlen 2027 · Stand ' + esc(Z.stand) + '. Jede Zahl mit Status und Quelle.</p><p class="note">' + ['gilt', 'beschlossen', 'geplant', 'prognose'].map(badge).join(' ') + '</p>';
       Z.gruppen.forEach(function (g, gi) {
@@ -631,6 +661,9 @@
           return '<div class="zahl"><div class="k">' + esc(w.k) + ' ' + badge(w.status) + '</div><div class="v">' + esc(w.v) + '</div>' + (w.alt ? '<div class="alt">' + esc(w.alt) + '</div>' : '') + (q ? '<div class="alt">Quelle: <a href="' + esc(q.u) + '" target="_blank" rel="noopener">' + esc(q.t) + '</a></div>' : '') + '</div>';
         }).join('') + '</div></details>';
       });
+    } else if (tab === 'briefing') {
+      var bl2 = briefings();
+      html += '<p class="muted2">Jeden Montag ab 6 Uhr: die Woche in Vorsorge, Absicherung und Steuern – ca. 5 Minuten.</p>' + (bl2.length ? '<div class="card">' + bl2.map(function (b) { var u = !briefRead(b.id); return '<a class="item" href="#/briefing/' + b.id + '"><span class="num ' + (u ? 'today' : 'done') + '">' + b.kw + '</span><span class="grow"><span class="t">' + esc(b.titel) + '</span><br><span class="s">KW ' + b.kw + ' · ' + esc(b.zeitraum) + (u ? ' · neu' : '') + '</span></span><span class="chev">›</span></a>'; }).join('') + '</div>' : '<div class="empty">Das erste Briefing erscheint am Montag um 6 Uhr.</div>');
     } else if (tab === 'rechner') {
       html += '<p class="muted2">Für Gespräche und zum Verstehen. Alle Rechner sind Näherungen.</p><div class="card">' + RE.list.map(function (r) { return '<a class="item" href="#/wissen/rechner/' + r.id + '"><span class="grow"><span class="t">' + esc(r.titel) + '</span><br><span class="s">' + esc(r.sub) + '</span></span><span class="chev">›</span></a>'; }).join('') + '</div>';
     } else if (tab === 'glossar') {

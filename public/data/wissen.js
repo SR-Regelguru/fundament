@@ -69,8 +69,8 @@ radar: [
  { titel:'Rechengrößen 2027', status:'beschlossen', datum:'01.01.2027', text:'Neue BBG, JAEG und Bezugsgröße durch Verordnung festgelegt.' },
  { titel:'Mütterrente III', status:'beschlossen', datum:'2027 / Auszahlung 2028', text:'Zusätzlicher halber Entgeltpunkt je vor 1992 geborenem Kind.' },
  { titel:'Pflegereform (PNOG): PV-Beitrag und Pflegegrad-Schwellen', status:'entwurf', datum:'Bundesrat 18.12.2026', text:'Bundestag hat am 11.12.2026 zugestimmt; Bundesrat steht noch aus. Beitrag 3,6 % / 4,5 % kinderlos geplant ab 2027.' },
- { titel:'Einkommensteuer 2027 (Grundfreibetrag, Kindergeld)', status:'entwurf', datum:'Bundesrat 18.12.2026', text:'Grundfreibetrag 12.564 €, Kindergeld 267 €, Kinderfreibetrag 7.128 € geplant – noch nicht abschließend beschlossen.' },
- { titel:'Rentenreform nach der Rentenkommission', status:'vorschlag', datum:'Kabinett 2027', text:'Referentenentwurf vom 27.11.2026; Kabinettsbeschluss ins neue Jahr verschoben. Inhalte (u. a. Altersgrenze, Nachhaltigkeit) noch offen.' },
+ { titel:'Einkommensteuer 2027 (Grundfreibetrag, Kindergeld)', status:'entwurf', datum:'Gesetzgebung läuft', text:'Geplant: Grundfreibetrag 12.564 €, Kindergeld 267 €, Kinderfreibeträge insgesamt 10.056 € je Kind (inkl. Betreuungsfreibetrag) – noch nicht abschließend beschlossen.' },
+ { titel:'Rentenreform nach der Alterssicherungskommission', status:'vorschlag', datum:'Kabinett 2027', text:'Referentenentwurf vom 27.11.2026 (u. a. höhere Abschläge bei Frührente nach 35 Jahren, langsam steigende Altersgrenze). Kabinettsbeschluss ins neue Jahr verschoben – nur als Gesamtpaket mit Kapitalrente (geplanter Start 01.01.2028).' },
  { titel:'Erbschaftsteuer vor dem Bundesverfassungsgericht', status:'vorschlag', datum:'Urteil offen', text:'Mündliche Verhandlung am 13.10.2026 (1 BvR 804/22). Mögliche Folgen für Betriebsvermögen und Bewertung; Freibeträge seit 2009 unverändert.' },
  { titel:'bAV: Förderbetrag § 100 EStG', status:'beschlossen', datum:'ab 2027', text:'Betriebsrentenstärkungsgesetz II: AG-Beitrag bis 1.200 €, Förderbetrag bis 360 €. Einkommensgrenze in Quellen widersprüchlich – im Gesetzestext prüfen.' }
 ],

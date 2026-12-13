@@ -68,6 +68,7 @@ window.F_ZAHLEN = {
     {
       titel: 'Öffentlicher Dienst (Bayern)',
       werte: [
+        { k: 'Anpassung Besoldung und Versorgung Bayern', v: '+2,82 % ab 01.10.2026 · +2,0 % ab 01.09.2027 · +1,0 % ab 01.01.2028', alt: 'Gesetz zur Anpassung der Bezüge 2026/2027/2028 vom 09.11.2026; Versorgungsbezüge steigen entsprechend', status: 'beschlossen', q: 'baybez' },
         { k: 'Ruhegehaltssatz je Dienstjahr', v: '1,79375 %', alt: 'Art. 26 BayBeamtVG', status: 'gilt', q: 'bay' },
         { k: 'Höchstruhegehaltssatz', v: '71,75 % (nach 40 Jahren)', alt: 'Mindestversorgung 35 %', status: 'gilt', q: 'bay' },
         { k: 'Versorgungsabschlag', v: '3,6 % je Jahr vorzeitig, max. 10,8 %', alt: 'dauerhaft', status: 'gilt', q: 'bay' },
@@ -116,6 +117,7 @@ window.F_ZAHLEN = {
     mlv: { t: 'Fünfte Mindestlohnanpassungsverordnung / § 8 SGB IV', u: 'https://www.gesetze-im-internet.de/sgb_4/__8.html' },
     sgb5: { t: '§§ 47, 48 SGB V', u: 'https://www.gesetze-im-internet.de/sgb_5/' },
     sgb6: { t: '§ 253a SGB VI', u: 'https://www.gesetze-im-internet.de/sgb_6/__253a.html' },
-    gewo: { t: '§ 34d Abs. 9 GewO', u: 'https://www.gesetze-im-internet.de/gewo/__34d.html' }
+    gewo: { t: '§ 34d Abs. 9 GewO', u: 'https://www.gesetze-im-internet.de/gewo/__34d.html' },
+    baybez: { t: 'GVBl. Bayern 2026 S. 642 – Anpassung der Bezüge 2026/2027/2028', u: 'https://www.verkuendung-bayern.de/gvbl/2026-642/' }
   }
 };

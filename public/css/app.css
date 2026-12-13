@@ -123,8 +123,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--navy-soft);borde
 .chk{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .chk:last-child{border-bottom:0}
 .chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
-.seg{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:11px;padding:3px;gap:3px}
-.seg button{flex:1;border:0;background:transparent;border-radius:8px;padding:7px 6px;font-size:.84rem;font-weight:600;color:var(--ink2);cursor:pointer}
+.seg{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:1 0 auto;white-space:nowrap;border:0;background:transparent;border-radius:8px;padding:7px 7px;font-size:.8rem;font-weight:600;color:var(--ink2);cursor:pointer}
 .seg button.on{background:var(--surface);color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 
 /* Tabellen */
