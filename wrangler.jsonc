@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fundament",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "fundament", "database_id": "4a2e4b53-d32e-46d5-9b1b-c2ad4abc664b" }
+  ],
+  // Cloudflare Access: Team-Name und Audience-Tag (nicht geheim). Ohne beide Werte lehnt /api/state ab.
+  "vars": { "ACCESS_TEAM": "", "ACCESS_AUD": "" },
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+}

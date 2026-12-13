@@ -1,4 +1,4 @@
-// Cloudflare Pages Function: /api/state
+// Fundament – Cloud-Speicher: GET/PUT /api/state
 // Speichert den Lernstand von Fundament in D1 (Binding-Name: DB).
 // Zugriff nur hinter Cloudflare Access: Das signierte Access-Token (JWT) wird geprüft.
 // ALLOW_NO_AUTH = "1" schaltet die Prüfung ab – nur für lokale Tests, niemals in Produktion.
@@ -65,16 +65,15 @@ async function userOf(request, env) {
     if (!token) return null;
     try { return await verifyAccessJwt(token, env); } catch (e) { return null; }
   }
-  // Rückfall ohne JWT-Prüfung (nur solange ACCESS_TEAM/ACCESS_AUD noch nicht gesetzt sind)
-  const email = request.headers.get('Cf-Access-Authenticated-User-Email');
-  return email ? email.toLowerCase() : null;
+  // Ohne konfigurierte Access-Prüfung wird jeder Zugriff abgelehnt.
+  return null;
 }
 
 export async function onRequest(context) {
   const { request, env } = context;
   if (!env.DB) return json({ error: 'Datenbank nicht verbunden (D1-Binding "DB" fehlt).' }, 500);
   const user = await userOf(request, env);
-  if (!user) return json({ error: 'Nicht angemeldet. Cloudflare Access ist nicht aktiv.' }, 401);
+  if (!user) return json({ error: env.ACCESS_TEAM && env.ACCESS_AUD ? 'Nicht angemeldet.' : 'Cloud-Speicher noch nicht freigeschaltet (Cloudflare Access fehlt).' }, 401);
 
   try {
     await ensureSchema(env.DB);
