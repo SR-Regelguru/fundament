@@ -42,7 +42,7 @@ window.F_FACH[22] = {
     { t: 'Bancassurance: warum Banken Versicherungen vermitteln', h: `
 <p>Banken haben, was Versicherer suchen: Kundenkontakt, Vertrauen und Einblick in die Finanzsituation. Versicherer haben, was Banken brauchen: Produkte zur Absicherung und Altersvorsorge, Spezialwissen und zusätzliche Erträge. Diese Zusammenarbeit heißt <strong>Bancassurance</strong> oder Allfinanz.</p>
 <p>Für die Bank zählen drei Ziele: Provisionserträge, Kundenbindung (Kunden mit mehreren Produkten wechseln seltener) und Risikominderung (ein abgesicherter Kreditkunde ist ein besserer Kreditkunde).</p>` },
-    { t: 'Deine Rolle als Direktionsbeauftragter', h: `
+    { t: 'Deine Rolle als Direktionsbeauftragte', h: `
 <ul><li><strong>Betreuung:</strong> feste Ansprechperson für Vorstand, Bereichsleitung und Berater der Partnerbank.</li>
 <li><strong>Qualifizierung:</strong> Schulungen, Kurzimpulse, Produkteinführungen.</li>
 <li><strong>Gesprächsbegleitung:</strong> gemeinsam mit Beratern beim Kunden, vor allem bei komplexen Themen.</li>

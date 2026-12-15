@@ -3,7 +3,7 @@
 Diese Datei beschreibt, wie das wöchentliche Briefing erstellt wird. Sie ist die verbindliche Vorlage für die geplante Aufgabe.
 
 ## Zielgruppe und Zweck
-Der Nutzer der App bereitet sich auf die Stelle als Direktionsbeauftragter der Württembergischen im Bankenvertrieb vor (Partnerbank BBBank, Region Bayern, Start 04.01.2027). Das Briefing zeigt jeden Montag ab 6 Uhr, was sich in der Vorwoche bei Vorsorge und Personenabsicherung getan hat und was das für die Beratung heißt.
+Die Nutzerin der App bereitet sich auf die Stelle als Direktionsbeauftragte der Württembergischen im Bankenvertrieb vor (Partnerbank BBBank, Region Bayern, Start 04.01.2027). Das Briefing zeigt jeden Montag ab 6 Uhr, was sich in der Vorwoche bei Vorsorge und Personenabsicherung getan hat und was das für die Beratung heißt.
 
 ## Umfang
 - 5 bis 8 Meldungen, zusammen etwa 5 Minuten Lesezeit.

@@ -83,7 +83,7 @@ Zum Vergleich die Standardrente mit 45 Punkten: 45 × 42,52 € = 1.913,40 €. 
 <li><strong>Kaufkraft:</strong> Die Rente steigt mit den Löhnen, aber 1.600 € heute sind in 25 Jahren weniger wert. Hochrechnungen immer in heutiger Kaufkraft erklären.</li>
 </ul>` },
     { t: 'Praxisbezug BBBank', h: `
-<p>Die Renteninformation ist der beste Gesprächsöffner, weil jeder Kunde ab 27 sie jährlich bekommt. Ein Bankberater kann fragen: „Haben Sie Ihre letzte Renteninformation griffbereit? Dann schauen wir in fünf Minuten, was netto übrig bleibt.“ Für dich als Direktionsbeauftragter ist wichtig, dass der Berater die drei Zahlen darin lesen kann: bisher erreichte Rente, Hochrechnung bis zur Regelaltersgrenze und Rente bei voller Erwerbsminderung.</p>` }
+<p>Die Renteninformation ist der beste Gesprächsöffner, weil jeder Kunde ab 27 sie jährlich bekommt. Ein Bankberater kann fragen: „Haben Sie Ihre letzte Renteninformation griffbereit? Dann schauen wir in fünf Minuten, was netto übrig bleibt.“ Für dich als Direktionsbeauftragte ist wichtig, dass der Berater die drei Zahlen darin lesen kann: bisher erreichte Rente, Hochrechnung bis zur Regelaltersgrenze und Rente bei voller Erwerbsminderung.</p>` }
   ],
   lt: { text: 'Die Rentenformel steht in {0}. Der Rentenartfaktor der großen Witwenrente beträgt {1}. Der aktuelle Rentenwert liegt seit 01.07.2026 bei {2}. Für ein ab 1992 geborenes Kind gibt es rund {3} Entgeltpunkte. Die Haltelinie sichert ein Rentenniveau von {4} bis 2031. Die Standardrente beruht auf {5} Entgeltpunkten.',
     g: [['§ 64 SGB VI', '§ 35 SGB VI', '§ 22 EStG'], ['0,55', '0,6', '0,25'], ['42,52 €', '40,79 €', '39,32 €'], ['3', '1', '2,5'], ['48 %', '43 %', '53 %'], ['45', '40', '35']] },
