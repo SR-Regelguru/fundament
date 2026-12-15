@@ -174,7 +174,7 @@ window.F_FACH[25] = {
 <li><strong>Visualisieren:</strong> Lücke aufzeichnen, Zahlen zeigen statt erzählen.</li>
 <li><strong>Abschlussfrage:</strong> „Sollen wir das so umsetzen?“ – eine Entscheidung braucht eine Frage.</li></ul>` },
     { t: 'Rollenverteilung in der Begleitung', h: `
-<p>In einer Begleitung führt der Bankberater, du ergänzt. Bewährt hat sich eine klare Absprache: Der Berater eröffnet und stellt dich mit dem Nutzen für den Kunden vor, übernimmt die Bedarfsanalyse und übergibt dir an einem verabredeten Punkt (z. B. „Herr Amoro rechnet Ihnen das kurz durch“). Am Ende führt der Berater zum Abschluss und vereinbart den nächsten Schritt.</p>
+<p>In einer Begleitung führt der Bankberater, du ergänzt. Bewährt hat sich eine klare Absprache: Der Berater eröffnet und stellt dich mit dem Nutzen für den Kunden vor, übernimmt die Bedarfsanalyse und übergibt dir an einem verabredeten Punkt (z. B. „Unser Vorsorgespezialist rechnet Ihnen das kurz durch“). Am Ende führt der Berater zum Abschluss und vereinbart den nächsten Schritt.</p>
 <p>So bleibt der Kunde beim Berater, und der Berater lernt bei jeder Begleitung etwas dazu.</p>` },
     { t: 'Feedback nach der Begleitung', h: `
 <p>Kurzes, konkretes Feedback direkt nach dem Termin wirkt am stärksten. Ein bewährtes Schema ist Situation → Verhalten → Wirkung → nach vorn. Ein Lob und ein Entwicklungspunkt reichen. Danach Aufgaben verteilen: Wer schickt Unterlagen, wer stellt den Antrag, wann ist der Folgetermin?</p>` },

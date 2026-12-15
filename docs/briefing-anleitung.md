@@ -3,7 +3,7 @@
 Diese Datei beschreibt, wie das wöchentliche Briefing erstellt wird. Sie ist die verbindliche Vorlage für die geplante Aufgabe.
 
 ## Zielgruppe und Zweck
-Vini bereitet sich auf die Stelle als Direktionsbeauftragter der Württembergischen im Bankenvertrieb vor (Partnerbank BBBank, Region Bayern, Start 04.01.2027). Das Briefing zeigt jeden Montag ab 6 Uhr, was sich in der Vorwoche bei Vorsorge und Personenabsicherung getan hat und was das für die Beratung heißt.
+Der Nutzer der App bereitet sich auf die Stelle als Direktionsbeauftragter der Württembergischen im Bankenvertrieb vor (Partnerbank BBBank, Region Bayern, Start 04.01.2027). Das Briefing zeigt jeden Montag ab 6 Uhr, was sich in der Vorwoche bei Vorsorge und Personenabsicherung getan hat und was das für die Beratung heißt.
 
 ## Umfang
 - 5 bis 8 Meldungen, zusammen etwa 5 Minuten Lesezeit.
@@ -20,11 +20,11 @@ Keine Firmen- oder Gewerbekundenthemen, keine Sachversicherungen.
 - Unsicheres ausdrücklich als unsicher kennzeichnen. Lieber eine Meldung weglassen als raten.
 - Alle Texte in eigenen Worten, keine Zitate über wenige Wörter hinaus, keine Absätze aus Artikeln übernehmen.
 - Keine Kunden- oder internen Unternehmensdaten.
-- Rechengrößen in `public/data/zahlen.js` NICHT ändern. Änderungsbedarf nur als Eintrag in `zahlen` (Vorschlag) aufnehmen – Vini bestätigt im Chat.
+- Rechengrößen in `public/data/zahlen.js` NICHT ändern. Änderungsbedarf nur als Eintrag in `zahlen` (Vorschlag) aufnehmen – Bestätigung erfolgt im Chat.
 
 ## Technisch
 - Neue Ausgabe als ERSTES Element in `window.F_BRIEFING` in `public/data/briefing.js` einfügen (ältere bleiben, maximal 26 Ausgaben behalten).
 - Felder: `id` (`JJJJ-KWnn`, ISO-Kalenderwoche des Montags), `kw`, `jahr`, `ab` (Montag 06:00 Europe/Berlin als ISO mit Offset, z. B. `2026-12-21T06:00:00+01:00`), `zeitraum` (Montag–Sonntag der Vorwoche), `titel` (kurz, max. ca. 60 Zeichen), `intro` (1–2 Sätze), `meldungen[]` mit `thema`, `status`, `titel`, `text`, `beratung`, `quellen[]` (`t`, `u`), optional `zahlen[]` mit `k`, `vorschlag`, `grund`.
 - Gültige Themen für die Farbmarkierung: Rente, Pflege, Altersvorsorgedepot, Steuer, Öffentlicher Dienst, Erbschaftsteuer, Württembergische (andere sind erlaubt, erscheinen grau).
 - Prüfen: `node --check public/data/briefing.js` und `node -e "global.window={};require('./public/data/briefing.js');console.log(window.F_BRIEFING[0].id)"`.
-- Commit-Nachricht: `Briefing KW nn`. Push auf `main` – Cloudflare veröffentlicht automatisch.
+- Commit-Nachricht: `Briefing KW nn`, Autor `Fundament <fundament@users.noreply.github.com>` (keine persönlichen Daten). Push auf `main` – Cloudflare veröffentlicht automatisch.
