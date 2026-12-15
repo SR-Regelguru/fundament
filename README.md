@@ -17,6 +17,8 @@ Cloudflare Worker mit D1. Zugriff nur über Cloudflare Access (E-Mail-Code).
 | `public/data/zahlen.js` | **Alle Rechengrößen mit Status und Quelle – jährliches Update nur hier** |
 | `public/data/karten*.js` | Karteikarten `[id, lektion, stufe, frage, antwort, erklärung, [3 falsche]]` |
 | `public/data/lektionen.js` | 30 Lektionen (Vorbereitung 14.12.–03.01., Einarbeitung ab 04.01.) |
+| `public/data/fach1–6.js` | Fachtexte je Lektion (Abschnitte, Lückentext, Fallstudie, Quellen) und Karten der Stufe 3 |
+| `public/data/fachx1–6.js` | Vertiefungen und häufige Kundenfragen je Lektion |
 | `public/data/praxis.js`, `public/data/wissen.js` | Einwände, Kurzschulungen, Anlass-Matrix, Glossar, Radar |
 | `worker/index.js`, `worker/api.js` | Worker: `/api/state` (D1-Binding `DB`), sonst statische Dateien |
 | `wrangler.jsonc` | Worker-Konfiguration (Assets, D1, Access-Variablen) |

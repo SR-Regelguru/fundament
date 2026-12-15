@@ -4,7 +4,7 @@
   var S = window.Store, Z = window.F_ZAHLEN, P = window.F_PRAXIS, W = window.F_WISSEN, RE = window.F_RECHNER;
   var view = document.getElementById('view');
   var START_JOB = '2027-01-04';
-  var VERSION = '1.1.0';
+  var VERSION = '1.2.0';
 
   // ---------- Daten ----------
   var CARDS = (window.F_KARTEN || []).map(function (k) { return { id: k[0], l: k[1], lv: k[2], q: k[3], a: k[4], x: k[5], d: k[6] }; });
@@ -182,7 +182,7 @@
     var p = parts(), tab = p[0] || 'heute';
     document.querySelectorAll('#tabs a').forEach(function (a) {
       var t = a.getAttribute('data-tab');
-      a.classList.toggle('on', t === tab || (t === 'lernen' && (tab === 'lektion' || tab === 'karten' || tab === 'quiz')) || (t === 'wissen' && tab === 'briefing'));
+      a.classList.toggle('on', t === tab || (t === 'lernen' && (tab === 'lektion' || tab === 'karten' || tab === 'quiz')) || (t === 'wissen' && (tab === 'briefing' || tab === 'bibliothek')));
     });
     var fn = ROUTES[tab] || ROUTES.heute;
     try { fn(p); } catch (e) { console.error(e); view.innerHTML = '<div class="card"><h2>Hoppla</h2><p>Diese Ansicht konnte nicht geladen werden.</p><p class="note">' + esc(e.message) + '</p><a class="btn" href="#/heute">Zur Startseite</a></div>'; }
@@ -191,6 +191,20 @@
 
   var ROUTES = {};
   ROUTES.briefing = function (p) { renderBriefing(p[1]); };
+  ROUTES.bibliothek = function (p) {
+    var nr = +p[1], l = LESN[nr], f = FACH[nr]; if (!l || !f) { location.hash = '#/wissen/bibliothek'; return; }
+    var q = (p[2] || '').toLowerCase();
+    setResume('#/bibliothek/' + nr, 'Bibliothek: ' + l.titel);
+    var html = back('#/wissen/bibliothek', 'Bibliothek') + '<div class="eyebrow">' + esc(l.modul) + ' · Lektion ' + nr + ' · ca. ' + fachMin(nr) + ' Min.</div><h1>' + esc(l.titel) + '</h1>';
+    html += fachTeile(nr).map(function (t) {
+      var hit = q && (t.t + ' ' + t.h.replace(/<[^>]+>/g, ' ')).toLowerCase().indexOf(q) >= 0;
+      return '<details class="fach"' + (hit || !q ? '' : '') + (hit ? ' open' : '') + '><summary>' + esc(t.t) + '</summary><div class="inner fachtext">' + t.h + '</div></details>';
+    }).join('');
+    html += '<div class="card gold"><div class="eyebrow">Fallstudie</div><h3>' + esc(f.fall.t) + '</h3>' + f.fall.s + '<details class="fach"><summary>Musterlösung anzeigen</summary><div class="inner fachtext">' + f.fall.l + '</div></details></div>';
+    if (f.quellen && f.quellen.length) html += '<div class="card flat"><div class="eyebrow">Quellen</div>' + f.quellen.map(function (qq) { return '<div class="note"><a href="' + esc(qq[1]) + '" target="_blank" rel="noopener">' + esc(qq[0]) + '</a></div>'; }).join('') + '</div>';
+    html += '<a class="btn ghost block" href="#/lektion/' + nr + '">Zur Lektion ›</a>';
+    view.innerHTML = html;
+  };
 
   // ---------- HEUTE ----------
   function ringSvg(pct) {
@@ -224,8 +238,8 @@
     }
     if (les) {
       var ls = lesState(les.nr), cnt = cardsOf(les.nr).length;
-      var stepsDone = [ls.read, ls.cards, ls.check].filter(Boolean).length;
-      html += '<div class="card"><div class="eyebrow">' + (les.datum === t ? 'Heute' : les.datum < t ? 'Nachholen' : 'Als Nächstes') + ' · Lektion ' + les.nr + ' · ' + les.min + ' Min.</div><h2>' + esc(les.titel) + '</h2><p class="muted">' + esc(les.modul) + (cnt ? ' · ' + cnt + ' Karten' : '') + ' · ' + stepsDone + ' von 3 Schritten</p><a class="btn primary block" href="#/lektion/' + les.nr + '">' + (lesDone(les.nr) ? 'Ansehen' : stepsDone ? 'Fortsetzen' : 'Starten') + '</a></div>';
+      var stepsDone = [ls.read, FACH[les.nr] ? ls.lt : true, ls.cards, ls.check].filter(Boolean).length;
+      html += '<div class="card"><div class="eyebrow">' + (les.datum === t ? 'Heute' : les.datum < t ? 'Nachholen' : 'Als Nächstes') + ' · Lektion ' + les.nr + ' · ca. ' + lesMin(les) + ' Min.</div><h2>' + esc(les.titel) + '</h2><p class="muted">' + esc(les.modul) + (cnt ? ' · ' + cnt + ' Karten' : '') + ' · ' + stepsDone + ' von 4 Schritten</p><a class="btn primary block" href="#/lektion/' + les.nr + '">' + (lesDone(les.nr) ? 'Ansehen' : stepsDone ? 'Fortsetzen' : 'Starten') + '</a></div>';
     } else {
       html += '<div class="card ok-t"><b>Alle Lektionen abgeschlossen.</b><p class="muted2">Halte dein Wissen mit den fälligen Wiederholungen frisch.</p></div>';
     }
@@ -261,7 +275,7 @@
         html += '<h2 style="margin-top:14px">' + (ph === 'Vorbereitung' ? 'Vorbereitung · 14.12. – 03.01.' : 'Einarbeitung · ab 04.01. (abgespeckt)') + '</h2><div class="card">';
         LES.filter(function (l) { return l.phase === ph; }).forEach(function (l) {
           var cls = lesDone(l.nr) ? 'done' : l.datum === t ? 'today' : l.datum < t ? 'late' : '';
-          html += '<a class="item" href="#/lektion/' + l.nr + '"><span class="num ' + cls + '">' + (lesDone(l.nr) ? '✓' : l.nr) + '</span><span class="grow"><span class="t">' + esc(l.titel) + '</span><br><span class="s">' + dateDE(l.datum, true) + ' · ' + esc(l.modul) + ' · ' + l.min + ' Min.</span></span><span class="chev">›</span></a>';
+          html += '<a class="item" href="#/lektion/' + l.nr + '"><span class="num ' + cls + '">' + (lesDone(l.nr) ? '✓' : l.nr) + '</span><span class="grow"><span class="t">' + esc(l.titel) + '</span><br><span class="s">' + dateDE(l.datum, true) + ' · ' + esc(l.modul) + ' · ca. ' + lesMin(l) + ' Min.</span></span><span class="chev">›</span></a>';
         });
         html += '</div>';
       });
@@ -293,43 +307,110 @@
   }
 
   // ---------- LEKTION ----------
+  // ---------- Fachtexte ----------
+  var FACH = window.F_FACH || {}, FACHX = window.F_FACHX || {};
+  function fachTeile(nr) {
+    var f = FACH[nr]; if (!f) return [];
+    var t = f.teile.slice(), x = FACHX[nr] || [], last = t[t.length - 1];
+    if (last && /^Praxisbezug/.test(last.t)) { t.pop(); return t.concat(x, [last]); }
+    return t.concat(x);
+  }
+  function wordsOf(html) { return String(html).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length; }
+  function fachMin(nr) {
+    var f = FACH[nr]; if (!f) return 0;
+    var w = fachTeile(nr).reduce(function (a, t) { return a + wordsOf(t.h); }, 0) + wordsOf(f.fall.s + f.fall.l) + wordsOf(f.lt.text);
+    return Math.max(1, Math.round(w / 120));
+  }
+  function lesMin(l) { return l.min + fachMin(l.nr); }
+  function fachHtml(nr, opts) {
+    opts = opts || {};
+    var teile = fachTeile(nr), sec = (lesState(nr).sec || {});
+    return teile.map(function (t, i) {
+      var done = !!sec[i];
+      return '<details class="fach"' + (opts.open ? ' open' : '') + ' data-sec="' + i + '"><summary>' + (opts.open ? '' : '<span class="secdot' + (done ? ' on' : '') + '">' + (done ? '✓' : (i + 1)) + '</span>') + esc(t.t) + ' <small class="muted">· ' + Math.max(1, Math.round(wordsOf(t.h) / 120)) + ' Min.</small></summary><div class="inner fachtext">' + t.h + '</div></details>';
+    }).join('');
+  }
+  function ltOptions(g) { return g.slice().sort(function (a, b) { return a.localeCompare(b, 'de'); }); }
+  function ltHtml(nr) {
+    var f = FACH[nr], lt = f.lt, i = 0;
+    var txt = esc(lt.text).replace(/\{(\d+)\}/g, function (m, k) {
+      k = +k; var g = lt.g[k];
+      return '<select class="gap" data-g="' + k + '"><option value="">…</option>' + ltOptions(g).map(function (o) { return '<option>' + esc(o) + '</option>'; }).join('') + '</select><span class="gapsol" data-sol="' + k + '"></span>';
+    });
+    return '<p class="lt">' + txt + '</p>';
+  }
+  function bindLt(nr, el) {
+    var f = FACH[nr], lt = f.lt;
+    var btn = el.querySelector('#ltCheck'), res = el.querySelector('#ltRes');
+    btn.onclick = function () {
+      var sels = el.querySelectorAll('select.gap'), ok = 0, empty = 0;
+      sels.forEach(function (sel) {
+        var k = +sel.getAttribute('data-g'), right = lt.g[k][0], sol = el.querySelector('[data-sol="' + k + '"]');
+        sel.classList.remove('ok', 'bad');
+        if (!sel.value) { empty++; sol.textContent = ''; return; }
+        if (sel.value === right) { ok++; sel.classList.add('ok'); sol.textContent = ''; }
+        else { sel.classList.add('bad'); sol.textContent = ' → ' + right; }
+      });
+      if (empty) { res.innerHTML = '<span class="warn-t">Bitte alle ' + sels.length + ' Lücken füllen (' + empty + ' offen).</span>'; return; }
+      var score = Math.round(ok / sels.length * 100);
+      res.innerHTML = '<b class="' + (score >= 80 ? 'ok-t' : 'warn-t') + '">' + ok + ' von ' + sels.length + ' richtig (' + score + ' %)</b>' + (score < 100 ? ' – die richtigen Begriffe stehen neben den Lücken.' : '');
+      setLes(nr, { lt: true, ltScore: score });
+      var dot = document.getElementById('stepLt'); if (dot) dot.className = 'done';
+    };
+  }
+
   ROUTES.lektion = function (p) {
     var nr = +p[1], l = LESN[nr]; if (!l) { location.hash = '#/lernen'; return; }
-    var ls = lesState(nr), cs = cardsOf(nr);
+    var ls = lesState(nr), cs = cardsOf(nr), f = FACH[nr];
     setResume('#/lektion/' + nr, 'Lektion ' + nr + ': ' + l.titel);
-    var steps = [ls.read, ls.cards, ls.check];
-    var html = back('#/lernen', 'Lernplan') + '<div class="eyebrow">Lektion ' + nr + ' · ' + dateDE(l.datum, true) + ' · ' + esc(l.modul) + '</div><h1>' + esc(l.titel) + '</h1>' +
-      '<div class="steps">' + steps.map(function (x) { return '<i class="' + (x ? 'done' : '') + '"></i>'; }).join('') + '<i class="' + (ls.practice ? 'done' : '') + '"></i></div>';
+    var steps = [['stepRead', ls.read], ['stepLt', f ? ls.lt : true], ['stepCards', ls.cards], ['stepCheck', ls.check], ['stepPrax', ls.practice]];
+    var html = back('#/lernen', 'Lernplan') + '<div class="eyebrow">Lektion ' + nr + ' · ' + dateDE(l.datum, true) + ' · ' + esc(l.modul) + ' · ca. ' + lesMin(l) + ' Min.</div><h1>' + esc(l.titel) + '</h1>' +
+      '<div class="steps">' + steps.map(function (x) { return '<i id="' + x[0] + '" class="' + (x[1] ? 'done' : '') + '"></i>'; }).join('') + '</div>';
     // 1 Impuls
-    html += '<div class="card"><div class="eyebrow">1 · Impuls</div><div class="impuls">' + l.impuls + '</div>' +
-      (ls.read ? '<p class="ok-t"><b>✓ Gelesen</b></p>' : '<button class="btn primary block" id="bRead">Gelesen und verstanden</button>') + '</div>';
-    // 2 Karten
+    html += '<div class="card"><div class="eyebrow">1 · Impuls</div><div class="impuls">' + l.impuls + '</div></div>';
+    // 2 Fachtext
+    if (f) {
+      var n = fachTeile(nr).length, readSec = Object.keys(ls.sec || {}).length;
+      html += '<div class="card"><div class="row"><div class="eyebrow grow" style="margin:0">2 · Fachtext · ca. ' + fachMin(nr) + ' Min.</div><small class="muted" id="secCount">' + Math.min(readSec, n) + '/' + n + ' gelesen</small></div><p class="note" style="margin-top:4px">Abschnitte zum Aufklappen. Dein Lesefortschritt wird gespeichert.</p>' + fachHtml(nr) + (f.quellen && f.quellen.length ? '<p class="note">Quellen: ' + f.quellen.map(function (q) { return '<a href="' + esc(q[1]) + '" target="_blank" rel="noopener">' + esc(q[0]) + '</a>'; }).join(' · ') + '</p>' : '') + '</div>';
+    }
+    html += (ls.read ? '<p class="ok-t" style="text-align:center"><b>✓ Gelesen und verstanden</b></p>' : '<button class="btn primary block" id="bRead">Gelesen und verstanden</button>') + '<div class="sp"></div>';
+    // 3 Lückentext + Fall
+    if (f) {
+      html += '<div class="card"><div class="eyebrow">3 · Lückentext</div><p class="note">Wähle für jede Lücke den passenden Begriff.</p>' + ltHtml(nr) + '<button class="btn primary block" id="ltCheck">Auswerten</button><p id="ltRes" class="note">' + (ls.lt ? 'Zuletzt: ' + ls.ltScore + ' %' : '') + '</p></div>';
+      html += '<div class="card gold"><div class="eyebrow">Fallstudie</div><h3>' + esc(f.fall.t) + '</h3>' + f.fall.s + '<details class="fach"><summary>Musterlösung anzeigen</summary><div class="inner fachtext">' + f.fall.l + '</div></details></div>';
+    }
+    // 4 Karten
     if (cs.length) {
       var seen = cs.filter(function (c) { return st().cards[c.id]; }).length;
-      html += '<div class="card"><div class="eyebrow">2 · Karteikarten</div><p>' + cs.length + ' Karten zu dieser Lektion · ' + seen + ' bereits gelernt.</p>' +
-        '<a class="btn ' + (ls.cards ? '' : 'primary') + ' block" href="#/karten/l/' + nr + '">' + (ls.cards ? 'Karten noch einmal' : seen ? 'Karten fortsetzen' : 'Karten lernen') + '</a>' + (ls.cards ? '<p class="ok-t"><b>✓ Erledigt</b></p>' : '') + '</div>';
-    } else {
-      var due = dueCards().length;
-      html += '<div class="card"><div class="eyebrow">2 · Wiederholung</div><p>Diese Lektion hat keine neuen Karten. Wiederhole die fälligen Karten' + (due ? ' (' + due + ')' : '') + '.</p>' +
-        (due ? '<a class="btn block" href="#/karten/due">Fällige Karten wiederholen</a>' : '<p class="muted">Gerade nichts fällig.</p>') +
-        (ls.cards ? '<p class="ok-t"><b>✓ Erledigt</b></p>' : '<div class="sp"></div><button class="btn primary block" id="bCardsDone">Wiederholung erledigt</button>') + '</div>';
+      html += '<div class="card"><div class="eyebrow">4 · Karteikarten</div><p>' + cs.length + ' Karten zu dieser Lektion · ' + seen + ' bereits gelernt.</p>' +
+        '<a class="btn ' + (ls.cards && seen === cs.length ? '' : 'primary') + ' block" href="#/karten/l/' + nr + '">' + (seen === cs.length ? 'Karten noch einmal' : seen ? 'Karten fortsetzen (' + (cs.length - seen) + ' neu)' : 'Karten lernen') + '</a>' + (ls.cards ? '<p class="ok-t"><b>✓ Erledigt</b></p>' : '') + '</div>';
     }
-    // 3 Mini-Check
-    html += '<div class="card"><div class="eyebrow">3 · Mini-Check</div><p>5 Fragen, Ziel: mindestens 80 %.</p><a class="btn ' + (ls.check ? '' : 'primary') + ' block" href="#/quiz/l/' + nr + '">' + (ls.check ? 'Noch einmal' : 'Mini-Check starten') + '</a>' + (ls.checkScore != null ? '<p class="' + (ls.check ? 'ok-t' : 'warn-t') + '"><b>Letztes Ergebnis: ' + ls.checkScore + ' %</b></p>' : '') + '</div>';
-    // 4 Praxis
+    // 5 Mini-Check
+    html += '<div class="card"><div class="eyebrow">5 · Mini-Check</div><p>5 Fragen, Ziel: mindestens 80 %.</p><a class="btn ' + (ls.check ? '' : 'primary') + ' block" href="#/quiz/l/' + nr + '">' + (ls.check ? 'Noch einmal' : 'Mini-Check starten') + '</a>' + (ls.checkScore != null ? '<p class="' + (ls.check ? 'ok-t' : 'warn-t') + '"><b>Letztes Ergebnis: ' + ls.checkScore + ' %</b></p>' : '') + '</div>';
+    // 6 Praxis
     if (l.praxis) {
-      html += '<div class="card gold"><div class="eyebrow">4 · Praxis</div><p><b>' + esc(l.praxis.label) + '</b></p><a class="btn block" href="' + esc(l.praxis.route) + '">Öffnen</a><label class="chk" style="margin-top:8px"><input type="checkbox" id="bPrax"' + (ls.practice ? ' checked' : '') + '><span>Praxisaufgabe erledigt</span></label></div>';
+      html += '<div class="card"><div class="eyebrow">6 · Praxis</div><p><b>' + esc(l.praxis.label) + '</b></p><a class="btn block" href="' + esc(l.praxis.route) + '">Öffnen</a><label class="chk" style="margin-top:8px"><input type="checkbox" id="bPrax"' + (ls.practice ? ' checked' : '') + '><span>Erledigt</span></label></div>';
     }
-    var ready = ls.read && ls.cards && ls.check;
+    var ready = ls.read && ls.cards && ls.check && (!f || ls.lt);
     if (ls.done) html += '<div class="card tint"><b class="ok-t">✓ Lektion abgeschlossen am ' + new Date(ls.done).toLocaleDateString('de-DE') + '</b></div>';
-    else html += '<button class="btn ok block" id="bDone"' + (ready ? '' : ' disabled') + '>Lektion abschließen</button>' + (ready ? '' : '<p class="note" style="text-align:center">Erst Impuls, Karten und Mini-Check erledigen.</p>');
+    else html += '<button class="btn ok block" id="bDone"' + (ready ? '' : ' disabled') + '>Lektion abschließen</button>' + (ready ? '' : '<p class="note" style="text-align:center">Erst Fachtext, Lückentext, Karten und Mini-Check erledigen.</p>');
     var next = LESN[nr + 1];
     if (next) html += '<div class="sp"></div><a class="btn ghost block" href="#/lektion/' + next.nr + '">Nächste Lektion: ' + esc(next.titel) + ' ›</a>';
     view.innerHTML = html;
     var b;
-    if ((b = view.querySelector('#bRead'))) b.onclick = function () { setLes(nr, { read: true }); render(); toast('Impuls erledigt'); };
-    if ((b = view.querySelector('#bCardsDone'))) b.onclick = function () { setLes(nr, { cards: true }); render(); };
-    if ((b = view.querySelector('#bPrax'))) b.onchange = function () { setLes(nr, { practice: this.checked }); };
+    view.querySelectorAll('details[data-sec]').forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (!d.open) return;
+        var i = d.getAttribute('data-sec');
+        if ((lesState(nr).sec || {})[i]) return;
+        S.change(function (s) { var o = s.lessons[nr] || {}; o.sec = o.sec || {}; o.sec[i] = Date.now(); s.lessons[nr] = o; });
+        var dot = d.querySelector('.secdot'); if (dot) { dot.className = 'secdot on'; dot.textContent = '✓'; }
+        var c = view.querySelector('#secCount'); if (c) c.textContent = Math.min(Object.keys(lesState(nr).sec || {}).length, fachTeile(nr).length) + '/' + fachTeile(nr).length + ' gelesen';
+      });
+    });
+    if ((b = view.querySelector('#bRead'))) b.onclick = function () { setLes(nr, { read: true }); var y = window.scrollY; render(); window.scrollTo(0, y); toast('Gelesen ✓'); };
+    if (f) bindLt(nr, view);
+    if ((b = view.querySelector('#bPrax'))) b.onchange = function () { setLes(nr, { practice: this.checked }); var d = document.getElementById('stepPrax'); if (d) d.className = this.checked ? 'done' : ''; };
     if ((b = view.querySelector('#bDone'))) b.onclick = function () { setLes(nr, { done: Date.now() }); toast('Lektion ' + nr + ' abgeschlossen ✓'); render(); window.scrollTo(0, 0); };
   };
 
@@ -462,7 +543,7 @@
 
   function praxEinwaende() {
     var e = st().einwaende;
-    var html = back('#/praxis', 'Praxis') + '<h1>Einwände</h1><p class="muted2">Erst selbst antworten, dann mit der Musterantwort vergleichen und ehrlich bewerten.</p>';
+    var html = back('#/praxis', 'Praxis') + '<h1>Einwände</h1><p class="muted2">Kern lesen, Musterantwort aufklappen und ehrlich einschätzen, wie sicher sie sitzt.</p>';
     ['Kunde', 'Bankberater'].forEach(function (w) {
       html += '<h2>' + (w === 'Kunde' ? 'Von Kunden' : 'Von Bankberatern') + '</h2><div class="card">';
       P.einwaende.filter(function (x) { return x.wer === w; }).forEach(function (x) {
@@ -476,19 +557,16 @@
   function praxEinwand(id) {
     var x = P.einwaende.filter(function (e) { return e.id === id; })[0]; if (!x) { location.hash = '#/praxis/einwaende'; return; }
     setResume('#/praxis/einwaende/' + id, 'Einwand: ' + x.titel);
-    var e = st().einwaende[id] || {}, shown = sess.ewShown === id;
+    var e = st().einwaende[id] || {};
     var html = back('#/praxis/einwaende', 'Einwände') + '<div class="eyebrow">' + esc(x.wer) + '</div><h1>' + esc(x.titel) + '</h1>' +
-      '<div class="card"><label class="f" for="own">Deine Antwort (wird automatisch gespeichert)</label><textarea id="own" placeholder="So würde ich antworten …">' + esc(e.own || '') + '</textarea></div>';
-    if (!shown) html += '<button class="btn primary block" id="show">Musterantwort zeigen</button>';
-    else html += '<div class="card tint"><div class="eyebrow">Kern</div><p><b>' + esc(x.kern) + '</b></p><div class="eyebrow">Musterantwort</div><p>' + esc(x.antwort) + '</p><div class="eyebrow">Warum es wirkt</div><p class="muted2">' + esc(x.warum) + '</p></div>' +
+      '<div class="card"><div class="eyebrow">Kern</div><p><b>' + esc(x.kern) + '</b></p>' +
+      '<details class="fach"' + (sess.ewShown === id ? ' open' : '') + ' id="ewD"><summary>Musterantwort anzeigen</summary><div class="inner fachtext"><p>' + esc(x.antwort) + '</p><div class="eyebrow">Warum es wirkt</div><p class="muted2">' + esc(x.warum) + '</p></div></details></div>' +
       '<div class="card"><div class="eyebrow">Wie sicher bist du?</div><div class="seg" id="rate">' + [[1, 'Noch unsicher'], [2, 'Geht'], [3, 'Sitzt']].map(function (r) { return '<button data-r="' + r[0] + '" class="' + (e.rating === r[0] ? 'on' : '') + '">' + r[1] + '</button>'; }).join('') + '</div></div>';
     var idx = P.einwaende.indexOf(x), nx = P.einwaende[idx + 1];
     if (nx) html += '<a class="btn ghost block" href="#/praxis/einwaende/' + nx.id + '">Nächster Einwand ›</a>';
     view.innerHTML = html;
-    view.querySelector('#own').addEventListener('input', function () { var v = this.value; deferEdit('ew-' + id, function (s) { var o = s.einwaende[id] || {}; o.own = v; o.ts = Date.now(); s.einwaende[id] = o; }); });
-    view.querySelector('#own').addEventListener('blur', function () { flushEdit('ew-' + id); });
-    var b = view.querySelector('#show'); if (b) b.onclick = function () { flushAll(); sess.ewShown = id; praxEinwand(id); };
-    view.querySelectorAll('#rate button').forEach(function (bt) { bt.onclick = function () { var r = +bt.getAttribute('data-r'); S.change(function (s) { var o = s.einwaende[id] || {}; o.rating = r; o.ts = Date.now(); s.einwaende[id] = o; }); praxEinwand(id); toast('Bewertung gespeichert'); }; });
+    view.querySelector('#ewD').addEventListener('toggle', function () { if (this.open) sess.ewShown = id; });
+    view.querySelectorAll('#rate button').forEach(function (bt) { bt.onclick = function () { var r = +bt.getAttribute('data-r'); sess.ewShown = id; S.change(function (s) { var o = s.einwaende[id] || {}; o.rating = r; o.ts = Date.now(); s.einwaende[id] = o; }); praxEinwand(id); toast('Bewertung gespeichert'); }; });
   }
 
   function praxSchulungen() {
@@ -518,33 +596,20 @@
   }
 
   function praxAntritt() {
-    setResume('#/praxis/antritt', 'Antritt: Vorstellung üben');
-    var A = P.antritt, pt = st().pitch;
-    var html = back('#/praxis', 'Praxis') + '<h1>Antritt: Der erste Eindruck</h1><p class="muted2">Wie stelle ich mich gut und richtig vor? Schreibe deine Versionen, sprich sie laut mit Stoppuhr und nimm dich auf.</p>' +
+    setResume('#/praxis/antritt', 'Antritt: Vorstellung');
+    var A = P.antritt;
+    var html = back('#/praxis', 'Praxis') + '<h1>Antritt: Der erste Eindruck</h1><p class="muted2">Wie stelle ich mich gut und richtig vor? Muster-Vorstellungen zum Lesen und laut Sprechen – mit Stoppuhr und Aufnahme. Bei Du-Kultur in der Bank die Anrede anpassen.</p>' +
       '<div class="card"><div class="eyebrow">Sechs Prinzipien</div><ol>' + A.prinzipien.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div>';
-    A.pitches.forEach(function (x) {
-      var v = pt[x.id] || '';
-      html += '<div class="card"><div class="eyebrow">' + esc(x.titel) + '</div><textarea data-pid="' + x.id + '" placeholder="' + esc(x.vorlage) + '">' + esc(v) + '</textarea><div class="row" style="margin-top:6px"><small class="grow" data-wc="' + x.id + '">' + wc(v) + '</small><button class="btn sm" data-tpl="' + x.id + '">Vorlage einfügen</button></div></div>';
+    A.pitches.forEach(function (x, i) {
+      html += '<details class="fach"' + (i === 0 ? ' open' : '') + '><summary>' + esc(x.titel) + ' <small class="muted">· ' + wc(x.muster) + '</small></summary><div class="inner fachtext">' + esc(x.muster).split('\n\n').map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</div></details>';
     });
     html += stopwatchHtml() + '<div class="card"><div class="eyebrow">Aufnahme (wird nicht gespeichert)</div><p class="muted2">Hör dir an, wie du wirkst: Tempo, Pausen, Füllwörter.</p><div class="btns"><button class="btn" id="recBtn">● Aufnahme starten</button></div><audio id="recAudio" controls style="width:100%;margin-top:10px;display:none"></audio><p class="note" id="recNote"></p></div>' +
       '<div class="card"><div class="eyebrow">Fragen für dein Erwartungsgespräch</div><ul>' + A.fragen.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' +
       '<div class="grid2"><div class="card"><div class="eyebrow ok-t">Do</div><ul>' + A.dos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div><div class="card"><div class="eyebrow bad-t">Don\'t</div><ul>' + A.donts.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div>';
     view.innerHTML = html;
-    view.querySelectorAll('textarea[data-pid]').forEach(function (ta) {
-      var id = ta.getAttribute('data-pid');
-      ta.addEventListener('input', function () { var v = ta.value; view.querySelector('[data-wc="' + id + '"]').textContent = wc(v); deferEdit('pitch-' + id, function (s) { s.pitch[id] = v; }); });
-      ta.addEventListener('blur', function () { flushEdit('pitch-' + id); });
-    });
-    view.querySelectorAll('[data-tpl]').forEach(function (b) {
-      b.onclick = function () {
-        var id = b.getAttribute('data-tpl'), ta = view.querySelector('textarea[data-pid="' + id + '"]'), x = A.pitches.filter(function (p) { return p.id === id; })[0];
-        if (ta.value.trim() && !confirm('Vorhandenen Text durch die Vorlage ersetzen?')) return;
-        ta.value = x.vorlage; S.change(function (s) { s.pitch[id] = x.vorlage; }); view.querySelector('[data-wc="' + id + '"]').textContent = wc(x.vorlage);
-      };
-    });
     bindStopwatch(); bindRecorder();
   }
-  function wc(t) { var n = (t.trim().match(/\S+/g) || []).length; var sec = Math.round(n / 130 * 60); return n + ' Wörter · ca. ' + (sec >= 60 ? Math.floor(sec / 60) + ' Min. ' : '') + (sec % 60) + ' Sek. gesprochen'; }
+  function wc(t) { var n = (t.trim().match(/\S+/g) || []).length; var sec = Math.round(n / 130 * 60); return 'ca. ' + (sec >= 60 ? Math.floor(sec / 60) + ' Min. ' : '') + (sec % 60) + ' Sek. gesprochen'; }
   var rec = { mr: null, chunks: [] };
   function bindRecorder() {
     var b = view.querySelector('#recBtn'), au = view.querySelector('#recAudio'), note = view.querySelector('#recNote');
@@ -652,7 +717,7 @@
       view.innerHTML = back('#/wissen/rechner', 'Rechner') + '<div id="rc"></div>';
       RE.render(p[2], view.querySelector('#rc')); return;
     }
-    var html = '<h1>Wissen</h1><div class="seg" style="margin-bottom:12px">' + [['zahlen', 'Zahlen'], ['briefing', 'Briefing'], ['rechner', 'Rechner'], ['glossar', 'Glossar'], ['radar', 'Radar'], ['quellen', 'Quellen']].map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>';
+    var html = '<h1>Wissen</h1><div class="seg" style="margin-bottom:12px">' + [['zahlen', 'Zahlen'], ['briefing', 'Briefing'], ['bibliothek', 'Bibliothek'], ['rechner', 'Rechner'], ['glossar', 'Glossar'], ['radar', 'Radar'], ['quellen', 'Quellen']].map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>';
     if (tab === 'zahlen') {
       html += '<p class="muted2">Spickzettel Zahlen 2027 · Stand ' + esc(Z.stand) + '. Jede Zahl mit Status und Quelle.</p><p class="note">' + ['gilt', 'beschlossen', 'geplant', 'prognose'].map(badge).join(' ') + '</p>';
       Z.gruppen.forEach(function (g, gi) {
@@ -661,6 +726,8 @@
           return '<div class="zahl"><div class="k">' + esc(w.k) + ' ' + badge(w.status) + '</div><div class="v">' + esc(w.v) + '</div>' + (w.alt ? '<div class="alt">' + esc(w.alt) + '</div>' : '') + (q ? '<div class="alt">Quelle: <a href="' + esc(q.u) + '" target="_blank" rel="noopener">' + esc(q.t) + '</a></div>' : '') + '</div>';
         }).join('') + '</div></details>';
       });
+    } else if (tab === 'bibliothek') {
+      html += '<p class="muted2">Alle Fachtexte nach Thema – als Nachschlagewerk, auch nach dem Lernplan.</p><div class="search"><input type="text" id="bq" placeholder="Suchen, z. B. Pflichtteil, Beihilfe, Ertragsanteil …" value="' + esc(sess.bq || '') + '"></div><div id="bl"></div>';
     } else if (tab === 'briefing') {
       var bl2 = briefings();
       html += '<p class="muted2">Jeden Montag ab 6 Uhr: die Woche in Vorsorge, Absicherung und Steuern – ca. 5 Minuten.</p>' + (bl2.length ? '<div class="card">' + bl2.map(function (b) { var u = !briefRead(b.id); return '<a class="item" href="#/briefing/' + b.id + '"><span class="num ' + (u ? 'today' : 'done') + '">' + b.kw + '</span><span class="grow"><span class="t">' + esc(b.titel) + '</span><br><span class="s">KW ' + b.kw + ' · ' + esc(b.zeitraum) + (u ? ' · neu' : '') + '</span></span><span class="chev">›</span></a>'; }).join('') + '</div>' : '<div class="empty">Das erste Briefing erscheint am Montag um 6 Uhr.</div>');
@@ -676,6 +743,29 @@
     }
     view.innerHTML = html;
     view.querySelectorAll('.seg [data-t]').forEach(function (b) { b.onclick = function () { location.hash = '#/wissen/' + b.getAttribute('data-t'); }; });
+    if (tab === 'bibliothek') {
+      var bq = view.querySelector('#bq'), bl = view.querySelector('#bl');
+      var drawB = function () {
+        var q = bq.value.trim().toLowerCase(); sess.bq = bq.value; var out = '';
+        if (!q) {
+          var mods = []; LES.forEach(function (l) { if (FACH[l.nr] && mods.indexOf(l.modul) < 0) mods.push(l.modul); });
+          mods.forEach(function (m) {
+            out += '<h3 style="margin-top:12px">' + esc(m) + '</h3><div class="card">' + LES.filter(function (l) { return l.modul === m && FACH[l.nr]; }).map(function (l) { return '<a class="item" href="#/bibliothek/' + l.nr + '"><span class="grow"><span class="t">' + esc(l.titel) + '</span><br><span class="s">Lektion ' + l.nr + ' · ca. ' + fachMin(l.nr) + ' Min.</span></span><span class="chev">›</span></a>'; }).join('') + '</div>';
+          });
+        } else {
+          var hits = [];
+          LES.forEach(function (l) {
+            if (!FACH[l.nr]) return;
+            var secs = fachTeile(l.nr).filter(function (t) { return (t.t + ' ' + t.h.replace(/<[^>]+>/g, ' ')).toLowerCase().indexOf(q) >= 0; });
+            var inFall = (FACH[l.nr].fall.s + FACH[l.nr].fall.l).toLowerCase().indexOf(q) >= 0;
+            if (secs.length || inFall || l.titel.toLowerCase().indexOf(q) >= 0) hits.push({ l: l, secs: secs, fall: inFall });
+          });
+          out = hits.length ? '<div class="card">' + hits.map(function (h) { return '<a class="item" href="#/bibliothek/' + h.l.nr + '/' + encodeURIComponent(q) + '"><span class="grow"><span class="t">' + esc(h.l.titel) + '</span><br><span class="s">' + (h.secs.map(function (t) { return esc(t.t); }).join(' · ') || '') + (h.fall ? (h.secs.length ? ' · ' : '') + 'Fallstudie' : '') + '</span></span><span class="chev">›</span></a>'; }).join('') + '</div>' : '<div class="empty">Kein Treffer.</div>';
+        }
+        bl.innerHTML = out;
+      };
+      bq.addEventListener('input', drawB); drawB();
+    }
     if (tab === 'glossar') {
       var gq = view.querySelector('#gq'), gl = view.querySelector('#gl');
       var all = W.glossar.map(function (g) { return { t: g[0], e: g[1] }; }).concat(st().glossarEigen.map(function (g) { return { t: g.t, e: g.e, own: true }; })).sort(function (a, b) { return a.t.localeCompare(b.t, 'de'); });
