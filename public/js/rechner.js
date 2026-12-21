@@ -82,7 +82,7 @@
         select('kv', 'Krankenversicherung im Alter', [['kvdr', 'Gesetzlich (KVdR)'], ['pkv', 'Privat (PKV)']], 'kvdr') +
         field('zusatz', 'Zusatzbeitrag der Krankenkasse (%)', '2,9', 'Ø 2027: 2,9 %') +
         field('pkvb', 'Nur bei PKV: Monatsbeitrag KV + PV (€)', '650') +
-        select('kinder', 'Kinder', [['ja', 'Ja (PV 3,6 %)'], ['nein', 'Kinderlos (PV 4,5 %, geplant 2027)']], 'ja') +
+        select('kinder', 'Kinder', [['ja', 'Ja (PV 3,6 %)'], ['nein', 'Kinderlos (PV 4,5 %)']], 'ja') +
         field('jahr', 'Jahr des Rentenbeginns', '2027') +
         select('veranl', 'Steuer', [['einzel', 'Einzelveranlagung'], ['split', 'Zusammenveranlagung, Partner ohne Einkünfte']], 'einzel') +
         field('weitere', 'Weitere zu versteuernde Einkünfte im Jahr (z. B. Betriebsrente)', '0') +
@@ -331,7 +331,7 @@
         kv('Arbeitgeberzuschuss', '+ ' + eur(zus, 2)) +
         kv('In den Vertrag fließen', eur(u + zus, 2)) +
         kv('Minderung gesetzliche Rente je Beitragsjahr', eur(renteMinus, 2) + ' / Monat') +
-        '<div class="note">2027: steuerfrei bis 8 % der BBG RV (708 €/Monat), sozialabgabenfrei bis 4 % (354 €/Monat). AN-Beitragssätze vereinfacht: RV 9,3 %, AV 1,3 %, KV 7,3 % + halber Ø Zusatzbeitrag, PV 1,8 % bzw. 2,7 % kinderlos (geplant). Im Alter ist die Betriebsrente voll steuerpflichtig und in der KV beitragspflichtig (Freibetrag 206,50 €).</div>';
+        '<div class="note">2027: steuerfrei bis 8 % der BBG RV (708 €/Monat), sozialabgabenfrei bis 4 % (354 €/Monat). AN-Beitragssätze vereinfacht: RV 9,3 %, AV 1,3 %, KV 7,3 % + halber Ø Zusatzbeitrag, PV 1,8 % bzw. 2,7 % kinderlos. Im Alter ist die Betriebsrente voll steuerpflichtig und in der KV beitragspflichtig (Freibetrag 206,50 €).</div>';
     }
   };
 

@@ -7,7 +7,7 @@ window.F_FACH[16] = {
     { t: 'Krankenversicherung der Rentner (KVdR)', h: `
 <p>Wer in der zweiten Hälfte seines Erwerbslebens zu mindestens 90 % gesetzlich versichert war (Pflicht-, freiwillige oder Familienversicherung), wird als Rentner pflichtversichert. Für jedes Kind werden pauschal drei Jahre angerechnet. Die Vorteile sind erheblich: Beiträge fallen nur auf gesetzliche Rente, Versorgungsbezüge (z. B. Betriebsrenten) und Arbeitseinkommen an – nicht auf private Renten, Mieten oder Kapitalerträge.</p>
 <ul><li><strong>Gesetzliche Rente:</strong> halber allgemeiner Beitrag (7,3 %) plus halber Zusatzbeitrag; die andere Hälfte trägt die Rentenversicherung.</li>
-<li><strong>Pflegeversicherung:</strong> voller Beitrag (3,6 %, Kinderlose 2027 voraussichtlich 4,5 %).</li>
+<li><strong>Pflegeversicherung:</strong> voller Beitrag (3,6 %, Kinderlose ab 2027 4,5 %).</li>
 <li><strong>Betriebsrenten:</strong> voller KV-Beitrag inklusive Zusatzbeitrag nach Abzug des Freibetrags (2027: 206,50 €), PV voll ab Überschreiten der Freigrenze.</li></ul>` },
     { t: 'Freiwillig Versicherte und PKV im Alter', h: `
 <p>Wer die 9/10-Regel nicht erfüllt (z. B. nach längerer Zeit in der PKV oder Selbstständigkeit), ist im Alter freiwillig versichert. Dann zählt die gesamte wirtschaftliche Leistungsfähigkeit: auch private Renten, Mieten und Kapitalerträge bis zur BBG.</p>
@@ -20,7 +20,7 @@ window.F_FACH[16] = {
 <tr><td>Private Rente (Schicht 3)</td><td>Ertragsanteil (mit 67: 17 %)</td></tr>
 <tr><td>Kapitalerträge</td><td>Abgeltungsteuer 25 %, Sparerpauschbetrag</td></tr>
 <tr><td>Leistungen aus Pflegezusatzversicherungen</td><td>steuerfrei</td></tr></tbody></table>
-<p>Abziehbar sind unter anderem die Beiträge zur Kranken- und Pflegeversicherung (Basisabsicherung voll) sowie Pauschbeträge. Ob Steuer anfällt, entscheidet das zu versteuernde Einkommen gegenüber dem Grundfreibetrag (2026: 12.348 €, 2027 geplant 12.564 €).</p>` },
+<p>Abziehbar sind unter anderem die Beiträge zur Kranken- und Pflegeversicherung (Basisabsicherung voll) sowie Pauschbeträge. Ob Steuer anfällt, entscheidet das zu versteuernde Einkommen gegenüber dem Grundfreibetrag (12.348 €; die geplante Anhebung auf 12.564 € für 2027 wurde vertagt).</p>` },
     { t: 'Rechenbeispiel Nettorente', h: `
 <div class="bsp"><b>Gesetzliche Rente 1.800 € brutto, Rentenbeginn 2027, KVdR, mit Kindern, alleinstehend</b><br>
 Krankenversicherung: (14,6 % + 2,9 %) ÷ 2 = 8,75 % → 157,50 €<br>
@@ -86,7 +86,7 @@ window.F_FACH[18] = {
   min: 14,
   teile: [
     { t: 'Pflegegrade und Leistungen', h: `
-<p>Die Pflegebedürftigkeit wird vom Medizinischen Dienst nach sechs Lebensbereichen begutachtet (Mobilität, kognitive Fähigkeiten, Verhalten, Selbstversorgung, Umgang mit Therapien, Alltagsgestaltung). Aus den Punkten ergibt sich der Pflegegrad 1 bis 5. Mit der Pflegereform sollen die Schwellen für die Pflegegrade 1 bis 3 bei Neueinstufungen ab 2027 steigen; der Bundesrat entscheidet am 18.12.2026.</p>
+<p>Die Pflegebedürftigkeit wird vom Medizinischen Dienst nach sechs Lebensbereichen begutachtet (Mobilität, kognitive Fähigkeiten, Verhalten, Selbstversorgung, Umgang mit Therapien, Alltagsgestaltung). Aus den Punkten ergibt sich der Pflegegrad 1 bis 5. Mit der Pflegereform (vom Bundesrat am 18.12.2026 gebilligt) erhalten ab 2027 neu in Pflegegrad 1 Eingestufte keinen Entlastungsbetrag mehr; bisherige Fälle behalten ihn bis 30.06.2028.</p>
 <table class="tbl"><thead><tr><th>Pflegegrad</th><th>Pflegegeld</th><th>Sachleistung</th><th>Heim</th></tr></thead><tbody>
 <tr><td>2</td><td>347 €</td><td>796 €</td><td>805 €</td></tr>
 <tr><td>3</td><td>599 €</td><td>1.497 €</td><td>1.319 €</td></tr>

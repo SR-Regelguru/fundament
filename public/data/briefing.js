@@ -33,6 +33,7 @@ window.F_BRIEFING = [
       beratung: 'Bei Beamtenkunden kurz auf die Frist hinweisen, aber keine Rechtsberatung geben – für Details an Gewerkschaft oder Personalstelle verweisen. Ein Gespräch über Besoldung ist ein guter Übergang zu Dienstunfähigkeit und Versorgungslücke.',
       quellen: [ { t: 'EinfachVerbeamtet – Besoldung Bayern, Widerspruch und Klagefrist', u: 'https://www.einfachverbeamtet.de/beamtenbesoldung-bayern-verfassungswidrig/' }, { t: 'oeffentlicher-dienst-news – Besoldung der Länder im Dezember 2026', u: 'https://oeffentlicher-dienst-news.de/besoldung-der-laender-im-dezember-2026-wo-gezahlt-verhandelt-und-gestritten-wird/' } ] }
   ],
+  zahlenErledigt: '21.12.2026',
   zahlen: [
     { k: 'Pflegeversicherung (Kinderlose 4,5 % ab 2027)', vorschlag: 'Status von „geplant“ auf „beschlossen“ setzen; Hinweis „Bundesrat 18.12.2026 ausstehend“ streichen', grund: 'Bundesrat hat das Pflegeneuordnungsgesetz am 18.12.2026 gebilligt' },
     { k: 'Kindergeld / Grundfreibetrag 2027', vorschlag: 'Zusatz ergänzen: „Reform vertagt – ab 01.01.2027 vorerst weiter 259 € bzw. 12.348 €; Rückwirkung möglich, offen“', grund: 'Einkommensteuerreformgesetz 2027 vor der Weihnachtspause nicht verabschiedet' }
@@ -72,6 +73,7 @@ window.F_BRIEFING = [
       beratung: 'Für Privatkunden ändert sich vorerst nichts. Generationengespräche nicht aufschieben – Freibeträge gelten alle 10 Jahre und laufen mit der Zeit.',
       quellen: [ { t: 'EY – Eindrücke aus Karlsruhe', u: 'https://www.ey.com/de_de/technical/steuernachrichten/erbschaftsteuer-vor-dem-bundesverfassungsgericht' } ] }
   ],
+  zahlenErledigt: '21.12.2026',
   zahlen: [
     { k: 'Pflegeversicherung Kinderlose 4,5 %', vorschlag: 'Status von „geplant“ auf „beschlossen“, sobald der Bundesrat am 18.12. zustimmt', grund: 'Bundestag hat am 11.12. beschlossen' }
   ]

@@ -35,7 +35,7 @@ window.F_FACHX[28] = [
 <tr><td>Durchschnittsentgelt 2027 (vorläufig)</td><td>53.452 €</td></tr>
 <tr><td>Beitragssatz Rente 2027</td><td>18,6 %</td></tr>
 <tr><td>Ø Zusatzbeitrag KV 2027</td><td>2,9 %</td></tr>
-<tr><td>Pflege allgemein / kinderlos</td><td>3,6 % / 4,5 % (2027 geplant)</td></tr>
+<tr><td>Pflege allgemein / kinderlos</td><td>3,6 % / 4,5 % (ab 2027)</td></tr>
 <tr><td>Besteuerungsanteil Rentenbeginn 2027</td><td>84,5 %</td></tr>
 <tr><td>Basisrente Höchstbetrag 2027</td><td>32.308 € (rechnerisch)</td></tr>
 <tr><td>bAV steuerfrei / SV-frei 2027</td><td>8.496 € / 4.248 € pro Jahr</td></tr>
@@ -48,7 +48,7 @@ window.F_FACHX[28] = [
   { t: 'Häufige Prüfungsfallen', h: `
 <p><strong>„Pro Monat oder pro Jahr?“</strong> BBGs werden monatlich und jährlich genannt, die JAEG meist jährlich. Immer die Einheit mitlernen.</p>
 <p><strong>„Brutto oder netto?“</strong> Renten in der Renteninformation sind brutto, Pensionen in der Versorgungsauskunft ebenfalls.</p>
-<p><strong>„Beschlossen oder geplant?“</strong> Pflegebeitrag 2027 und Steuerentlastung 2027 waren Mitte Dezember 2026 noch nicht endgültig. Der Spickzettel zeigt den Status.</p>
+<p><strong>„Beschlossen oder geplant?“</strong> Der Pflegebeitrag 2027 ist beschlossen, die Steuerentlastung 2027 (Grundfreibetrag, Kindergeld) wurde vertagt. Der Spickzettel zeigt den Status.</p>
 <p><strong>„Bund oder Bayern?“</strong> Beamtenrecht ist Landesrecht – Werte aus anderen Ländern oder dem Bund nicht übertragen.</p>` }
 ];
 

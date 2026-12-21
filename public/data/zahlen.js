@@ -2,7 +2,7 @@
    Jede Zahl mit Stand und Quelle. Jährliches Update: nur diese Datei anpassen.
    status: 'gilt' | 'beschlossen' | 'geplant' | 'prognose' */
 window.F_ZAHLEN = {
-  stand: '13.12.2026',
+  stand: '21.12.2026',
   gruppen: [
     {
       titel: 'Rentenversicherung',
@@ -29,7 +29,7 @@ window.F_ZAHLEN = {
         { k: 'BBG Kranken-/Pflegeversicherung 2027', v: '6.375 €/Monat · 76.500 €/Jahr', alt: '2026: 5.812,50 €; Sonderanhebung +300 €/Monat', status: 'beschlossen', q: 'drv' },
         { k: 'Versicherungspflichtgrenze (JAEG) 2027', v: '84.150 €/Jahr', alt: '2026: 77.400 €', status: 'beschlossen', q: 'drv' },
         { k: 'KV-Beitragssatz', v: '14,6 % + kassenindividueller Zusatzbeitrag', alt: 'Ø Zusatzbeitrag 2027: 2,9 % (wie 2026)', status: 'gilt', q: 'bmg' },
-        { k: 'Pflegeversicherung', v: '3,6 %; Kinderlose ab 23: 4,5 % ab 2027', alt: 'Pflegereform: Bundesrat 18.12.2026 ausstehend; 2026: 3,6 % / Kinderlose 4,2 %', status: 'geplant', q: 'aok' },
+        { k: 'Pflegeversicherung', v: '3,6 %; Kinderlose ab 23: 4,5 % ab 2027', alt: 'Pflegeneuordnungsgesetz, vom Bundesrat am 18.12.2026 gebilligt; 2026: Kinderlose 4,2 %', status: 'beschlossen', q: 'aok' },
         { k: 'Bezugsgröße 2027', v: '4.130 €/Monat · 49.560 €/Jahr', alt: '2026: 3.955 €', status: 'beschlossen', q: 'svr' },
         { k: 'Freibetrag Betriebsrente (KV) 2027', v: '206,50 €/Monat (1/20 Bezugsgröße)', alt: 'in der PV nur Freigrenze; 2026: 197,75 €', status: 'beschlossen', q: 'svr' },
         { k: 'Pflegegeld (PG 2–5)', v: '347 / 599 / 800 / 990 €', alt: '2027 unverändert; ab 2028 je +9 €', status: 'gilt', q: 'bmg' },
@@ -41,8 +41,8 @@ window.F_ZAHLEN = {
     {
       titel: 'Steuer',
       werte: [
-        { k: 'Grundfreibetrag 2026', v: '12.348 €', alt: '2027 geplant: 12.564 € (Gesetz noch nicht verabschiedet)', status: 'gilt', q: 'bt' },
-        { k: 'Kindergeld', v: '259 €/Monat', alt: '2027 geplant: 267 €', status: 'gilt', q: 'bt' },
+        { k: 'Grundfreibetrag 2026', v: '12.348 €', alt: 'Reform vertagt – ab 01.01.2027 vorerst weiter 12.348 €; geplant 12.564 €, Rückwirkung möglich, offen', status: 'gilt', q: 'bt' },
+        { k: 'Kindergeld', v: '259 €/Monat', alt: 'Reform vertagt – ab 01.01.2027 vorerst weiter 259 €; geplant 267 €, Rückwirkung möglich, offen', status: 'gilt', q: 'bt' },
         { k: 'Höchstbetrag Basisversorgung 2026', v: '30.826 € (Paare 61.652 €)', alt: '2027 rechnerisch: 32.308 € (130.800 × 24,7 %)', status: 'gilt', q: 'dstv' },
         { k: 'Sonstige Vorsorgeaufwendungen', v: '1.900 € (Arbeitnehmer, Beamte) / 2.800 € (Selbstzahler)', alt: 'Basis-KV/PV immer voll abziehbar', status: 'gilt', q: 'estg' },
         { k: 'Sparer-Pauschbetrag', v: '1.000 € (Paare 2.000 €)', alt: '', status: 'gilt', q: 'estg' },

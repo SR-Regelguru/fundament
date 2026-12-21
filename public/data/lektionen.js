@@ -7,7 +7,7 @@ window.F_LEKTIONEN = [
 <ul><li><strong>Schicht 1 – Basisversorgung:</strong> gesetzliche Rente, Beamtenversorgung, Versorgungswerke, Basisrente. Beiträge sind bis zum Höchstbetrag absetzbar, Leistungen werden nachgelagert versteuert. Dafür nicht vererbbar und nicht kapitalisierbar.</li>
 <li><strong>Schicht 2 – Zusatzversorgung:</strong> betriebliche Altersversorgung, Riester und ab 2027 das Altersvorsorgedepot. Förderung beim Einzahlen, volle Steuer beim Auszahlen.</li>
 <li><strong>Schicht 3 – private Vorsorge:</strong> Rentenversicherungen, Lebensversicherungen, Depot. Keine Förderung, dafür flexibel und im Alter günstig besteuert.</li></ul>
-<p>Dazu kommen die <strong>Rechengrößen</strong>, die du sicher wissen musst. Für 2027: BBG Rente 8.850 € im Monat, BBG Kranken- und Pflegeversicherung 6.375 €, Versicherungspflichtgrenze 84.150 € im Jahr, Rentenwert 42,52 €, Ø Zusatzbeitrag 2,9 %. Pflege 3,6 % bzw. 4,5 % für Kinderlose ist geplant – der Bundesrat entscheidet am 18.12.2026.</p>
+<p>Dazu kommen die <strong>Rechengrößen</strong>, die du sicher wissen musst. Für 2027: BBG Rente 8.850 € im Monat, BBG Kranken- und Pflegeversicherung 6.375 €, Versicherungspflichtgrenze 84.150 € im Jahr, Rentenwert 42,52 €, Ø Zusatzbeitrag 2,9 %. Pflege 3,6 %, für Kinderlose 4,5 % (Pflegereform, vom Bundesrat am 18.12.2026 gebilligt).</p>
 <p><em>Tipp für dein Auftreten:</em> Wer diese Zahlen ohne Nachschauen nennt, wirkt bei Bankberatern sofort kompetent. Den Spickzettel findest du unter Wissen.</p>` },
 
 { nr:2, datum:'2026-12-15', phase:'Vorbereitung', modul:'Gesetzliche Rente', titel:'Gesetzliche Rente I: So entsteht die Rente', min:30,
@@ -149,7 +149,7 @@ window.F_LEKTIONEN = [
 
 { nr:18, datum:'2026-12-31', phase:'Vorbereitung', modul:'Absicherung', titel:'Absicherung II: Pflege, Unfall, Todesfall', min:30,
   praxis:{ route:'#/wissen/rechner/pflege', label:'Rechner: Pflegelücke im Heim ansehen' },
-  impuls:`<p><strong>Pflege:</strong> Im Heim betrug der Eigenanteil im ersten Jahr im Bundesschnitt 3.364 € im Monat (Juli 2026). Die Pflegekasse senkt den Pflegeanteil mit Zuschlägen von 15 % bis 75 % je nach Dauer. Pflegegeld 2027 unverändert (PG 2–5: 347 bis 990 €). Neu ab 2027: höhere Punkteschwellen für die Einstufung in die Pflegegrade 1 bis 3.</p>
+  impuls:`<p><strong>Pflege:</strong> Im Heim betrug der Eigenanteil im ersten Jahr im Bundesschnitt 3.364 € im Monat (Juli 2026). Die Pflegekasse senkt den Pflegeanteil mit Zuschlägen von 15 % bis 75 % je nach Dauer. Pflegegeld 2027 unverändert (PG 2–5: 347 bis 990 €). Neu ab 2027: Wer neu in Pflegegrad 1 eingestuft wird, erhält keinen Entlastungsbetrag mehr.</p>
 <p><strong>Private Lösungen:</strong> Pflegetagegeld (gefördert als Pflege-Bahr), Pflegekosten- und Pflegerentenversicherung. Leistungen sind steuerfrei. Kinder zahlen Elternunterhalt erst ab 100.000 € Jahreseinkommen – das Vermögen der Eltern wird aber zuerst verbraucht.</p>
 <p><strong>Unfall:</strong> Die gesetzliche Unfallversicherung deckt nur Arbeit und Arbeitsweg. Privat: Gliedertaxe und Progression.</p>
 <p><strong>Todesfall:</strong> Risikoleben für Familie und Baufinanzierung. Einkommensteuerfrei; Erbschaftsteuer hängt von der Vertragsgestaltung ab – Thema der nächsten Lektionen.</p>` },

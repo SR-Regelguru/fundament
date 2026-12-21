@@ -171,7 +171,7 @@
         (m.beratung ? '<div class="card tint flat" style="margin:8px 0;padding:10px 12px"><div class="eyebrow">Für die Beratung</div><div>' + nb(m.beratung) + '</div></div>' : '') +
         (m.quellen && m.quellen.length ? '<div class="note">Quelle: ' + m.quellen.map(function (q) { return '<a href="' + esc(q.u) + '" target="_blank" rel="noopener">' + esc(q.t) + '</a>'; }).join(' · ') + '</div>' : '') + '</div>';
     }).join('');
-    if (b.zahlen && b.zahlen.length) html += '<div class="card gold"><div class="eyebrow">Vorschläge für den Spickzettel</div>' + b.zahlen.map(function (z) { return '<p><b>' + esc(z.k) + ':</b> ' + nb(z.vorschlag) + (z.grund ? ' <small class="muted">(' + esc(z.grund) + ')</small>' : '') + '</p>'; }).join('') + '<p class="note">Übernommen wird erst nach deiner Bestätigung im Chat.</p></div>';
+    if (b.zahlen && b.zahlen.length) html += '<div class="card gold"><div class="eyebrow">Vorschläge für den Spickzettel</div>' + b.zahlen.map(function (z) { return '<p><b>' + esc(z.k) + ':</b> ' + nb(z.vorschlag) + (z.grund ? ' <small class="muted">(' + esc(z.grund) + ')</small>' : '') + '</p>'; }).join('') + (b.zahlenErledigt ? '<p class="ok-t"><b>✓ Am ' + esc(b.zahlenErledigt) + ' in den Spickzettel übernommen.</b></p>' : '<p class="note">Übernommen wird erst nach deiner Bestätigung im Chat.</p>') + '</div>';
     view.innerHTML = html;
   }
 
