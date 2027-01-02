@@ -99,8 +99,8 @@ window.F_FACH[8] = {
     { t: 'Schädliche Verwendung – der teure Fehler', h: `
 <p>Wird ein Riester-Vertrag gekündigt und das Guthaben ausgezahlt, liegt eine <strong>schädliche Verwendung</strong> vor: Alle Zulagen und die Steuervorteile müssen zurückgezahlt werden, die Erträge sind zu versteuern. Dasselbe gilt grundsätzlich bei Wegzug ins Nicht-EU-Ausland. Im Todesfall kann das Guthaben förderunschädlich auf einen Riester-Vertrag des Ehepartners übertragen werden; andere Erben erhalten es nur abzüglich der Förderung.</p>
 <div class="bsp"><b>Beispiel:</b> Vertrag seit 2012, eingezahlt 7.200 € Eigenbeiträge, 2.250 € Zulagen, Steuervorteil 1.100 €, Guthaben 10.500 €. Bei Kündigung gehen 3.350 € Förderung zurück, die Erträge sind zu versteuern – vom Guthaben bleibt deutlich weniger als die Eigenbeiträge plus Wertzuwachs.</div>` },
-    { t: 'Was sich ab 2027 ändert', h: `
-<ul><li><strong>Keine Neuabschlüsse</strong> mehr nach dem 31.12.2026.</li>
+    { t: 'Was seit 2027 gilt', h: `
+<ul><li><strong>Keine Neuabschlüsse</strong> mehr seit dem 01.01.2027.</li>
 <li><strong>Weiterlaufen:</strong> Bestandsverträge laufen mit der alten Förderung weiter.</li>
 <li><strong>Wechsel in die neue Förderung:</strong> per Erklärung gegenüber dem Anbieter; der Vertrag bleibt, die neuen Zulagen (bis 540 € Grundzulage, 1:1-Kinderzulage bis 300 €) gelten dann. Bisherige Förderung muss nicht zurückgezahlt werden. Alte und neue Förderung lassen sich nicht kombinieren.</li>
 <li><strong>Übertragung:</strong> Das Guthaben kann förderunschädlich in ein Altersvorsorgedepot oder ein Garantieprodukt übertragen werden – nicht umkehrbar. Kosten und Garantie des Altvertrags vorher prüfen.</li></ul>` },
@@ -113,7 +113,7 @@ window.F_FACH[8] = {
     { t: 'Praxisbezug BBBank', h: `
 <p>Bei der BBBank ist Union Investment der Riester-Partner. Jeder Bestandsvertrag ist 2027 ein Gesprächsanlass. Deine Rolle: dem Berater helfen, die drei Wege fair zu vergleichen – und zu zeigen, wo eine Versicherungslösung mit lebenslanger Rente passt.</p>` }
   ],
-  lt: { text: 'Die Grundzulage bei Riester beträgt {0}. Für ab 2008 geborene Kinder gibt es {1} Kinderzulage. Der Mindesteigenbeitrag beträgt {2} des Vorjahresbruttos abzüglich Zulagen. Bis zu {3} können zu Beginn als Einmalbetrag entnommen werden. Bei Kündigung liegt eine {4} Verwendung vor. Neuabschlüsse sind bis {5} möglich.',
+  lt: { text: 'Die Grundzulage bei Riester beträgt {0}. Für ab 2008 geborene Kinder gibt es {1} Kinderzulage. Der Mindesteigenbeitrag beträgt {2} des Vorjahresbruttos abzüglich Zulagen. Bis zu {3} können zu Beginn als Einmalbetrag entnommen werden. Bei Kündigung liegt eine {4} Verwendung vor. Neuabschlüsse waren nur bis {5} möglich.',
     g: [['175 €', '154 €', '540 €'], ['300 €', '185 €', '138 €'], ['4 %', '2 %', '6 %'], ['30 %', '50 %', '20 %'], ['schädliche', 'förderliche', 'steuerfreie'], ['31.12.2026', '30.06.2027', '31.12.2025']] },
   fall: { t: 'Riester-Kunde will kündigen', s: `<p>Herr Ö., 47, Elektriker, verheiratet, zwei Kinder (2009 und 2012 geboren). Er zahlt seit 2010 monatlich 40 € in einen Riester-Fondssparplan und sagt: „Das bringt nichts, ich kündige.“</p>`,
     l: `<ul><li><b>Kündigung</b> wäre schädliche Verwendung: Zulagen und Steuervorteile gehen zurück.</li><li><b>Prüfen:</b> Hat er bisher die vollen Zulagen bekommen? Mit 480 € Eigenbeitrag im Jahr erreicht er bei mittlerem Einkommen die 4 % vermutlich nicht – die Zulagen wurden gekürzt.</li><li><b>Neue Förderung:</b> Bei 480 € erhielte er 180 € + 30 € = 210 € Grundzulage, dazu Kinderzulage, solange Kindergeld gezahlt wird.</li><li><b>Optionen:</b> Wechsel in die neue Förderung im bestehenden Vertrag oder Übertragung ins Altersvorsorgedepot. Entscheidung nach Kosten, Restlaufzeit (20 Jahre) und Risikobereitschaft.</li></ul>` },
@@ -124,7 +124,7 @@ window.F_FACH[9] = {
   min: 13,
   teile: [
     { t: 'Ziel und Konstruktion', h: `
-<p>Mit dem Gesetz zur Reform der privaten Altersvorsorge (Bundestag 27.03.2026, Bundesrat 08.05.2026) ersetzt das <strong>Altersvorsorgedepot</strong> ab 01.01.2027 die Riester-Rente für Neuverträge. Ziele: einfachere Förderung, höhere Renditechancen durch kapitalmarktnahe Anlage, niedrigere Kosten und ein größerer Kreis von Förderberechtigten.</p>
+<p>Mit dem Gesetz zur Reform der privaten Altersvorsorge (Bundestag 27.03.2026, Bundesrat 08.05.2026) ersetzt das <strong>Altersvorsorgedepot</strong> seit 01.01.2027 die Riester-Rente für Neuverträge. Ziele: einfachere Förderung, höhere Renditechancen durch kapitalmarktnahe Anlage, niedrigere Kosten und ein größerer Kreis von Förderberechtigten.</p>
 <p>Es bleibt bei der Logik von Schicht 2: Förderung beim Einzahlen, volle Besteuerung der geförderten Leistungen im Alter.</p>` },
     { t: 'Die Förderung im Detail', h: `
 <table class="tbl"><thead><tr><th>Baustein</th><th>Regel</th></tr></thead><tbody>
@@ -158,8 +158,8 @@ window.F_FACH[9] = {
     { t: 'Praxisbezug BBBank', h: `
 <p>Die drei stärksten Zielgruppen: Familien (Kinderzulage), Berufseinsteiger (Bonus und hohe Quote bei kleinen Beiträgen) und Riester-Bestandskunden. Für Bankberater gilt: Die Förderung ist einfach erklärbar – „Bis zu 540 Euro im Jahr, plus 300 je Kind“.</p>` }
   ],
-  lt: { text: 'Das Altersvorsorgedepot startet am {0}. Auf die ersten 360 € Eigenbeitrag gibt es {1} Zulage. Die maximale Grundzulage beträgt {2}. Je Kind gibt es höchstens {3}. Der Mindestbeitrag liegt bei {4} im Jahr. Je Vertrag können höchstens {5} im Jahr eingezahlt werden. Im Standarddepot gilt ein Kostendeckel von {6}.',
-    g: [['01.01.2027', '01.07.2027', '01.01.2026'], ['50 %', '25 %', '100 %'], ['540 €', '175 €', '600 €'], ['300 €', '185 €', '540 €'], ['120 €', '60 €', '360 €'], ['6.840 €', '1.800 €', '2.100 €'], ['1,0 %', '1,5 %', '0,5 %']] },
+  lt: { text: 'Das Altersvorsorgedepot gibt es seit dem {0}. Auf die ersten 360 € Eigenbeitrag gibt es {1} Zulage. Die maximale Grundzulage beträgt {2}. Je Kind gibt es höchstens {3}. Der Mindestbeitrag liegt bei {4} im Jahr. Je Vertrag können höchstens {5} im Jahr eingezahlt werden. Im Standarddepot gilt ein Kostendeckel von {6}.',
+    g: [['01.01.2027', '01.07.2026', '01.01.2026'], ['50 %', '25 %', '100 %'], ['540 €', '175 €', '600 €'], ['300 €', '185 €', '540 €'], ['120 €', '60 €', '360 €'], ['6.840 €', '1.800 €', '2.100 €'], ['1,0 %', '1,5 %', '0,5 %']] },
   fall: { t: 'Junge Familie und Förderung', s: `<p>Familie K.: Mutter 31, Erzieherin in Teilzeit; Vater 33, Beamter; zwei Kinder (2 und 5). Sie wollen „etwas für später“ tun, haben aber nur 100 € im Monat übrig.</p>`,
     l: `<ul><li><b>Aufteilung:</b> Zwei Verträge mit je 50 € (600 € im Jahr) bringen mehr als ein Vertrag mit 100 €.</li><li><b>Mutter (Kindergeld):</b> Grundzulage 240 € + Kinderzulage 2 × 300 € = 840 €.</li><li><b>Vater:</b> Grundzulage 240 € (Beamter, förderberechtigt mit Einwilligung).</li><li><b>Summe:</b> 1.200 € Eigenbeitrag + 1.080 € Zulagen = 2.280 € im Jahr – fast doppelt so viel wie eingezahlt.</li><li><b>Hinweis:</b> Die Kinderzulage läuft, solange Kindergeld gezahlt wird. Produkt (Standarddepot, ohne oder mit Garantie) nach Risikobereitschaft wählen.</li></ul>` },
   quellen: [['Bundesfinanzministerium – Reform der privaten Altersvorsorge', 'https://www.bundesfinanzministerium.de'], ['Bundesgesetzblatt 2026 I Nr. 156', 'https://www.recht.bund.de'], ['Stiftung Warentest – Altersvorsorgedepot', 'https://www.test.de']]
@@ -183,18 +183,18 @@ window.F_FACH[10] = {
 <li><strong>Einmalbetrag:</strong> bis zu 30 % zu Beginn.</li></ul>
 <p>Hier liegt der Kern der Versicherungsberatung: Ein Auszahlplan endet, das Leben vielleicht nicht. Heute 65-Jährige haben eine erhebliche Chance, älter als 85 zu werden.</p>` },
     { t: 'Frühstart-Rente', h: `
-<p>Der Staat zahlt für Kinder vom 6. bis zum 18. Lebensjahr <strong>10 € im Monat</strong> in ein Vorsorgedepot (Bundestag 16.10.2026, Bundesrat 20.11.2026, Inkrafttreten 01.01.2027). Den Anfang machen die Jahrgänge 2020 und 2021; danach kommt jedes Jahr der Jahrgang der Sechsjährigen hinzu. Ältere Kinder erhalten keine Förderung. Eltern können das Depot in begrenzter Höhe privat aufstocken. Ab der Volljährigkeit geht es in die steuerlich geförderte private Altersvorsorge über. Eröffnen Eltern kein Depot, legt der Staat das Geld in einer Auffanglösung an.</p>
+<p>Der Staat zahlt für Kinder vom 6. bis zum 18. Lebensjahr <strong>10 € im Monat</strong> in ein Vorsorgedepot (in Kraft seit 01.01.2027). Den Anfang machen die Jahrgänge 2020 und 2021, für 2020 rückwirkend ab 2026; danach kommt jedes Jahr der Jahrgang der Sechsjährigen hinzu. Ältere Kinder erhalten keine Förderung. Eltern schließen ein Standarddepot auf den Namen des Kindes ab; die Förderung beantragt der Anbieter. Sie können das Depot in begrenzter Höhe privat aufstocken. Ab der Volljährigkeit geht es in die steuerlich geförderte private Altersvorsorge über. Eröffnen Eltern kein Depot, legt der Staat das Geld in einer Auffanglösung an.</p>
 <p>Über 12 Jahre kommen 1.440 € zusammen – bei 6 % Rendite bis zum 67. Lebensjahr ein fünfstelliger Betrag. Für die Beratung ist die Frühstart-Rente vor allem ein <strong>Anlass für Familiengespräche</strong>.</p>` },
     { t: 'Fallstricke', h: `
-<ul><li><strong>Vorregistrierungen</strong> sind keine Verträge. Abschluss erst ab 01.01.2027.</li>
+<ul><li><strong>Vorregistrierungen</strong> aus dem Jahr 2026 sind keine Verträge. Der Abschluss ist erst seit 01.01.2027 möglich und muss eigens erfolgen.</li>
 <li><strong>Kostenvergleich:</strong> Effektivkosten aus dem Basisinformationsblatt nehmen, nicht nur Fondskosten.</li>
 <li><strong>Garantie für junge Kunden:</strong> Bei 40 Jahren Laufzeit kostet eine 100-%-Garantie viel Rendite – ehrlich beraten.</li></ul>` },
     { t: 'Praxisbezug BBBank', h: `
-<p>Welche AVD-Produkte die BBBank anbietet, klärst du in der Einarbeitung. Union Investment bietet UniVorsorge Basis, Pro und Garantie, die Württembergische ZukunftsGarant, ZukunftsDepot und ein Online-Standarddepot. Deine Stärke ist die Auszahlphase: lebenslange Rente und Garantie.</p>` }
+<p>Die BBBank bietet das Altersvorsorgedepot von Union Investment an: UniVorsorge Basis und eine Variante mit 100 % Kapitalgarantie. Die Württembergische hat ZukunftsGarant, ZukunftsDepot und ein Online-Standarddepot; ob sie über die BBBank vermittelt werden, klärst du intern. Deine Stärke ist die Auszahlphase: lebenslange Rente und Garantie.</p>` }
   ],
   lt: { text: 'Im Standarddepot dürfen zwei Jahre vor Rentenbeginn höchstens {0} im chancenreichen Fonds liegen. Garantieprodukte garantieren {1} der Beiträge und Zulagen. Die Auszahlung beginnt frühestens mit {2}. Ein Auszahlplan muss mindestens bis {3} laufen. Die Frühstart-Rente beträgt {4} im Monat. Sie wird für Kinder von {5} Jahren gezahlt.',
     g: [['30 %', '50 %', '10 %'], ['80 % oder 100 %', '50 % oder 75 %', '90 %'], ['65', '62', '60'], ['85', '80', '90'], ['10 €', '25 €', '50 €'], ['6 bis 18', '0 bis 18', '3 bis 16']] },
-  fall: { t: '64-Jährige und der Auszahlplan', s: `<p>Frau B., 58, hat ein großes Fondsdepot und will ab 65 monatlich Geld entnehmen. Sie fragt, warum sie eine Rentenversicherung brauchen sollte.</p>`,
+  fall: { t: '58-Jährige und der Auszahlplan', s: `<p>Frau B., 58, hat ein großes Fondsdepot und will ab 65 monatlich Geld entnehmen. Sie fragt, warum sie eine Rentenversicherung brauchen sollte.</p>`,
     l: `<ul><li><b>Risiko Langlebigkeit:</b> Ein Auszahlplan, der bis 85 geplant ist, endet mit 85. Lebt sie länger, fehlt das Geld.</li><li><b>Risiko Reihenfolge:</b> Fallen die Kurse in den ersten Entnahmejahren, sinkt das Kapital überproportional.</li><li><b>Lösung:</b> Kombination – ein Teil als lebenslange Rente (Sofortrente oder aufgeschobene Rente) als sichere Grundlage, der Rest flexibel im Depot.</li><li><b>Ehrlich bleiben:</b> Die Rentenversicherung kostet, und bei frühem Tod bleibt ohne Rentengarantiezeit wenig. Garantiezeit wählen, wenn Hinterbliebene wichtig sind.</li></ul>` },
   quellen: [['Bundesfinanzministerium – Altersvorsorgedepot', 'https://www.bundesfinanzministerium.de'], ['Bundesregierung – Frühstart-Rente', 'https://www.bundesregierung.de'], ['Union Investment – UniVorsorge', 'https://www.union-investment.de'], ['Württembergische – Altersvorsorgedepot', 'https://www.wuerttembergische.de']]
 };

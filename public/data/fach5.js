@@ -97,7 +97,7 @@ window.F_FACH[23] = {
 <table class="tbl"><tbody>
 <tr><td><b>Altersvorsorge (Schicht 3)</b></td><td>Fondsgebundene Rentenversicherung mit wählbarer Garantie (Genius Vorsorge), Sofortrente</td></tr>
 <tr><td><b>Basisrente</b></td><td>Genius Vorsorge als Basisrente</td></tr>
-<tr><td><b>Geförderte Vorsorge ab 2027</b></td><td>ZukunftsGarant, ZukunftsDepot, Standarddepot</td></tr>
+<tr><td><b>Geförderte Vorsorge (seit 2027)</b></td><td>ZukunftsGarant, ZukunftsDepot, Standarddepot</td></tr>
 <tr><td><b>Biometrie</b></td><td>Berufsunfähigkeit, Risikoleben, weitere Absicherungen</td></tr></tbody></table>
 <p>Tarife, Bedingungen und Annahmerichtlinien ändern sich; maßgeblich sind immer die aktuellen internen Unterlagen.</p>` },
     { t: 'Fallstricke', h: `

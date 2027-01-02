@@ -6,9 +6,9 @@ einwaende: [
  { id:'k-rente-reicht', wer:'Kunde', titel:'„Die gesetzliche Rente reicht mir.“',
    kern:'Nicht widersprechen – gemeinsam nachrechnen.',
    antwort:'„Das ist gut möglich – und wenn es so ist, ist das eine gute Nachricht. Haben Sie Ihre letzte Renteninformation griffbereit? Dann rechnen wir in fünf Minuten aus, was davon netto übrig bleibt, nach Kranken- und Pflegebeitrag und Steuer. Danach wissen Sie es sicher.“',
-   warum:'Zahlen überzeugen mehr als Behauptungen. Die Bruttorente aus der Renteninformation minus rund 11 % KV/PV und Steuer zeigt oft eine Lücke, die der Kunde selbst entdeckt.' },
+   warum:'Zahlen überzeugen mehr als Behauptungen. Die Bruttorente aus der Renteninformation minus rund 12 bis 13 % für Kranken- und Pflegeversicherung und minus Steuer zeigt oft eine Lücke, die der Kunde selbst entdeckt.' },
  { id:'k-riester-kuendigen', wer:'Kunde', titel:'„Riester war doch ein Reinfall, ich kündige.“',
-   kern:'Kündigung ist die teuerste Option – ab 2027 gibt es bessere Wege.',
+   kern:'Kündigung ist die teuerste Option – seit 2027 gibt es bessere Wege.',
    antwort:'„Ich verstehe den Frust, die Erträge waren bei vielen Verträgen enttäuschend. Bei einer Kündigung müssten Sie aber alle Zulagen und Steuervorteile zurückzahlen. Seit 2027 gibt es drei bessere Wege: weiterlaufen lassen, in die neue Förderung wechseln oder das Guthaben förderunschädlich in ein Altersvorsorgedepot übertragen. Schauen wir uns an, was Ihr Vertrag garantiert?“',
    warum:'Anerkennen, Risiko der Kündigung klar benennen, Alternativen zeigen. Immer Garantiezins, Kosten und Restlaufzeit prüfen.' },
  { id:'k-versicherung-teuer', wer:'Kunde', titel:'„Rentenversicherungen sind viel zu teuer.“',
@@ -104,14 +104,14 @@ schulungen: [
             ['4 Min','Prüfkriterien','Garantiezins, Kosten, Restlaufzeit, Risikobereitschaft, Zulagenhöhe bisher vs. neu.'],
             ['3 Min','Übung','Kundin 34, Riester seit 2012, 30 € im Monat: Was bringt die neue Förderung? (Neu: 50 % auf 360 € = 180 €. Alt: 175 € nur bei Mindesteigenbeitrag von 4 % des Vorjahreseinkommens, sonst gekürzt.)'],
             ['1 Min','Merksatz','„Riester-Kunden zuerst anrufen – bevor die Konkurrenz es tut.“'] ],
-   kern:['Neuabschluss nur bis 31.12.2026','Übertrag förderunschädlich, aber unumkehrbar','Kündigung kostet Zulagen und Steuervorteile'] }
+   kern:['Seit 01.01.2027 keine Neuabschlüsse mehr','Übertrag förderunschädlich, aber unumkehrbar','Kündigung kostet Zulagen und Steuervorteile'] }
 ],
 
 anlass: [
  { anlass:'Baufinanzierung', thema:'Todesfall- und Dienstunfähigkeitsabsicherung', frage:'„Wenn einem von Ihnen etwas passiert – wer zahlt dann die Rate weiter?“', loesung:'Risikoleben (fallende Summe), BU mit DU-Klausel', achtung:'Gesundheitsfragen sorgfältig; über Kreuz bei Unverheirateten', bbbank:true },
  { anlass:'Berufsstart im öffentlichen Dienst', thema:'DU-Absicherung und erste Altersvorsorge', frage:'„Wissen Sie, was als Anwärter bei Dienstunfähigkeit passiert?“', loesung:'BU mit echter DU-Klausel, Altersvorsorgedepot mit 200 € Bonus', achtung:'Spezielle Klausel für Polizei, Feuerwehr, Justizvollzug', bbbank:true },
  { anlass:'Verbeamtung auf Lebenszeit / Beförderung', thema:'BU erhöhen, Altersvorsorge ausbauen', frage:'„Ihr Einkommen ist gestiegen – passt Ihre Absicherung noch?“', loesung:'Nachversicherungsgarantie nutzen, Basisrente oder AVD', achtung:'Fristen der Nachversicherungsgarantie', bbbank:true },
- { anlass:'Riester-Vertrag im Bestand', thema:'Neue Förderung ab 2027', frage:'„Haben Sie schon gehört, was sich 2027 bei Ihrem Riester-Vertrag ändert?“', loesung:'Behalten, Förderwechsel oder Übertrag in ZukunftsGarant/-Depot', achtung:'Garantie und Kosten des Altvertrags prüfen; nicht kündigen', bbbank:true },
+ { anlass:'Riester-Vertrag im Bestand', thema:'Neue Förderung seit 2027', frage:'„Haben Sie schon gehört, welche neuen Möglichkeiten es seit Januar für Ihren Riester-Vertrag gibt?“', loesung:'Behalten, Förderwechsel oder Übertrag in einen neuen Vertrag – je nach Produktangebot der Bank', achtung:'Garantie und Kosten des Altvertrags prüfen; nicht kündigen', bbbank:true },
  { anlass:'Geburt eines Kindes', thema:'Kinderzulage, Frühstart-Rente, Hinterbliebene', frage:'„Wussten Sie, dass der Staat für Ihr Kind bis zu 300 Euro im Jahr dazugibt?“', loesung:'AVD mit Kinderzulage, Risikoleben, Frühstart-Rente ab 6', achtung:'Kinderzulage beim Elternteil mit Kindergeld', bbbank:false },
  { anlass:'Fällige Lebensversicherung, Erbe, Abfindung', thema:'Lebenslanges Einkommen, Generationen', frage:'„Soll dieses Geld Ihr Einkommen im Ruhestand sichern oder einmal an Ihre Kinder gehen?“', loesung:'Sofortrente, Rentenversicherung mit Rentengarantiezeit, Bezugsrecht', achtung:'Steuer der Kapitalauszahlung; Generationengestaltung mit Anwalt/Notar', bbbank:true },
  { anlass:'Ruhestand in den nächsten 10 Jahren', thema:'Rentenlücke netto, Pflege', frage:'„Was bleibt Ihnen nach Krankenkasse und Steuer von der Rente?“', loesung:'Lückenrechnung, Rentenbaustein, Pflegezusatz', achtung:'KVdR-Status und Besteuerungsanteil klären', bbbank:true },
@@ -172,7 +172,7 @@ einarbeitung: {
   { an:'Führungskraft', fragen:['Woran wird mein Erfolg in den ersten 6 Monaten gemessen?','Welche Filialen und Berater sind für den Start besonders wichtig?','Wie sieht die Zusammenarbeit mit der Regionalleitung der BBBank aus?','Welche Freiheiten habe ich bei Schulungsformaten?'] },
   { an:'Kollegen im Außendienst', fragen:['Was hättest du in deinen ersten Wochen gern gewusst?','Welche Kurzschulungen kommen bei Bankberatern am besten an?','Welche Einwände hörst du am häufigsten?'] },
   { an:'Innendienst', fragen:['Wie läuft ein Antrag vom Angebot bis zur Police?','Wo finde ich aktuelle Tarife, Annahmerichtlinien und Unterlagen?','Wer hilft bei Risikovoranfragen?'] },
-  { an:'BBBank', fragen:['Welche AVD-Produkte bietet die BBBank ab 2027 an?','Wie werden Vorsorgethemen in der Bank heute angestoßen?','Welche Kundengruppen haben Vorrang?'] }
+  { an:'BBBank', fragen:['Dürfen neben UniVorsorge auch AVD-Produkte der Württembergischen vermittelt werden?','Wo seht ihr die Rolle der Württembergischen: Absicherung, lebenslange Renten, Generationenberatung?','Wie werden Vorsorgethemen in der Bank heute angestoßen?','Welche Kundengruppen haben Vorrang?'] }
  ],
  selbstcheck:[
   'Ich kann die Rechengrößen 2027 ohne Nachschauen nennen.',
@@ -191,13 +191,14 @@ einarbeitung: {
 },
 
 vergleich: {
- stand:'Stand 13.12.2026 – vor Gesprächen immer aktuelle Basisinformationsblätter prüfen',
+ stand:'Stand 02.01.2027 – vor Gesprächen immer aktuelle Basisinformationsblätter prüfen',
  spalten:['Union Investment (UniVorsorge)','Württembergische'],
  zeilen:[
   ['Standarddepot','UniVorsorge Basis: aktive Aktien- und Renten-ETFs, Effektivkosten ca. 0,65 % (Angabe Union)','Standarddepot: Welt-Aktien-ETF + Geldmarktfonds, ab 10 €/Monat, nur online, Rentengarantiezeit fest 10 Jahre'],
   ['Ohne Garantie','UniVorsorge Pro: aktiv gemanagtes Welt-Aktienportfolio, Ablaufmanagement ab 10 Jahren vor Rentenbeginn; Effektivkosten 1,50 % laut Auskunft an Vergleichsportale','ZukunftsDepot: über 60 Fonds, bis zu 10 gleichzeitig, Fondsbaskets, wählbares Umschichten vor Rentenbeginn, Rentengarantiezeit 0/10/20 Jahre'],
   ['Mit Garantie','UniVorsorge Garantie: 100 % auf Beiträge und Zulagen, ausgewogenes Portfolio; Effektivkosten 1,50 % laut Auskunft','ZukunftsGarant: 80 % oder 100 %, Sicherungsguthaben + Wertsicherungsfonds Genius Strategie + Fonds; Garantieplan und Ablaufmanagement'],
-  ['Vertrieb','Exklusiv über genossenschaftliche Banken, ohne Ausgabeaufschlag','Mit Beratung (Garant, Depot), Standarddepot online'],
+  ['Vertrieb','Über genossenschaftliche Banken, ohne Ausgabeaufschlag; bei der BBBank seit 02.01.2027 im Online-Banking (Basis und Garantievariante)','Mit Beratung (Garant, Depot), Standarddepot online'],
+  ['Kosten und Aktionen','150 € Vorsorgebonus bei Abschluss bis 30.06.2027 (Bedingungen: u. a. Sparplan, Registrierung, Mindestsparleistung)','Zum Jahreswechsel laut Vergleichsportalen noch keine Kosten veröffentlicht – interne Unterlagen nutzen'],
   ['Auszahlung','Nach Gesetz: ab 65, Rente oder Auszahlplan bis mind. 85, bis 30 % Kapital','Lebenslange Rente mit garantierter Mindestrente und Rentenfaktor oder Auszahlplan bis mind. 85; Rentengarantiezeit'],
   ['Riester-Übertrag','Übertrag aus UniProfiRente ins UniVorsorge möglich','Eingehender Übertrag ohne Gebühren der Württembergischen'],
   ['Stärke','Fondskompetenz, Bekanntheit in Genossenschaftsbanken, günstiges Standardprodukt','Garantie mit Sicherungsvermögen, lebenslange Rente, Kombination mit Absicherung (BU/DU, Hinterbliebene, Pflege)']
@@ -206,7 +207,7 @@ vergleich: {
   'Für renditeorientierte Kunden mit langem Horizont ist ein günstiges Depot oft die bessere Wahl – sag das offen.',
   'Für sicherheitsorientierte Kunden (häufig im öffentlichen Dienst) und für alle, die lebenslanges Einkommen wollen, ist die Versicherungslösung stark.',
   'Union und Württembergische ergänzen sich: Fondsvermögen hier, lebenslange Rente und Absicherung dort.',
-  'Bei der BBBank vor dem ersten Termin klären, welche AVD-Produkte die Bank tatsächlich anbietet.'
+  'Die BBBank bewirbt das AVD von Union Investment. Vor dem ersten Termin intern klären, ob und wie Produkte der Württembergischen dazu passen.'
  ]
 }
 };

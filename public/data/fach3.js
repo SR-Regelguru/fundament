@@ -35,7 +35,7 @@ window.F_FACH[11] = {
   lt: { text: 'An erster Stelle stehen {0} Risiken. Die BU-Rente sollte etwa {1} des Nettoeinkommens abdecken. Eine Risikolebensversicherung sollte mindestens die {2} decken. Die {3} der Baufinanzierung ist die beste Brücke zum Vorsorgethema. Ein häufiger Fehler ist es, mit dem {4} statt mit dem Bedarf zu beginnen.',
     g: [['existenzbedrohende', 'steuerliche', 'renditeorientierte'], ['70 bis 80 %', '30 bis 40 %', '100 %'], ['Restschuld', 'Grundschuld', 'Monatsrate'], ['Haushaltsrechnung', 'Schufa-Auskunft', 'Grundbuchauszug'], ['Produkt', 'Anlass', 'Zinssatz']] },
   fall: { t: 'Ein Termin, drei Anlässe', s: `<p>Ehepaar M. (beide 42, zwei Kinder, er Beamter, sie angestellt) kommt zur Anschlussfinanzierung (Restschuld 180.000 €). Nebenbei erwähnen sie, dass der Riester-Vertrag der Frau „irgendwie läuft“ und die Mutter des Mannes gerade ins Pflegeheim gezogen ist.</p>`,
-    l: `<ul><li><b>Priorität 1 – Absicherung der Restschuld:</b> Gibt es Risikolebensversicherungen und BU/DU? Ohne Absicherung zuerst hier ansetzen.</li><li><b>Priorität 2 – Riester:</b> Termin zur Prüfung der drei Wege ab 2027 vereinbaren.</li><li><b>Priorität 3 – Pflege:</b> Die Erfahrung mit der Mutter ist ein natürlicher Gesprächsanlass für die eigene Pflegevorsorge – sensibel ansprechen, nicht im selben Termin abschließen.</li><li><b>Ergebnis:</b> ein klarer nächster Schritt mit Datum statt drei halbe Themen.</li></ul>` },
+    l: `<ul><li><b>Priorität 1 – Absicherung der Restschuld:</b> Gibt es Risikolebensversicherungen und BU/DU? Ohne Absicherung zuerst hier ansetzen.</li><li><b>Priorität 2 – Riester:</b> Termin zur Prüfung der drei Wege vereinbaren.</li><li><b>Priorität 3 – Pflege:</b> Die Erfahrung mit der Mutter ist ein natürlicher Gesprächsanlass für die eigene Pflegevorsorge – sensibel ansprechen, nicht im selben Termin abschließen.</li><li><b>Ergebnis:</b> ein klarer nächster Schritt mit Datum statt drei halbe Themen.</li></ul>` },
   quellen: [['Verbraucherzentrale – Wichtige Versicherungen', 'https://www.verbraucherzentrale.de'], ['BaFin – Versicherungen verstehen', 'https://www.bafin.de']]
 };
 
@@ -57,11 +57,11 @@ Effektivkosten 1,5 % → rund 151.900 €<br><br>
 Der Unterschied zwischen 0,3 und 1,5 % beträgt fast 38.000 € – mehr als die Hälfte der Einzahlungen.</div>
 <p>Die faire Folgerung: Kosten sind ein echtes Argument. Eine Versicherungslösung muss mit ihren Zusatzleistungen überzeugen – Garantie, lebenslange Rente, Hinterbliebenenschutz, Steuervorteil in der Auszahlung –, nicht mit Kostenvergleichen, die sie verliert.</p>` },
     { t: 'Union Investment im Überblick', h: `
-<p>Union Investment ist die Fondsgesellschaft der genossenschaftlichen FinanzGruppe. Für das Altersvorsorgedepot bietet sie die Produktfamilie <strong>UniVorsorge</strong> an, nach eigenen Angaben exklusiv über Volksbanken und Raiffeisenbanken, ohne Ausgabeaufschlag:</p>
+<p>Union Investment ist die Fondsgesellschaft der genossenschaftlichen FinanzGruppe. Für das Altersvorsorgedepot bietet sie die Produktfamilie <strong>UniVorsorge</strong> an, vertrieben über die genossenschaftlichen Banken, ohne Ausgabeaufschlag:</p>
 <ul><li><strong>Basis</strong> als Standarddepot (Effektivkosten laut Union rund 0,65 %)</li>
 <li><strong>Pro</strong> ohne Garantie mit aktivem Management (rund 1,50 % laut Auskunft an Vergleichsportale)</li>
 <li><strong>Garantie</strong> mit 100 % Beitragsgarantie (rund 1,50 %)</li></ul>
-<p>Werte sind Stand Ende 2026 und vor jedem Gespräch im aktuellen Basisinformationsblatt zu prüfen.</p>` },
+<p>Werte sind Stand Anfang Januar 2027 und vor jedem Gespräch im aktuellen Basisinformationsblatt zu prüfen. Zum Start zahlt Union einmalig 150 € Vorsorgebonus bei Abschluss bis 30.06.2027; Voraussetzung sind unter anderem ein Sparplan, eine Registrierung und eine Mindestsparleistung im ersten Jahr (laut Berichten 600 €).</p>` },
     { t: 'Die Württembergische im Überblick', h: `
 <ul><li><strong>ZukunftsGarant:</strong> Garantieprodukt mit 80 oder 100 %, Kombination aus Sicherungsguthaben, Wertsicherungsfonds und Fonds; Beiträge von 120 bis 6.840 € im Jahr; Ablaufmanagement und lebenslange Rente mit wählbarer Rentengarantiezeit.</li>
 <li><strong>ZukunftsDepot:</strong> ohne Garantie, große Fondsauswahl, bis zu zehn Fonds gleichzeitig.</li>
@@ -69,11 +69,11 @@ Der Unterschied zwischen 0,3 und 1,5 % beträgt fast 38.000 € – mehr als die
 <li>Riester-Übertragungen in die neuen Verträge ohne eigene Gebühren der Württembergischen.</li></ul>
 <p>Für 2027 hat die Württembergische Leben die Gesamtverzinsung im Sicherungsvermögen auf durchschnittlich 3,66 % angehoben.</p>` },
     { t: 'Fair positionieren', h: `
-<ul><li><strong>Nicht gegeneinander ausspielen:</strong> Union und Württembergische sind beide Partner im genossenschaftlichen Verbund.</li>
+<ul><li><strong>Rollen kennen:</strong> Union Investment gehört zur genossenschaftlichen FinanzGruppe. Die Württembergische (W&amp;W) ist Kooperationspartner der BBBank, aber kein Verbundunternehmen – der Versicherer der FinanzGruppe ist die R+V. Trotzdem nicht gegeneinander ausspielen.</li>
 <li><strong>Zielgruppen trennen:</strong> renditeorientiert und flexibel → Depot; sicherheitsorientiert, lebenslanges Einkommen gewünscht, Hinterbliebene absichern → Versicherungslösung.</li>
 <li><strong>Kombination:</strong> Viele Kunden profitieren von beidem.</li></ul>` },
     { t: 'Praxisbezug BBBank', h: `
-<p>Kläre in der Einarbeitung, welche AVD-Produkte die BBBank anbietet und wie die Zusammenarbeit mit Union Investment geregelt ist. Erst dann lässt sich die Rolle der Württembergischen im Altersvorsorgedepot genau beschreiben. Deine Glaubwürdigkeit bei Beratern steigt, wenn du das Fondsgeschäft der Bank respektierst.</p>` }
+<p>Die BBBank wirbt für das Altersvorsorgedepot von Union Investment (UniVorsorge Basis und eine Garantievariante). Kläre in den ersten Tagen, ob die Württembergische dort eigene AVD-Produkte anbieten darf oder ob dein Schwerpunkt bei Absicherung, lebenslangen Renten und Generationenberatung liegt. Deine Glaubwürdigkeit bei Beratern steigt, wenn du das Fondsgeschäft der Bank respektierst.</p>` }
   ],
   lt: { text: 'Alle Kosten zusammen zeigen die {0}. Sie stehen im {1}. Bei 200 € monatlich über 30 Jahre kostet der Unterschied zwischen 0,3 % und 1,5 % fast {2}. Union Investment bietet das AVD unter dem Namen {3} an. Das Garantieprodukt der Württembergischen heißt {4}.',
     g: [['Effektivkosten', 'Fondskosten', 'Abschlusskosten'], ['Basisinformationsblatt', 'Versicherungsschein', 'Jahresbericht'], ['38.000 €', '3.800 €', '72.000 €'], ['UniVorsorge', 'UniProfiRente', 'UniGarant'], ['ZukunftsGarant', 'Genius Vorsorge', 'ZukunftsDepot']] },
@@ -88,7 +88,7 @@ window.F_FACH[13] = {
     { t: 'Basisrente: Konstruktion', h: `
 <p>Die Basisrente (früher Rürup-Rente, § 10 Abs. 1 Nr. 2b EStG) gehört zur Schicht 1 und funktioniert wie eine private gesetzliche Rente: Sie zahlt eine lebenslange Rente frühestens ab 62, ist nicht vererbbar (außer an Ehepartner und kindergeldberechtigte Kinder über eine Hinterbliebenenrente), nicht beleihbar, nicht übertragbar und nicht kapitalisierbar. Dafür ist sie in der Ansparphase stark steuerbegünstigt und vor Pfändung weitgehend geschützt.</p>` },
     { t: 'Steuerlicher Spielraum', h: `
-<p>Seit 2023 sind Beiträge innerhalb des Höchstbetrags zu 100 % als Sonderausgaben abziehbar. Der Höchstbetrag (2026: 30.826 €, 2027 rechnerisch 32.308 €, bei Zusammenveranlagung doppelt) wird aber gekürzt:</p>
+<p>Seit 2023 sind Beiträge innerhalb des Höchstbetrags zu 100 % als Sonderausgaben abziehbar. Der Höchstbetrag (2027: 32.308 €, bei Zusammenveranlagung doppelt) wird aber gekürzt:</p>
 <ul><li><strong>Angestellte:</strong> um Arbeitnehmer- und Arbeitgeberbeitrag zur gesetzlichen Rentenversicherung.</li>
 <li><strong>Beamte:</strong> um einen fiktiven Rentenbeitrag (18,6 % der Bezüge), weil sie ohne eigene Beiträge eine Versorgung erhalten.</li>
 <li><strong>Selbstständige ohne Pflichtversicherung:</strong> keine Kürzung.</li></ul>

@@ -11,7 +11,7 @@ window.F_FACH[1] = {
 <p>Das Grundprinzip heißt <strong>nachgelagerte Besteuerung</strong>: Was in der Ansparphase steuerlich entlastet wird, wird im Alter versteuert. Für die Schichten 1 und 2 gilt das vollständig oder fast vollständig, für Schicht 3 nicht – dort zahlt man aus versteuertem Einkommen ein und wird im Alter entsprechend milder besteuert.</p>` },
     { t: 'Die drei Schichten im Vergleich', h: `
 <table class="tbl"><thead><tr><th></th><th>Schicht 1</th><th>Schicht 2</th><th>Schicht 3</th></tr></thead><tbody>
-<tr><td><b>Beispiele</b></td><td>Gesetzliche Rente, Beamtenversorgung, Versorgungswerke, Basisrente</td><td>Betriebsrente, Riester (Bestand), Altersvorsorgedepot ab 2027</td><td>Private Renten- und Lebensversicherung, Fondspolice, Depot</td></tr>
+<tr><td><b>Beispiele</b></td><td>Gesetzliche Rente, Beamtenversorgung, Versorgungswerke, Basisrente</td><td>Betriebsrente, Riester (Bestand), Altersvorsorgedepot (seit 2027)</td><td>Private Renten- und Lebensversicherung, Fondspolice, Depot</td></tr>
 <tr><td><b>Förderung</b></td><td>Sonderausgabenabzug bis zum Höchstbetrag</td><td>Steuer- und SV-Freiheit (bAV) bzw. Zulagen und Sonderausgaben</td><td>keine</td></tr>
 <tr><td><b>Besteuerung im Alter</b></td><td>Besteuerungsanteil (2027: 84,5 %), Pensionen voll</td><td>voll (§ 22 Nr. 5 EStG bzw. § 19 EStG)</td><td>Rente: Ertragsanteil; Kapital: Ertrag, ggf. hälftig</td></tr>
 <tr><td><b>Flexibilität</b></td><td>keine: nicht vererbbar, nicht beleihbar, nicht kapitalisierbar</td><td>eingeschränkt</td><td>hoch</td></tr>
@@ -22,7 +22,7 @@ window.F_FACH[1] = {
 <ul>
 <li><strong>Beitragsbemessungsgrenze (BBG) Rentenversicherung</strong> – 2027: 8.850 € im Monat bzw. 106.200 € im Jahr. Nur Einkommen bis zu dieser Grenze ist beitragspflichtig und baut Rentenansprüche auf. Wer mehr verdient, hat zwangsläufig eine größere Lücke im Verhältnis zum letzten Gehalt.</li>
 <li><strong>BBG Kranken- und Pflegeversicherung</strong> – 2027: 6.375 € im Monat. Sie ist außerdem Bezugsgröße für das maximale Krankengeld.</li>
-<li><strong>Versicherungspflichtgrenze (JAEG)</strong> – 2027: 84.150 € im Jahr. Erst darüber können Angestellte in die PKV wechseln. Für Versicherte, die schon Ende 2002 privat versichert waren, gilt eine niedrigere besondere Grenze.</li>
+<li><strong>Versicherungspflichtgrenze (JAEG)</strong> – 2027: 84.150 € im Jahr. Erst darüber können Angestellte in die PKV wechseln. Für bereits privat Versicherte gibt es Bestandsgrenzen: 80.550 € (am 31.12.2026 wegen Überschreitens der Grenze in der PKV) und 72.900 € (schon am 31.12.2002 in der PKV).</li>
 <li><strong>Bezugsgröße</strong> – 2027: 4.130 € im Monat. An ihr hängen unter anderem der Freibetrag für Betriebsrenten in der Krankenversicherung (1/20, also 206,50 €) und Mindestbeiträge für freiwillig Versicherte.</li>
 <li><strong>Durchschnittsentgelt</strong> – 2027 vorläufig 53.452 €. Wer genau so viel verdient, erhält einen Entgeltpunkt.</li>
 </ul>` },
@@ -47,7 +47,7 @@ Vergleich: Das Gehalt liegt bei 9.500 €, ein Jahr Arbeit „kauft“ knapp 85 
   lt: { text: 'Seit dem {0} gilt das Prinzip der {1} Besteuerung. Beiträge zur Basisrente gehören zur Schicht {2}. Je mehr Förderung ein Produkt erhält, desto {3} ist es. Die BBG der Rentenversicherung liegt 2027 bei {4} im Monat. Wer genau das Durchschnittsentgelt verdient, erhält {5} Entgeltpunkt. Der KV-Freibetrag für Betriebsrenten beträgt 2027 {6}.',
     g: [['Alterseinkünftegesetz 2005', 'Rentenreformgesetz 1992', 'Betriebsrentenstärkungsgesetz'], ['nachgelagerten', 'vorgelagerten', 'pauschalen'], ['1', '2', '3'], ['unflexibler', 'flexibler', 'teurer'], ['8.850 €', '6.375 €', '7.550 €'], ['einen', 'einen halben', 'zwei'], ['206,50 €', '197,75 €', '187,25 €']] },
   fall: { t: 'Kundin mit gemischter Vorsorge', s: `<p>Sabine, 41, Verwaltungsangestellte bei einer Kommune in Bayern, 4.200 € brutto. Sie hat die gesetzliche Rente, eine Zusatzversorgung über die Kommune, einen Riester-Vertrag seit 2011 und ein kleines Fondsdepot. Sie fragt: „Bin ich gut aufgestellt?“</p>`,
-    l: `<ul><li><b>Schicht 1:</b> gesetzliche Rente – Höhe aus der Renteninformation ablesen.</li><li><b>Schicht 2:</b> Zusatzversorgung (Pflicht, Punktemodell) und Riester. Beide sind im Alter voll steuerpflichtig und in der KV beitragspflichtig (Riester nicht in der KVdR).</li><li><b>Schicht 3:</b> Depot – flexibel, aber ohne lebenslange Garantie.</li><li><b>Vorgehen:</b> Alle Bausteine netto zusammenrechnen und mit dem Wunscheinkommen vergleichen. Ab 2027 prüfen, ob der Riester-Vertrag in die neue Förderung wechselt oder ins Altersvorsorgedepot übertragen wird.</li><li><b>Lücke außerhalb der Rente:</b> Absicherung bei Berufsunfähigkeit ansprechen – Angestellte im öffentlichen Dienst haben nur die gesetzliche Erwerbsminderungsrente.</li></ul>` },
+    l: `<ul><li><b>Schicht 1:</b> gesetzliche Rente – Höhe aus der Renteninformation ablesen.</li><li><b>Schicht 2:</b> Zusatzversorgung (Pflicht, Punktemodell) und Riester. Beide sind im Alter voll steuerpflichtig und in der KV beitragspflichtig (Riester nicht in der KVdR).</li><li><b>Schicht 3:</b> Depot – flexibel, aber ohne lebenslange Garantie.</li><li><b>Vorgehen:</b> Alle Bausteine netto zusammenrechnen und mit dem Wunscheinkommen vergleichen. Prüfen, ob der Riester-Vertrag in die neue Förderung wechselt oder ins Altersvorsorgedepot übertragen wird.</li><li><b>Lücke außerhalb der Rente:</b> Absicherung bei Berufsunfähigkeit ansprechen – Angestellte im öffentlichen Dienst haben nur die gesetzliche Erwerbsminderungsrente.</li></ul>` },
   quellen: [['Alterseinkünftegesetz – Überblick BMF', 'https://www.bundesfinanzministerium.de'], ['Sozialversicherungsrechengrößen 2027', 'https://www.bundesregierung.de'], ['§ 22 EStG', 'https://www.gesetze-im-internet.de/estg/__22.html']]
 };
 
@@ -63,8 +63,8 @@ window.F_FACH[2] = {
     { t: 'Woher Entgeltpunkte kommen', h: `
 <ul>
 <li><strong>Beitragszeiten aus Beschäftigung:</strong> maximal rund 2 EP pro Jahr wegen der BBG.</li>
-<li><strong>Kindererziehungszeiten:</strong> Für ab 1992 geborene Kinder drei Jahre, insgesamt rund 3 EP je Kind. Für vor 1992 geborene Kinder bisher 2,5 Jahre; mit der Mütterrente III gibt es ab 2027 einen weiteren halben Punkt (Auszahlung voraussichtlich ab 2028 rückwirkend).</li>
-<li><strong>Pflege von Angehörigen:</strong> Die Pflegekasse zahlt Beiträge, wenn mindestens Pflegegrad 2 vorliegt und mindestens 10 Stunden an zwei Tagen pro Woche gepflegt wird.</li>
+<li><strong>Kindererziehungszeiten:</strong> Für ab 1992 geborene Kinder drei Jahre, insgesamt rund 3 EP je Kind. Für vor 1992 geborene Kinder waren es bis 2026 2,5 Jahre; mit der Mütterrente III gibt es seit 2027 einen weiteren halben Punkt (Auszahlung ab 2028 rückwirkend).</li>
+<li><strong>Pflege von Angehörigen:</strong> Die Pflegekasse zahlt Beiträge, wenn mindestens Pflegegrad 2 vorliegt und mindestens 10 Stunden an zwei Tagen pro Woche gepflegt wird. Seit 2027 endet das mit der Regelaltersgrenze der Pflegeperson.</li>
 <li><strong>Grundrentenzuschlag:</strong> Wer mindestens 33 Jahre Grundrentenzeiten mit niedrigem Verdienst hat, erhält einen Zuschlag – einkommensgeprüft, automatisch.</li>
 <li><strong>Versorgungsausgleich:</strong> Bei Scheidung werden die in der Ehe erworbenen Anrechte geteilt. Das kann die Rente deutlich senken oder erhöhen.</li>
 </ul>` },
@@ -75,7 +75,7 @@ Zum Vergleich die Standardrente mit 45 Punkten: 45 × 42,52 € = 1.913,40 €. 
 <p>Wichtig: Die Renteninformation zeigt eine Hochrechnung ohne künftige Rentenanpassungen und unter der Annahme gleichbleibender Beiträge. Ab 55 kommt jedes dritte Jahr eine ausführlichere Rentenauskunft.</p>` },
     { t: 'Rentenniveau und Haltelinie', h: `
 <p>Das <strong>Rentenniveau</strong> (Sicherungsniveau vor Steuern) setzt die Standardrente ins Verhältnis zum Durchschnittsverdienst. Gesetzlich gilt bis 2031 eine Haltelinie von 48 %. Es beschreibt kein individuelles Versorgungsniveau: Wer überdurchschnittlich verdient, erreicht deutlich weniger als 48 % seines letzten Bruttos, weil nur Einkommen bis zur BBG zählt.</p>
-<p>Die Alterssicherungskommission hat 2026 Empfehlungen vorgelegt; ein Referentenentwurf existiert seit Ende November 2026. Beschlossen ist noch nichts – im Gespräch deshalb immer zwischen geltendem Recht und Plänen unterscheiden.</p>` },
+<p>Die Alterssicherungskommission hat 2026 Empfehlungen vorgelegt; ein Referentenentwurf existiert seit Ende November 2026, das Kabinett will 2027 entscheiden. Beschlossen ist noch nichts – im Gespräch deshalb immer zwischen geltendem Recht und Plänen unterscheiden.</p>` },
     { t: 'Fallstricke', h: `
 <ul>
 <li><strong>Brutto ist nicht netto:</strong> Von der Bruttorente gehen Kranken- und Pflegeversicherung und gegebenenfalls Steuern ab – oft 10 bis 20 %.</li>
@@ -111,7 +111,7 @@ window.F_FACH[3] = {
 <li>Wer nach der Regelaltersgrenze weiterarbeitet, erhält seit 2026 bis 2.000 € Arbeitslohn im Monat steuerfrei (<strong>Aktivrente</strong>). Für Selbstständige und Beamte gilt das nicht.</li>
 <li>Wer den Rentenbeginn hinausschiebt, erhält 0,5 % Zuschlag je Monat. Weiterzahlung von Beiträgen nach Rentenbeginn erhöht die Rente ebenfalls.</li></ul>` },
     { t: 'Besteuerung der gesetzlichen Rente', h: `
-<p>Der <strong>Besteuerungsanteil</strong> hängt vom Jahr des Rentenbeginns ab: 2026 84 %, 2027 84,5 %, danach jährlich 0,5 Prozentpunkte mehr bis 100 % für Rentenbeginn 2058. Der steuerfreie Teil wird im Jahr nach Rentenbeginn als fester Eurobetrag festgeschrieben – künftige Rentenerhöhungen sind voll steuerpflichtig.</p>
+<p>Der <strong>Besteuerungsanteil</strong> hängt vom Jahr des Rentenbeginns ab: 2027 84,5 %, danach jährlich 0,5 Prozentpunkte mehr bis 100 % für Rentenbeginn 2058. Der steuerfreie Teil wird im Jahr nach Rentenbeginn als fester Eurobetrag festgeschrieben – künftige Rentenerhöhungen sind voll steuerpflichtig.</p>
 <div class="bsp"><b>Beispiel:</b> Rentenbeginn 2027, Jahresrente 19.200 €. Steuerfrei bleiben 15,5 % = 2.976 € – dauerhaft als Betrag. Steigt die Rente später auf 21.000 €, sind 18.024 € steuerpflichtig.</div>
 <p>Ob tatsächlich Steuer anfällt, hängt vom Gesamteinkommen ab. Nach Abzug von Kranken- und Pflegebeiträgen und Pauschbeträgen bleibt eine Durchschnittsrente allein oft knapp über dem Grundfreibetrag.</p>` },
     { t: 'Fallstricke', h: `
@@ -137,12 +137,12 @@ window.F_FACH[4] = {
 <ul><li><strong>unter 3 Stunden:</strong> volle Erwerbsminderung</li>
 <li><strong>3 bis unter 6 Stunden:</strong> teilweise Erwerbsminderung (halbe Rente). Ist der Teilzeitarbeitsmarkt verschlossen, wird in der Praxis oft trotzdem die volle Rente gezahlt.</li>
 <li><strong>6 Stunden und mehr:</strong> keine Rente – auch wenn der eigene Beruf nicht mehr geht.</li></ul>
-<p>Versicherungsrechtlich nötig sind 5 Jahre Wartezeit und 3 Jahre Pflichtbeiträge in den letzten 5 Jahren vor Eintritt der Erwerbsminderung. Wer lange selbstständig war oder nicht gearbeitet hat, verliert dadurch oft den Anspruch. Nur für vor 1961 Geborene gibt es noch eine Berufsunfähigkeitsrente mit Berufsschutz.</p>` },
+<p>Versicherungsrechtlich nötig sind 5 Jahre Wartezeit und 3 Jahre Pflichtbeiträge in den letzten 5 Jahren vor Eintritt der Erwerbsminderung. Wer lange selbstständig war oder nicht gearbeitet hat, verliert dadurch oft den Anspruch. Nur für vor dem 02.01.1961 Geborene gibt es noch eine Berufsunfähigkeitsrente mit Berufsschutz.</p>` },
     { t: 'Höhe der EM-Rente', h: `
 <p>Damit junge Erwerbsgeminderte nicht leer ausgehen, wird eine <strong>Zurechnungszeit</strong> angerechnet: Man wird so gestellt, als hätte man bis zu einem bestimmten Alter weiter mit dem bisherigen Durchschnitt Beiträge gezahlt – bei Rentenbeginn 2027 bis 66 Jahre und 4 Monate, bis 2031 steigend auf 67. Trotzdem fällt ein Abschlag von bis zu 10,8 % an.</p>
-<p>Im Bundesschnitt liegen neue volle EM-Renten deutlich unter 1.200 € brutto. Hinzuverdienst ist begrenzt: bei voller EM 2026 rund 20.764 € im Jahr. Die Renten werden meist befristet für bis zu drei Jahre bewilligt und müssen dann neu beantragt werden.</p>` },
+<p>Im Bundesschnitt liegen neue volle EM-Renten deutlich unter 1.200 € brutto. Hinzuverdienst ist begrenzt: bei voller EM 2027 rund 21.680 € im Jahr, bei teilweiser EM mindestens rund 43.370 €. Die Renten werden meist befristet für bis zu drei Jahre bewilligt und müssen dann neu beantragt werden.</p>` },
     { t: 'Hinterbliebenenrenten', h: `
-<ul><li><strong>Große Witwenrente:</strong> 55 % der Rente des Verstorbenen (60 % im alten Recht: Ehe vor 2002 und ein Partner vor dem 02.01.1962 geboren). Voraussetzung: Alter von derzeit gut 46 Jahren (bis 2029 steigend auf 47), Erziehung eines Kindes unter 18 oder eigene Erwerbsminderung.</li>
+<ul><li><strong>Große Witwenrente:</strong> 55 % der Rente des Verstorbenen (60 % im alten Recht: Ehe vor 2002 und ein Partner vor dem 02.01.1962 geboren). Voraussetzung: Alter von 46 Jahren und 8 Monaten bei einem Todesfall 2027 (bis 2029 steigend auf 47), Erziehung eines Kindes unter 18 oder eigene Erwerbsminderung.</li>
 <li><strong>Kleine Witwenrente:</strong> 25 %, höchstens 24 Monate (im alten Recht unbefristet).</li>
 <li><strong>Waisenrente:</strong> Halbwaise 10 %, Vollwaise 20 % zuzüglich Zuschlag; bis 18, in Ausbildung bis 27.</li>
 <li><strong>Ehe von unter einem Jahr:</strong> In der Regel kein Anspruch (Versorgungsehe), außer bei Unfalltod.</li>
@@ -207,7 +207,7 @@ window.F_KARTEN = (window.F_KARTEN || []).concat([
   ['f01b', 1, 3, 'Wie viele Entgeltpunkte erwirbt jemand 2027 maximal im Jahr?', 'Knapp 2 (106.200 ÷ 53.452 ≈ 1,99)', 'Die BBG begrenzt das beitragspflichtige Entgelt und damit die Punkte.', ['Genau 1', '3', 'Unbegrenzt']],
   ['f01c', 1, 3, 'Woraus ergibt sich der Basisrenten-Höchstbetrag 2027?', '24,7 % der BBG der Knappschaft (130.800 €) = 32.308 €', 'Der Höchstbetrag ist an die knappschaftliche Rentenversicherung gekoppelt.', ['18,6 % der BBG Rente', '25 % des Durchschnittsentgelts', 'Ein fester Betrag von 20.000 €']],
   ['f01d', 1, 3, 'Welche Rechengröße bestimmt den KV-Freibetrag für Betriebsrenten?', 'Die Bezugsgröße (1/20 davon)', '2027: 4.130 € ÷ 20 = 206,50 €.', ['Die JAEG', 'Die BBG Rente', 'Das Durchschnittsentgelt']],
-  ['f02a', 2, 3, 'Wie viele Entgeltpunkte gibt es für die Erziehung eines ab 1992 geborenen Kindes?', 'Rund 3 Entgeltpunkte (drei Jahre)', 'Für vor 1992 geborene Kinder gibt es mit der Mütterrente III ab 2027 ebenfalls drei Jahre.', ['1 Entgeltpunkt', '2 Entgeltpunkte', '5 Entgeltpunkte']],
+  ['f02a', 2, 3, 'Wie viele Entgeltpunkte gibt es für die Erziehung eines ab 1992 geborenen Kindes?', 'Rund 3 Entgeltpunkte (drei Jahre)', 'Für vor 1992 geborene Kinder gibt es durch die Mütterrente III seit 2027 ebenfalls drei Jahre.', ['1 Entgeltpunkt', '2 Entgeltpunkte', '5 Entgeltpunkte']],
   ['f02b', 2, 3, 'Ab wann gibt es Rentenpunkte für die Pflege von Angehörigen?', 'Ab Pflegegrad 2 und mindestens 10 Stunden an zwei Tagen pro Woche', 'Die Pflegekasse zahlt dann Beiträge an die Rentenversicherung.', ['Ab Pflegegrad 1 ohne Mindeststunden', 'Nur bei Pflegegrad 5', 'Nur bei Pflege im eigenen Haushalt']],
   ['f02c', 2, 3, 'Wie viele Jahre Grundrentenzeiten sind für den Grundrentenzuschlag mindestens nötig?', '33 Jahre', 'Der Zuschlag ist einkommensgeprüft und wird automatisch berechnet.', ['25 Jahre', '35 Jahre', '45 Jahre']],
   ['f02d', 2, 3, 'Was passiert mit Rentenanrechten bei einer Scheidung?', 'Sie werden im Versorgungsausgleich geteilt', 'Die in der Ehe erworbenen Anrechte werden hälftig aufgeteilt.', ['Sie verfallen', 'Sie bleiben vollständig beim Erwerber', 'Sie gehen an die Kinder']],

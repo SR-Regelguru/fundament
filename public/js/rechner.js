@@ -40,7 +40,7 @@
     return 82.5 + 0.5 * (jahr - 2023);
   }
 
-  var K = { // Rechengrößen (Stand 13.12.2026)
+  var K = { // Rechengrößen (Stand 02.01.2027)
     rentenwert: 42.52, kvAllg: 14.6, zusatz: 2.9, pv: 3.6, pvKinderlos: 4.5,
     witweFb: 1122.53, witweFbKind: 238.11, durchschnitt2027: 53452,
     basis2026: 30826, basis2027: 32308, bbgRv2027: 106200, bbgKv2027: 76500, rv: 18.6
@@ -113,7 +113,7 @@
         '<hr>' + kv('Wunsch netto', eur(wunsch)) +
         kv('<b>Monatliche Lücke</b>', '<span class="' + (luecke > 0 ? 'bad-t' : 'ok-t') + '">' + eur(luecke) + '</span>') +
         (luecke > 0 ? kv('Kapitalbedarf bis ' + get(el, 'bis') + ' (ohne Zins, ohne Inflation)', eur(luecke * 12 * jahre)) : '') +
-        '<div class="note">Steuer nach Grundtarif 2026 (§ 32a EStG) ohne Soli und Kirchensteuer; Werbungskosten- und Sonderausgabenpauschale berücksichtigt. Der steuerfreie Rentenanteil wird hier vereinfacht auf die volle Rente angewandt. KVdR: halber allgemeiner Beitrag plus halber Zusatzbeitrag, Pflege voll. Bei freiwilliger GKV sind auch andere Einkünfte beitragspflichtig.</div>';
+        '<div class="note">Steuer nach § 32a EStG (Tarif 2026, gilt Anfang 2027 vorerst weiter) ohne Soli und Kirchensteuer; Werbungskosten- und Sonderausgabenpauschale berücksichtigt. Der steuerfreie Rentenanteil wird hier vereinfacht auf die volle Rente angewandt. KVdR: halber allgemeiner Beitrag plus halber Zusatzbeitrag, Pflege voll. Bei freiwilliger GKV sind auch andere Einkünfte beitragspflichtig.</div>';
     }
   };
 
@@ -179,7 +179,7 @@
   R.basis = {
     titel: 'Basisrente: Steuerspielraum', sub: 'Höchstbetrag, Kürzung, Steuerersparnis',
     form: function () {
-      return select('jahr', 'Jahr', [['2026', '2026 (Höchstbetrag 30.826 €)'], ['2027', '2027 (rechnerisch 32.308 €)']], '2027') +
+      return select('jahr', 'Jahr', [['2027', '2027 (Höchstbetrag 32.308 €)'], ['2026', '2026 (30.826 €, für die Steuererklärung 2026)']], '2027') +
         select('status', 'Status', [['an', 'Angestellt (rentenversicherungspflichtig)'], ['beamt', 'Beamtin/Beamter'], ['selbst', 'Selbstständig ohne Pflichtversicherung']], 'an') +
         check('verh', 'Verheiratet, Zusammenveranlagung (doppelter Höchstbetrag, hier nur ein Einkommen)', false) +
         field('brutto', 'Bruttojahreseinkommen (€)', '70.000') +

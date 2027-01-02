@@ -4,7 +4,7 @@
   var S = window.Store, Z = window.F_ZAHLEN, P = window.F_PRAXIS, W = window.F_WISSEN, RE = window.F_RECHNER;
   var view = document.getElementById('view');
   var START_JOB = '2027-01-04';
-  var VERSION = '1.2.0';
+  var VERSION = '1.3.0';
 
   // ---------- Daten ----------
   var CARDS = (window.F_KARTEN || []).map(function (k) { return { id: k[0], l: k[1], lv: k[2], q: k[3], a: k[4], x: k[5], d: k[6] }; });
@@ -720,6 +720,7 @@
     var html = '<h1>Wissen</h1><div class="seg" style="margin-bottom:12px">' + [['zahlen', 'Zahlen'], ['briefing', 'Briefing'], ['bibliothek', 'Bibliothek'], ['rechner', 'Rechner'], ['glossar', 'Glossar'], ['radar', 'Radar'], ['quellen', 'Quellen']].map(function (t) { return '<button data-t="' + t[0] + '" class="' + (tab === t[0] ? 'on' : '') + '">' + t[1] + '</button>'; }).join('') + '</div>';
     if (tab === 'zahlen') {
       html += '<p class="muted2">Spickzettel Zahlen 2027 · Stand ' + esc(Z.stand) + '. Jede Zahl mit Status und Quelle.</p><p class="note">' + ['gilt', 'beschlossen', 'geplant', 'prognose'].map(badge).join(' ') + '</p>';
+      if (W.neu) html += '<details class="neu"><summary>' + esc(W.neu.titel) + ' <small class="muted">(' + W.neu.punkte.length + ')</small></summary><div class="inner">' + W.neu.punkte.map(function (n) { return '<a class="item" href="#/bibliothek/' + n[2] + '"><span class="grow"><span class="t">' + esc(n[0]) + '</span><br><span class="s">' + esc(n[1]) + '</span></span><span class="chev">›</span></a>'; }).join('') + '</div></details>';
       Z.gruppen.forEach(function (g, gi) {
         html += '<details' + (gi === 0 ? ' open' : '') + '><summary>' + esc(g.titel) + ' <small class="muted">(' + g.werte.length + ')</small></summary><div class="inner">' + g.werte.map(function (w) {
           var q = Z.quellen[w.q];

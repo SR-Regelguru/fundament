@@ -5,9 +5,9 @@ window.F_LEKTIONEN = [
   praxis:{ route:'#/praxis/antritt', label:'Antritt: Muster-Vorstellung (30 Sekunden) lesen und einmal laut sprechen' },
   impuls:`<p>Jede Vorsorgefrage lässt sich in ein Raster einordnen: das <strong>Drei-Schichten-Modell</strong>. Es sortiert nicht nach Anbieter, sondern danach, wie der Staat fördert und besteuert.</p>
 <ul><li><strong>Schicht 1 – Basisversorgung:</strong> gesetzliche Rente, Beamtenversorgung, Versorgungswerke, Basisrente. Beiträge sind bis zum Höchstbetrag absetzbar, Leistungen werden nachgelagert versteuert. Dafür nicht vererbbar und nicht kapitalisierbar.</li>
-<li><strong>Schicht 2 – Zusatzversorgung:</strong> betriebliche Altersversorgung, Riester und ab 2027 das Altersvorsorgedepot. Förderung beim Einzahlen, volle Steuer beim Auszahlen.</li>
+<li><strong>Schicht 2 – Zusatzversorgung:</strong> betriebliche Altersversorgung, Riester (Bestand) und seit 2027 das Altersvorsorgedepot. Förderung beim Einzahlen, volle Steuer beim Auszahlen.</li>
 <li><strong>Schicht 3 – private Vorsorge:</strong> Rentenversicherungen, Lebensversicherungen, Depot. Keine Förderung, dafür flexibel und im Alter günstig besteuert.</li></ul>
-<p>Dazu kommen die <strong>Rechengrößen</strong>, die du sicher wissen musst. Für 2027: BBG Rente 8.850 € im Monat, BBG Kranken- und Pflegeversicherung 6.375 €, Versicherungspflichtgrenze 84.150 € im Jahr, Rentenwert 42,52 €, Ø Zusatzbeitrag 2,9 %. Pflege 3,6 %, für Kinderlose 4,5 % (Pflegereform, vom Bundesrat am 18.12.2026 gebilligt).</p>
+<p>Dazu kommen die <strong>Rechengrößen</strong>, die du sicher wissen musst. Für 2027: BBG Rente 8.850 € im Monat, BBG Kranken- und Pflegeversicherung 6.375 €, Versicherungspflichtgrenze 84.150 € im Jahr, Rentenwert 42,52 €, Ø Zusatzbeitrag 2,9 %. Pflege 3,6 %, für Kinderlose 4,5 %.</p>
 <p><em>Tipp für dein Auftreten:</em> Wer diese Zahlen ohne Nachschauen nennt, wirkt bei Bankberatern sofort kompetent. Den Spickzettel findest du unter Wissen.</p>` },
 
 { nr:2, datum:'2026-12-15', phase:'Vorbereitung', modul:'Gesetzliche Rente', titel:'Gesetzliche Rente I: So entsteht die Rente', min:30,
@@ -28,12 +28,12 @@ window.F_LEKTIONEN = [
 <li><strong>Hinzuverdienst:</strong> neben Altersrenten seit 2023 unbegrenzt.</li>
 <li><strong>Aktivrente:</strong> seit 2026 bis 2.000 € Arbeitslohn im Monat steuerfrei, wer nach der Regelaltersgrenze weiterarbeitet.</li></ul>
 <p><strong>Steuer:</strong> Wer 2027 in Rente geht, versteuert 84,5 % der Rente. Der steuerfreie Teil wird als Eurobetrag eingefroren, jede Erhöhung ist voll steuerpflichtig. Volle Besteuerung erst ab Rentenbeginn 2058.</p>
-<p><strong>Mütterrente III:</strong> ab 2027 ein halber Punkt mehr je vor 1992 geborenem Kind, ausgezahlt voraussichtlich ab 2028 rückwirkend.</p>` },
+<p><strong>Mütterrente III:</strong> seit 2027 ein halber Punkt mehr je vor 1992 geborenem Kind, ausgezahlt ab 2028 rückwirkend.</p>` },
 
 { nr:4, datum:'2026-12-17', phase:'Vorbereitung', modul:'Gesetzliche Rente', titel:'Erwerbsminderung und Hinterbliebene', min:30,
   praxis:{ route:'#/wissen/rechner/witwe', label:'Rechner: Witwenrente mit Einkommensanrechnung ansehen' },
   impuls:`<p>Die gesetzliche Absicherung bei Krankheit und Tod ist dünner, als viele glauben.</p>
-<ul><li><strong>Erwerbsminderung:</strong> Voll nur, wer auf dem allgemeinen Arbeitsmarkt weniger als 3 Stunden täglich arbeiten kann. Kein Berufsschutz für nach 1961 Geborene. Voraussetzungen: 5 Jahre Wartezeit, 3 Jahre Pflichtbeiträge in den letzten 5 Jahren.</li>
+<ul><li><strong>Erwerbsminderung:</strong> Voll nur, wer auf dem allgemeinen Arbeitsmarkt weniger als 3 Stunden täglich arbeiten kann. Kein Berufsschutz für alle, die ab dem 02.01.1961 geboren sind. Voraussetzungen: 5 Jahre Wartezeit, 3 Jahre Pflichtbeiträge in den letzten 5 Jahren.</li>
 <li><strong>Zurechnungszeit:</strong> Bei Rentenbeginn 2027 wird so gerechnet, als hätte man bis 66 Jahre und 4 Monate gearbeitet. Abschlag bis 10,8 %.</li>
 <li><strong>Witwenrente:</strong> groß 55 %, klein 25 % für höchstens 24 Monate. Eigenes Nettoeinkommen über 1.122,53 € wird zu 40 % angerechnet.</li>
 <li><strong>Waisenrente:</strong> bis 18, in Ausbildung bis 27 – meist wenig Geld.</li></ul>
@@ -66,9 +66,9 @@ window.F_LEKTIONEN = [
 
 { nr:8, datum:'2026-12-21', phase:'Vorbereitung', modul:'Riester und AVD', titel:'Riester im Bestand: behalten, wechseln oder übertragen?', min:30,
   praxis:{ route:'#/praxis/einwaende/k-riester-kuendigen', label:'Einwand und Musterantwort lesen: „Riester war doch ein Reinfall, ich kündige.“' },
-  impuls:`<p>Riester-Neuverträge gibt es nur noch bis 31.12.2026. Millionen Bestandsverträge laufen weiter – und sind ab 2027 ein riesiger Beratungsanlass.</p>
+  impuls:`<p>Seit dem 01.01.2027 gibt es keine neuen Riester-Verträge mehr. Millionen Bestandsverträge laufen weiter – und sind jetzt ein riesiger Beratungsanlass.</p>
 <p><strong>Was der Bestand ist:</strong> Grundzulage 175 €, Kinderzulage 185 € bzw. 300 €, Sonderausgaben bis 2.100 €, 100 % Beitragsgarantie, Auszahlung ab 62 mit bis zu 30 % Kapital. Leistungen voll steuerpflichtig.</p>
-<p><strong>Drei Wege ab 2027:</strong></p>
+<p><strong>Drei Wege:</strong></p>
 <ol><li><strong>Weiterlaufen lassen</strong> – sinnvoll bei hohem Garantiezins und weitgehend bezahlten Kosten.</li>
 <li><strong>In die neue Förderung wechseln</strong> – per Erklärung gegenüber dem Anbieter, Vertrag und Konditionen bleiben, bisherige Zulagen müssen nicht zurückgezahlt werden. Alte und neue Förderung lassen sich nicht kombinieren.</li>
 <li><strong>Guthaben übertragen</strong> in ein Altersvorsorgedepot oder Garantieprodukt – förderunschädlich, aber nicht umkehrbar.</li></ol>
@@ -76,7 +76,7 @@ window.F_LEKTIONEN = [
 
 { nr:9, datum:'2026-12-22', phase:'Vorbereitung', modul:'Riester und AVD', titel:'Altersvorsorgedepot I: die Förderung', min:30,
   praxis:{ route:'#/wissen/rechner/avd', label:'Rechner: Zulagen im AVD ansehen' },
-  impuls:`<p>Am 01.01.2027 startet das <strong>Altersvorsorgedepot</strong>. Gesetz: Bundestag 27.03.2026, Bundesrat 08.05.2026.</p>
+  impuls:`<p>Seit dem 01.01.2027 gibt es das <strong>Altersvorsorgedepot</strong>. Gesetz: Bundestag 27.03.2026, Bundesrat 08.05.2026.</p>
 <ul><li><strong>Grundzulage:</strong> 50 % auf die ersten 360 € Eigenbeitrag, 25 % bis 1.800 €. Maximal 540 € im Jahr.</li>
 <li><strong>Kinderzulage:</strong> 1 € je eingezahltem Euro, bis 300 € je Kind. Voll ab 25 € im Monat.</li>
 <li><strong>Berufseinsteiger:</strong> einmalig 200 € unter 25.</li>
@@ -92,7 +92,7 @@ window.F_LEKTIONEN = [
 <li><strong>Altersvorsorgedepot ohne Garantie:</strong> freie Auswahl aus Fonds, ETFs und bestimmten Staatsanleihen. Kein Kostendeckel.</li>
 <li><strong>Garantieprodukt:</strong> 80 % oder 100 % der Beiträge und Zulagen zum Rentenbeginn garantiert.</li></ul>
 <p><strong>Auszahlung:</strong> frühestens mit 65 (oder mit Bezug einer gesetzlichen Altersrente), spätestens mit 70. Lebenslange Rente oder Auszahlplan bis mindestens 85, bis zu 30 % Einmalbetrag.</p>
-<p><strong>Frühstart-Rente:</strong> Ab 2027 zahlt der Staat für Kinder von 6 bis 18 (ab Jahrgang 2020) 10 € im Monat in ein Standarddepot. Ein idealer Anlass für Familiengespräche.</p>
+<p><strong>Frühstart-Rente:</strong> Seit 2027 zahlt der Staat für Kinder von 6 bis 18 10 € im Monat in ein Standarddepot. Den Anfang machen die Jahrgänge 2020 und 2021. Ein idealer Anlass für Familiengespräche.</p>
 <p><em>Die Rolle der Versicherung:</em> Das Langlebigkeitsrisiko nach 85 deckt nur eine lebenslange Rente ab.</p>` },
 
 { nr:11, datum:'2026-12-24', phase:'Vorbereitung', modul:'Praxis', titel:'Heiligabend kurz: Wiederholung und Anlass-Matrix', min:15,
@@ -103,13 +103,13 @@ window.F_LEKTIONEN = [
 
 { nr:12, datum:'2026-12-25', phase:'Vorbereitung', modul:'Riester und AVD', titel:'Union Investment und Württembergische im Vergleich', min:20,
   praxis:{ route:'#/praxis/vergleich', label:'Vergleich und faire Positionierung lesen' },
-  impuls:`<p>In Genossenschaftsbanken ist <strong>Union Investment</strong> der Fondspartner. Ihre AVD-Produktfamilie heißt <strong>UniVorsorge</strong> (Basis, Pro, Garantie) und ist laut Union exklusiv über die genossenschaftlichen Banken erhältlich. Die <strong>Württembergische</strong> bietet ZukunftsGarant, ZukunftsDepot und ein Online-Standarddepot an.</p>
-<p>Bei der BBBank ist Union Investment der Riester-Partner, die Württembergische ist in der Partnerliste genannt. Einen konkreten AVD-Anbieter hatte die BBBank im Dezember 2026 noch nicht veröffentlicht – das klärst du in deiner Einarbeitung.</p>
+  impuls:`<p>In Genossenschaftsbanken ist <strong>Union Investment</strong> der Fondspartner. Ihre AVD-Produktfamilie heißt <strong>UniVorsorge</strong> (Basis, Pro, Garantie) und wird über die genossenschaftlichen Banken angeboten. Die <strong>Württembergische</strong> bietet ZukunftsGarant, ZukunftsDepot und ein Online-Standarddepot an.</p>
+<p><strong>Die BBBank hat sich öffentlich festgelegt:</strong> Ihr Altersvorsorgedepot kommt von Union Investment – UniVorsorge Basis, dazu eine Variante mit 100 % Kapitalgarantie, seit 02.01.2027 im Online-Banking. Die Württembergische steht auf dieser Seite nur in der Partnerliste. Ob ihre AVD-Produkte über die BBBank vermittelt werden, ist öffentlich nicht erkennbar – das ist deine wichtigste Frage für die ersten Tage.</p>
 <p><strong>Faire Positionierung:</strong> Nicht gegen Union arbeiten, sondern ergänzen. Depots sind oft günstiger. Die Versicherung punktet bei Sicherheit (Garantie mit Sicherungsvermögen), lebenslanger Rente mit garantiertem Rentenfaktor und Rentengarantiezeit. Wer Kunden fair beide Wege zeigt, gewinnt das Vertrauen der Berater.</p>` },
 
 { nr:13, datum:'2026-12-26', phase:'Vorbereitung', modul:'Basisrente und bAV', titel:'Basisrente und Betriebsrente aus Sicht der Beschäftigten', min:30,
   praxis:{ route:'#/wissen/rechner/basis', label:'Rechner: Steuerspielraum Basisrente ansehen' },
-  impuls:`<p><strong>Basisrente:</strong> Beiträge bis 30.826 € (2026) bzw. rechnerisch 32.308 € (2027) absetzbar – aber minus der Beiträge zur gesetzlichen Rente (Arbeitnehmer- und Arbeitgeberanteil). Bei Beamten wird der Höchstbetrag um einen fiktiven Rentenbeitrag von 18,6 % gekürzt. Rente frühestens ab 62, versteuert wie die gesetzliche Rente. Interessant für Gutverdiener und Beamte mit hohem Steuersatz.</p>
+  impuls:`<p><strong>Basisrente:</strong> Beiträge 2027 bis 32.308 € absetzbar – aber minus der Beiträge zur gesetzlichen Rente (Arbeitnehmer- und Arbeitgeberanteil). Bei Beamten wird der Höchstbetrag um einen fiktiven Rentenbeitrag von 18,6 % gekürzt. Rente frühestens ab 62, versteuert wie die gesetzliche Rente. Interessant für Gutverdiener und Beamte mit hohem Steuersatz.</p>
 <p><strong>Betriebsrente aus Entgeltumwandlung:</strong> Rechtsanspruch bis 4 % der BBG. 2027 sind 8.496 € steuerfrei und 4.248 € sozialabgabenfrei. Arbeitgeber geben 15 % dazu, soweit sie Abgaben sparen. Im Alter voll steuerpflichtig und in der Krankenversicherung beitragspflichtig (Freibetrag 206,50 €).</p>
 <p>Firmenkunden betreut die BBBank nicht – aber ihre Privatkunden sind Arbeitnehmer mit Fragen zur eigenen bAV und zur Zusatzversorgung im öffentlichen Dienst.</p>` },
 
@@ -142,14 +142,14 @@ window.F_LEKTIONEN = [
 
 { nr:17, datum:'2026-12-30', phase:'Vorbereitung', modul:'Absicherung', titel:'Absicherung I: Krankheit, BU und DU', min:30,
   praxis:{ route:'#/praxis/einwaende/k-bu-brauche-nicht', label:'Einwand und Musterantwort lesen: „Ich sitze im Büro, mir passiert nichts.“' },
-  impuls:`<p><strong>Krankheit:</strong> 6 Wochen Lohnfortzahlung, dann Krankengeld (70 % brutto, max. 90 % netto, bis 78 Wochen). 2027 höchstens 148,75 € brutto am Tag. Beamte erhalten ihre Besoldung weiter.</p>
+  impuls:`<p><strong>Krankheit:</strong> 6 Wochen Lohnfortzahlung, dann Krankengeld (70 % brutto, max. 90 % netto, bis 78 Wochen). 2027 höchstens 148,75 € brutto am Tag. Neu: Endet das Arbeitsverhältnis während der Krankheit, sinkt das Krankengeld auf 60 % des Nettos (mit Kind 67 %). Beamte erhalten ihre Besoldung weiter.</p>
 <p><strong>Berufsunfähigkeit:</strong> Mindestens 50 % für voraussichtlich 6 Monate im zuletzt ausgeübten Beruf. Häufigste Ursache sind <strong>psychische Erkrankungen (rund 32 %)</strong> – Unfälle sind unter 10 %. Das widerlegt „Ich sitze ja nur im Büro“.</p>
 <p><strong>Qualitätsmerkmale:</strong> Verzicht auf abstrakte Verweisung, Nachversicherungsgarantie, bei Beamten echte DU-Klausel. Gesundheitsfragen vollständig beantworten.</p>
 <p><strong>Alternativen</strong>, wenn BU nicht geht: Grundfähigkeits- oder Dread-Disease-Versicherung.</p>` },
 
 { nr:18, datum:'2026-12-31', phase:'Vorbereitung', modul:'Absicherung', titel:'Absicherung II: Pflege, Unfall, Todesfall', min:30,
   praxis:{ route:'#/wissen/rechner/pflege', label:'Rechner: Pflegelücke im Heim ansehen' },
-  impuls:`<p><strong>Pflege:</strong> Im Heim betrug der Eigenanteil im ersten Jahr im Bundesschnitt 3.364 € im Monat (Juli 2026). Die Pflegekasse senkt den Pflegeanteil mit Zuschlägen von 15 % bis 75 % je nach Dauer. Pflegegeld 2027 unverändert (PG 2–5: 347 bis 990 €). Neu ab 2027: Wer neu in Pflegegrad 1 eingestuft wird, erhält keinen Entlastungsbetrag mehr.</p>
+  impuls:`<p><strong>Pflege:</strong> Im Heim betrug der Eigenanteil im ersten Jahr im Bundesschnitt 3.364 € im Monat (Juli 2026). Die Pflegekasse senkt den Pflegeanteil mit Zuschlägen von 15 % bis 75 % je nach Dauer. Pflegegeld 2027 unverändert (PG 2–5: 347 bis 990 €). Neu seit 2027: Für neue Anträge gelten höhere Punktschwellen (Pflegegrad 2 ab 30 statt 27, Pflegegrad 3 ab 50 statt 47,5 Punkten), und neu Eingestufte in Pflegegrad 1 erhalten keinen Entlastungsbetrag mehr.</p>
 <p><strong>Private Lösungen:</strong> Pflegetagegeld (gefördert als Pflege-Bahr), Pflegekosten- und Pflegerentenversicherung. Leistungen sind steuerfrei. Kinder zahlen Elternunterhalt erst ab 100.000 € Jahreseinkommen – das Vermögen der Eltern wird aber zuerst verbraucht.</p>
 <p><strong>Unfall:</strong> Die gesetzliche Unfallversicherung deckt nur Arbeit und Arbeitsweg. Privat: Gliedertaxe und Progression.</p>
 <p><strong>Todesfall:</strong> Risikoleben für Familie und Baufinanzierung. Einkommensteuerfrei; Erbschaftsteuer hängt von der Vertragsgestaltung ab – Thema der nächsten Lektionen.</p>` },
@@ -174,7 +174,7 @@ window.F_LEKTIONEN = [
 <li><strong>Erbschaftsteuerversicherung:</strong> Der Erbe versichert den Erblasser und hat Geld für Steuer und Pflichtteile.</li>
 <li>Laufende Rentenversicherung verschenken: Bewertung mit dem Kapitalwert – oft niedrig.</li></ul>
 <p><strong>Vorsorgevollmacht und Patientenverfügung</strong> gehören in jedes Generationengespräch. Das Ehegatten-Notvertretungsrecht gilt nur für Gesundheit und höchstens 6 Monate.</p>
-<p><strong>Aktuell:</strong> Das Bundesverfassungsgericht hat im Oktober 2026 über die Erbschaftsteuer verhandelt. Ein Urteil steht noch aus.</p>` },
+<p><strong>Aktuell:</strong> Das Bundesverfassungsgericht hat im Oktober 2026 in zwei Verfahren über die Erbschaftsteuer verhandelt – auch über die persönlichen Freibeträge. Das Urteil wird 2027 erwartet.</p>` },
 
 { nr:21, datum:'2027-01-03', phase:'Vorbereitung', modul:'Rolle', titel:'Deine Rolle, Regulatorik und Abschlusstest', min:30,
   praxis:{ route:'#/lernen/test/gesamt', label:'Abschlusstest Vorbereitung (30 Fragen, Ziel 80 %)' },
@@ -193,7 +193,7 @@ window.F_LEKTIONEN = [
   impuls:`<p>Heute zählen drei Dinge: <strong>erster Eindruck, Zuhören, gute Fragen.</strong></p>
 <ul><li>Stell dich mit deiner 30-Sekunden-Version vor.</li>
 <li>Frag nach Zielen, Prioritäten und dem Einarbeitungsplan.</li>
-<li>Kläre: Welche Produkte bietet die BBBank ab 2027 zum Altersvorsorgedepot an? Welche Rolle spielen Union Investment und die Württembergische?</li>
+<li>Kläre: Die BBBank bietet das Altersvorsorgedepot von Union Investment an. Welche Rolle hat dann die Württembergische – Absicherung, lebenslange Renten, Generationen oder auch eigene AVD-Produkte?</li>
 <li>Notiere abends unter „Heute gelernt“ drei Erkenntnisse und offene Fragen.</li></ul>
 <p>Heute nur 15 Minuten in der App – der Tag ist voll genug.</p>` },
 
@@ -213,7 +213,7 @@ window.F_LEKTIONEN = [
 <p>Die stärksten Anlässe für dich:</p>
 <ol><li>Baufinanzierung → Risikoleben und BU mit DU-Klausel</li>
 <li>Berufsstart im öffentlichen Dienst → DU-Absicherung und Altersvorsorgedepot</li>
-<li>Riester-Bestand → Beratung ab 2027</li>
+<li>Riester-Bestand → Beratung zu den drei Wegen</li>
 <li>Fälligkeit, Erbe, Abfindung → Sofortrente oder Generationenlösung</li>
 <li>Ruhestandsplanung → Rentenlücke netto und Pflege</li></ol>` },
 

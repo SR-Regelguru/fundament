@@ -29,6 +29,7 @@ window.F_BRIEFING = [
       beratung: 'Für Kunden ändert sich nichts. Für den eigenen Einstieg hilfreich, die neuen Zuständigkeiten zu kennen – genaue Ressortverteilung im internen Organigramm nachsehen.',
       quellen: [ { t: 'cash. – W&W besetzt Vorstandsposten neu (17.12.)', u: 'https://www.cash-online.de/a/ww-besetzt-vorstandsposten-in-holding-leben-und-sach-neu-733723/' }, { t: 'Versicherungswirtschaft heute – Bewegung in der W&W-Chefetage (11.12.)', u: 'https://versicherungswirtschaft-heute.de/unternehmen-und-management/2026-12-11/bewegung-in-ww-chefetage-wieland-und-hogby-gehen-loehr-und-waschkowitz-ruecken-auf/' } ] }
   ],
+  zahlenErledigt: '02.01.2027',
   zahlen: [
     { k: 'bAV-Förderbetrag (§ 100 EStG) ab 2027', vorschlag: 'Zusatz ergänzen: „Einkommensgrenze 3 % der jährl. BBG = 3.186 €/Monat (bisher 2.575 €)“', grund: '§ 100 Abs. 3 Nr. 3 EStG in der Fassung des 2. BRSG gilt ab 01.01.2027' }
   ]

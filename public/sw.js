@@ -1,8 +1,8 @@
 /* Fundament – Service Worker: Netz zuerst, Cache als Rückfall. /api wird nie gecacht. */
-var CACHE = 'fundament-v6';
-var CORE = ['./', 'css/app.css?v=3', 'js/store.js?v=2', 'js/rechner.js?v=2', 'js/app.js?v=4',
-  'data/zahlen.js?v=3', 'data/karten1.js?v=2', 'data/karten2.js?v=1', 'data/karten3.js?v=1',
-  'data/lektionen.js?v=3', 'data/fach1.js?v=2', 'data/fach2.js?v=1', 'data/fach3.js?v=1', 'data/fach4.js?v=2', 'data/fach5.js?v=3', 'data/fach6.js?v=1', 'data/fachx1.js?v=1', 'data/fachx2.js?v=1', 'data/fachx3.js?v=1', 'data/fachx4.js?v=1', 'data/fachx5.js?v=1', 'data/fachx6.js?v=2', 'data/praxis.js?v=4', 'data/wissen.js?v=3', 'data/briefing.js', 'manifest.webmanifest',
+var CACHE = 'fundament-v7';
+var CORE = ['./', 'css/app.css?v=4', 'js/store.js?v=2', 'js/rechner.js?v=3', 'js/app.js?v=5',
+  'data/zahlen.js?v=4', 'data/karten1.js?v=3', 'data/karten2.js?v=2', 'data/karten3.js?v=2',
+  'data/lektionen.js?v=4', 'data/fach1.js?v=3', 'data/fach2.js?v=2', 'data/fach3.js?v=2', 'data/fach4.js?v=3', 'data/fach5.js?v=4', 'data/fach6.js?v=2', 'data/fachx1.js?v=2', 'data/fachx2.js?v=2', 'data/fachx3.js?v=2', 'data/fachx4.js?v=2', 'data/fachx5.js?v=1', 'data/fachx6.js?v=3', 'data/praxis.js?v=5', 'data/wissen.js?v=4', 'data/briefing.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {

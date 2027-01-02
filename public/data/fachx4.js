@@ -29,7 +29,7 @@ window.F_FACHX[17] = [
 
 window.F_FACHX[18] = [
   { t: 'Vertiefung: Pflege zu Hause', h: `
-<p>Die meisten Pflegebedürftigen werden zu Hause versorgt, oft von Angehörigen. Dafür gibt es neben Pflegegeld und Sachleistungen weitere Hilfen: den Entlastungsbetrag für Alltagshilfen, Kurzzeit- und Verhinderungspflege, Tagespflege, Zuschüsse für Wohnungsanpassungen (z. B. barrierefreies Bad) und Pflegehilfsmittel. Pflegende Angehörige können Rentenansprüche erwerben (ab Pflegegrad 2 und zehn Stunden an zwei Tagen pro Woche).</p>
+<p>Die meisten Pflegebedürftigen werden zu Hause versorgt, oft von Angehörigen. Dafür gibt es neben Pflegegeld und Sachleistungen weitere Hilfen: den Entlastungsbetrag für Alltagshilfen (131 € im Monat ab Pflegegrad 2), Kurzzeit- und Verhinderungspflege, Tagespflege, Zuschüsse für Wohnungsanpassungen (z. B. barrierefreies Bad) und Pflegehilfsmittel. Pflegende Angehörige können Rentenansprüche erwerben (ab Pflegegrad 2 und zehn Stunden an zwei Tagen pro Woche) – seit 2027 aber nur noch bis zur eigenen Regelaltersgrenze. Die Verhinderungspflege ist seit 2027 je nach Pflegegrad auf 1.100 bis 3.000 € im Jahr begrenzt.</p>
 <p>Finanziell wird die häusliche Pflege oft unterschätzt: Ein ambulanter Pflegedienst für mehrere Einsätze täglich, Haushaltshilfe und Betreuung können schnell über den Sachleistungsbetrag hinausgehen. Viele Familien organisieren deshalb eine Betreuungskraft im Haushalt – mit Kosten, die das Pflegegeld weit übersteigen.</p>
 <p>Ein privates Pflegetagegeld ist für diese Situation besonders geeignet, weil es frei verwendbar ist: für einen Pflegedienst, für Angehörige als Anerkennung oder für eine Betreuungskraft.</p>` },
   { t: 'Häufige Kundenfragen', h: `

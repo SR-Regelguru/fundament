@@ -7,7 +7,7 @@ window.F_FACH[16] = {
     { t: 'Krankenversicherung der Rentner (KVdR)', h: `
 <p>Wer in der zweiten Hälfte seines Erwerbslebens zu mindestens 90 % gesetzlich versichert war (Pflicht-, freiwillige oder Familienversicherung), wird als Rentner pflichtversichert. Für jedes Kind werden pauschal drei Jahre angerechnet. Die Vorteile sind erheblich: Beiträge fallen nur auf gesetzliche Rente, Versorgungsbezüge (z. B. Betriebsrenten) und Arbeitseinkommen an – nicht auf private Renten, Mieten oder Kapitalerträge.</p>
 <ul><li><strong>Gesetzliche Rente:</strong> halber allgemeiner Beitrag (7,3 %) plus halber Zusatzbeitrag; die andere Hälfte trägt die Rentenversicherung.</li>
-<li><strong>Pflegeversicherung:</strong> voller Beitrag (3,6 %, Kinderlose ab 2027 4,5 %).</li>
+<li><strong>Pflegeversicherung:</strong> voller Beitrag (3,6 %, Kinderlose 4,5 %).</li>
 <li><strong>Betriebsrenten:</strong> voller KV-Beitrag inklusive Zusatzbeitrag nach Abzug des Freibetrags (2027: 206,50 €), PV voll ab Überschreiten der Freigrenze.</li></ul>` },
     { t: 'Freiwillig Versicherte und PKV im Alter', h: `
 <p>Wer die 9/10-Regel nicht erfüllt (z. B. nach längerer Zeit in der PKV oder Selbstständigkeit), ist im Alter freiwillig versichert. Dann zählt die gesamte wirtschaftliche Leistungsfähigkeit: auch private Renten, Mieten und Kapitalerträge bis zur BBG.</p>
@@ -20,13 +20,13 @@ window.F_FACH[16] = {
 <tr><td>Private Rente (Schicht 3)</td><td>Ertragsanteil (mit 67: 17 %)</td></tr>
 <tr><td>Kapitalerträge</td><td>Abgeltungsteuer 25 %, Sparerpauschbetrag</td></tr>
 <tr><td>Leistungen aus Pflegezusatzversicherungen</td><td>steuerfrei</td></tr></tbody></table>
-<p>Abziehbar sind unter anderem die Beiträge zur Kranken- und Pflegeversicherung (Basisabsicherung voll) sowie Pauschbeträge. Ob Steuer anfällt, entscheidet das zu versteuernde Einkommen gegenüber dem Grundfreibetrag (12.348 €; die geplante Anhebung auf 12.564 € für 2027 wurde vertagt).</p>` },
+<p>Abziehbar sind unter anderem die Beiträge zur Kranken- und Pflegeversicherung (Basisabsicherung voll) sowie Pauschbeträge. Ob Steuer anfällt, entscheidet das zu versteuernde Einkommen gegenüber dem Grundfreibetrag (Anfang 2027 weiter 12.348 €; die geplante Anhebung auf 12.564 € wurde vertagt).</p>` },
     { t: 'Rechenbeispiel Nettorente', h: `
 <div class="bsp"><b>Gesetzliche Rente 1.800 € brutto, Rentenbeginn 2027, KVdR, mit Kindern, alleinstehend</b><br>
 Krankenversicherung: (14,6 % + 2,9 %) ÷ 2 = 8,75 % → 157,50 €<br>
 Pflegeversicherung: 3,6 % → 64,80 €<br>
 Zu versteuern: 21.600 × 84,5 % − Pauschbeträge − KV/PV-Beiträge ≈ 15.450 €<br>
-Einkommensteuer (Tarif 2026) ≈ 520 € im Jahr → 43 € im Monat<br>
+Einkommensteuer (Tarif 2026, gilt vorerst weiter) ≈ 520 € im Jahr → 43 € im Monat<br>
 <b>Netto ≈ 1.534 €</b> – rund 15 % weniger als brutto.</div>
 <p>Mit einer zusätzlichen Betriebsrente von 400 € stiege die Steuer spürbar, und auf die Betriebsrente fielen nach dem Freibetrag zusätzlich rund 17,5 % KV und 3,6 % PV an.</p>` },
     { t: 'Fallstricke', h: `
@@ -49,7 +49,8 @@ window.F_FACH[17] = {
     { t: 'Gesetzliche Absicherung bei Krankheit', h: `
 <ul><li><strong>Entgeltfortzahlung:</strong> sechs Wochen volles Gehalt durch den Arbeitgeber.</li>
 <li><strong>Krankengeld:</strong> danach 70 % des Bruttos, höchstens 90 % des Nettos, für dieselbe Krankheit bis zu 78 Wochen innerhalb von drei Jahren. 2027 höchstens 148,75 € brutto am Tag (70 % von 1/30 der BBG). Davon gehen noch Sozialbeiträge ab.</li>
-<li><strong>Nach der Aussteuerung:</strong> Arbeitslosengeld I über die Nahtlosigkeitsregelung, wenn über die Erwerbsminderung noch nicht entschieden ist; danach gegebenenfalls Bürgergeld.</li>
+<li><strong>Neu seit 2027:</strong> Endet das Arbeitsverhältnis während der Krankheit, sinkt das Krankengeld ab dem Folgetag auf 60 % des Nettos, mit Kind auf 67 % (§ 47 Abs. 2a SGB V). Das betrifft auch auslaufende Befristungen und Aufhebungsverträge. Ein Krankentagegeld oder eine BU wird dadurch wichtiger.</li>
+<li><strong>Nach der Aussteuerung:</strong> Arbeitslosengeld I über die Nahtlosigkeitsregelung, wenn über die Erwerbsminderung noch nicht entschieden ist; danach gegebenenfalls Grundsicherungsgeld (bis Juni 2026: Bürgergeld).</li>
 <li><strong>Beamte:</strong> erhalten ihre Besoldung weiter, bis über die Dienstunfähigkeit entschieden ist.</li>
 <li><strong>PKV-Versicherte und Selbstständige:</strong> brauchen ein privates Krankentagegeld.</li></ul>` },
     { t: 'Berufsunfähigkeit: Definition und Ursachen', h: `
@@ -86,13 +87,14 @@ window.F_FACH[18] = {
   min: 14,
   teile: [
     { t: 'Pflegegrade und Leistungen', h: `
-<p>Die Pflegebedürftigkeit wird vom Medizinischen Dienst nach sechs Lebensbereichen begutachtet (Mobilität, kognitive Fähigkeiten, Verhalten, Selbstversorgung, Umgang mit Therapien, Alltagsgestaltung). Aus den Punkten ergibt sich der Pflegegrad 1 bis 5. Mit der Pflegereform (vom Bundesrat am 18.12.2026 gebilligt) erhalten ab 2027 neu in Pflegegrad 1 Eingestufte keinen Entlastungsbetrag mehr; bisherige Fälle behalten ihn bis 30.06.2028.</p>
+<p>Die Pflegebedürftigkeit wird vom Medizinischen Dienst nach sechs Lebensbereichen begutachtet (Mobilität, kognitive Fähigkeiten, Verhalten, Selbstversorgung, Umgang mit Therapien, Alltagsgestaltung). Aus den Punkten ergibt sich der Pflegegrad 1 bis 5. Seit 2027 gelten für neue Anträge höhere Schwellen: Pflegegrad 1 ab 15 Punkten (bisher 12,5), Pflegegrad 2 ab 30 (27), Pflegegrad 3 ab 50 (47,5); Pflegegrad 4 beginnt weiter bei 70, Pflegegrad 5 bei 90. Bestehende Pflegegrade sind geschützt.</p>
+<p>Neu in Pflegegrad 1 Eingestufte erhalten keinen Entlastungsbetrag mehr; wer ihn schon 2026 hatte, behält ihn bis 30.06.2028.</p>
 <table class="tbl"><thead><tr><th>Pflegegrad</th><th>Pflegegeld</th><th>Sachleistung</th><th>Heim</th></tr></thead><tbody>
 <tr><td>2</td><td>347 €</td><td>796 €</td><td>805 €</td></tr>
 <tr><td>3</td><td>599 €</td><td>1.497 €</td><td>1.319 €</td></tr>
 <tr><td>4</td><td>800 €</td><td>1.859 €</td><td>1.855 €</td></tr>
 <tr><td>5</td><td>990 €</td><td>2.299 €</td><td>2.096 €</td></tr></tbody></table>
-<p>Die Beträge gelten 2026 und bleiben 2027 unverändert.</p>` },
+<p>Die Beträge gelten 2027 unverändert. Ab 2028 steigt das Pflegegeld um je 9 € im Monat.</p>` },
     { t: 'Was im Heim selbst zu zahlen ist', h: `
 <p>Der Eigenanteil im Heim besteht aus vier Teilen: dem einrichtungseinheitlichen Eigenanteil für die Pflege, Unterkunft und Verpflegung, Investitionskosten und einer Ausbildungsumlage. Die Pflegekasse senkt nur den Pflegeanteil mit Zuschlägen, die mit der Aufenthaltsdauer steigen: 15 % im ersten Jahr, 30 % im zweiten, 50 % im dritten, 75 % ab dem vierten Jahr. Unterkunft, Verpflegung und Investitionskosten bleiben vollständig beim Bewohner.</p>
 <p>Im Bundesschnitt lag die Belastung im ersten Jahr zum 01.07.2026 bei rund 3.364 € im Monat; in Bayern und Süddeutschland liegen viele Heime darüber.</p>
@@ -180,7 +182,7 @@ window.F_FACH[20] = {
 <tr><td>600.000 €</td><td>15 %</td><td>25 %</td><td>30 %</td></tr>
 <tr><td>6 Mio. €</td><td>19 %</td><td>30 %</td><td>30 %</td></tr></tbody></table>
 <div class="bsp"><b>Beispiele:</b><br>Kind erbt 600.000 €: 200.000 € über dem Freibetrag × 11 % = 22.000 €.<br>Lebensgefährtin erhält 300.000 € aus einer Lebensversicherung: 280.000 € × 30 % = <b>84.000 €</b>.</div>
-<p>Das Bundesverfassungsgericht hat im Oktober 2026 über die Verschonung von Betriebsvermögen verhandelt; ein Urteil wird für 2027 erwartet. Für die persönlichen Freibeträge gilt bis auf Weiteres das bestehende Recht.</p>` },
+<p>Das Bundesverfassungsgericht hat im Oktober 2026 zwei Verfahren verhandelt: den Antrag Bayerns zu Bewertung, persönlichen Freibeträgen und Steuersätzen sowie eine Beschwerde zur Verschonung von Betriebsvermögen. Das Urteil wird 2027 erwartet; bis dahin gilt das bestehende Recht.</p>` },
     { t: 'Lebensversicherung im Erbfall', h: `
 <p>Entscheidend sind drei Rollen: <strong>Versicherungsnehmer</strong> (Vertragspartner, zahlt), <strong>versicherte Person</strong> (deren Tod löst die Leistung aus) und <strong>Bezugsberechtigter</strong> (erhält das Geld).</p>
 <ul><li><strong>VN und versicherte Person identisch, Dritter bezugsberechtigt:</strong> Die Leistung fällt nicht in den Nachlass, ist aber beim Begünstigten erbschaftsteuerpflichtig (§ 3 Abs. 1 Nr. 4 ErbStG).</li>

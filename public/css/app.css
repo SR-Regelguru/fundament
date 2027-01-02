@@ -184,3 +184,5 @@ select.gap{width:auto;max-width:100%;display:inline-block;padding:4px 8px;margin
 select.gap.ok{border-color:var(--ok);background:var(--ok-soft);color:#174a34;font-weight:600}
 select.gap.bad{border-color:var(--bad);background:var(--bad-soft);color:#6d2014}
 .gapsol{color:var(--ok);font-weight:700;font-size:.88rem}
+
+details.neu{background:var(--navy-soft);border-color:#d3deec}
