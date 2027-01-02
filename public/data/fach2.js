@@ -49,7 +49,7 @@ window.F_FACH[7] = {
 <table class="tbl"><thead><tr><th>Person</th><th>Bemessungssatz</th></tr></thead><tbody>
 <tr><td>Aktiver Beamter</td><td>50 %, ab zwei berücksichtigungsfähigen Kindern 70 %</td></tr>
 <tr><td>Versorgungsempfänger</td><td>70 %</td></tr>
-<tr><td>Ehe- oder Lebenspartner</td><td>70 % (nur bis zu einer Einkommensgrenze)</td></tr>
+<tr><td>Ehe- oder Lebenspartner</td><td>70 % (Einkünfte höchstens 22.648 €)</td></tr>
 <tr><td>Kinder</td><td>80 %</td></tr></tbody></table>
 <p>Folge: Beim Wechsel in den Ruhestand oder bei der Geburt des zweiten Kindes muss der PKV-Tarif angepasst werden. Ein guter Anlass, die gesamte Absicherung zu prüfen.</p>` },
     { t: 'Pflege bei Beamten', h: `
@@ -70,7 +70,7 @@ window.F_FACH[7] = {
 <li><strong>Steuer und KV:</strong> Die Zusatzrente ist im Alter grundsätzlich steuerpflichtig und als Versorgungsbezug in der KV und PV beitragspflichtig.</li></ul>
 <p>Die Zusatzversorgung ist ein echter Baustein, aber kein Ersatz für die frühere Gesamtversorgung – viele Kunden überschätzen ihre Höhe. Die jährliche Versicherungsmitteilung zeigt den Stand.</p>` },
     { t: 'Fallstricke', h: `
-<ul><li><strong>Partner-Einkommensgrenze:</strong> Verdient der Ehepartner über der Grenze, ist er nicht beihilfeberechtigt und muss sich selbst versichern.</li>
+<ul><li><strong>Partner-Einkommensgrenze:</strong> Maßgeblich ist der Gesamtbetrag der Einkünfte im zweiten Jahr vor dem Antrag. In Bayern waren es zuletzt 22.648 €; der Bund hat für 2027 auf 23.608 € erhöht, ein neuer bayerischer Wert war Anfang Januar 2027 noch nicht auffindbar. Liegt der Ehepartner darüber, ist er nicht berücksichtigungsfähig und muss sich selbst versichern.</li>
 <li><strong>Kinder fallen aus der Beihilfe:</strong> Mit Ende des Kindergeldanspruchs sinkt der Bemessungssatz des Beamten unter Umständen von 70 auf 50 % – PKV-Tarif anpassen.</li>
 <li><strong>Tarifbeschäftigte mit späterer Verbeamtung:</strong> Die Ansprüche aus Rente und Zusatzversorgung bleiben bestehen, können aber über Ruhensregelungen die Pension mindern.</li></ul>` },
     { t: 'Praxisbezug BBBank', h: `
@@ -109,6 +109,7 @@ window.F_FACH[8] = {
 <li>Bereits gezahlte Abschlusskosten – ein Wechsel kann neue Kosten auslösen.</li>
 <li>Laufzeit bis Rentenbeginn und Risikobereitschaft des Kunden.</li>
 <li>Kinder: Bei vielen Kindern kann die neue Förderung deutlich attraktiver sein.</li>
+<li>Laufende Aktion: Bestandskunden mit UniProfiRente erhalten 150 € Vorsorgebonus, wenn sie ihre Sparrate bis 30.06.2027 erhöhen und im ersten Jahr mindestens 600 € mehr einzahlen als 2026 (Registrierung nötig).</li>
 <li>Beitragshöhe: Wer wenig einzahlt, profitiert von der hohen Förderquote der neuen Grundzulage.</li></ul>` },
     { t: 'Praxisbezug BBBank', h: `
 <p>Bei der BBBank ist Union Investment der Riester-Partner. Jeder Bestandsvertrag ist 2027 ein Gesprächsanlass. Deine Rolle: dem Berater helfen, die drei Wege fair zu vergleichen – und zu zeigen, wo eine Versicherungslösung mit lebenslanger Rente passt.</p>` }

@@ -4,7 +4,7 @@
   var S = window.Store, Z = window.F_ZAHLEN, P = window.F_PRAXIS, W = window.F_WISSEN, RE = window.F_RECHNER;
   var view = document.getElementById('view');
   var START_JOB = '2027-01-04';
-  var VERSION = '1.3.0';
+  var VERSION = '1.3.1';
 
   // ---------- Daten ----------
   var CARDS = (window.F_KARTEN || []).map(function (k) { return { id: k[0], l: k[1], lv: k[2], q: k[3], a: k[4], x: k[5], d: k[6] }; });

@@ -14,6 +14,16 @@ Die Nutzerin der App bereitet sich auf die Stelle als Direktionsbeauftragte der 
 Gesetzliche Rente und Rentenreform · Altersvorsorgedepot, Riester, Frühstart-Rente · bAV und Basisrente · Kranken- und Pflegeversicherung · BU/DU und Absicherung · Steuern (Einkommensteuer, Erbschaft-/Schenkungsteuer) · Beamte und öffentlicher Dienst in Bayern (Besoldung, Versorgung, Beihilfe, Zusatzversorgung) · Württembergische, W&W, Union Investment, BBBank (nur öffentliche Meldungen) · Regulatorik (IDD, Provisionen, EU-Kleinanlegerstrategie).
 Keine Firmen- oder Gewerbekundenthemen, keine Sachversicherungen.
 
+## Offene Beobachtungspunkte (Stand 02.01.2027)
+Jede Woche gezielt prüfen. Sobald es etwas Neues gibt: als Meldung bringen und, wenn eine Zahl betroffen ist, als Vorschlag in `zahlen` aufnehmen.
+- vdek: Eigenanteile im Pflegeheim zum 01.01.2027 (bisher Ø 3.364 €, Stand 01.07.2026)
+- Bayern: Einkommensgrenze für Ehepartner in der Beihilfe 2027 (bisher 22.648 €; Bund 23.608 €)
+- Einkommensteuerreform 2027: Grundfreibetrag und Kindergeld, mögliche Rückwirkung
+- Rentenpaket: Kabinettsbeschluss 2027
+- Bundesverfassungsgericht: Urteil zur Erbschaftsteuer (1 BvF 1/23 und 1 BvR 804/22)
+- Württembergische: veröffentlichte Kosten von ZukunftsGarant, ZukunftsDepot und Standarddepot
+- BBBank: Altersvorsorge-Angebot neben UniVorsorge; Start von UniVorsorge Lite
+
 ## Qualitätsregeln
 - Jede Tatsache mit Quelle belegen; Primärquellen bevorzugen (Ministerien, Bundestag/Bundesrat, DRV, Gesetzesblätter, Unternehmen selbst).
 - Status ehrlich angeben: `beschlossen` (Gesetz verabschiedet/verkündet), `entwurf` (im Verfahren), `vorschlag` (Idee, Kommission, Referentenentwurf), `info` (Markt/Unternehmen).

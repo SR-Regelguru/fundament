@@ -41,7 +41,7 @@ window.F_ZAHLEN = {
         { k: 'Punktschwellen Pflegegrade (neue Anträge)', v: 'PG 1 ab 15 · PG 2 ab 30 · PG 3 ab 50 · PG 4 ab 70 · PG 5 ab 90', alt: 'bis 31.12.2026: PG 1 ab 12,5, PG 2 ab 27, PG 3 ab 47,5; bestehende Pflegegrade sind geschützt', status: 'gilt', q: 'pnog' },
         { k: 'Entlastungsbetrag', v: '131 €/Monat ab Pflegegrad 2', alt: 'Pflegegrad 1 nur noch bis 30.06.2028 und nur, wenn der Anspruch schon 2026 bestand', status: 'gilt', q: 'brat' },
         { k: 'Vollstationär (PG 2–5)', v: '805 / 1.319 / 1.855 / 2.096 €', alt: 'zzgl. Leistungszuschlag 15/30/50/75 %', status: 'gilt', q: 'bmg' },
-        { k: 'Eigenanteil Pflegeheim (Bund, 1. Jahr)', v: 'Ø 3.364 €/Monat', alt: 'Stand 01.07.2026 (vdek) – neuere Auswertung noch nicht eingearbeitet', status: 'gilt', q: 'vdek' }
+        { k: 'Eigenanteil Pflegeheim (Bund, 1. Jahr)', v: 'Ø 3.364 €/Monat', alt: 'Stand 01.07.2026 (vdek), weiterhin der neueste Wert; Zahlen zum 01.01.2027 werden im Laufe des Januars erwartet', status: 'gilt', q: 'vdek' }
       ]
     },
     {
@@ -53,7 +53,7 @@ window.F_ZAHLEN = {
         { k: 'Sonstige Vorsorgeaufwendungen', v: '1.900 € (Arbeitnehmer, Beamte) / 2.800 € (Selbstzahler)', alt: 'Basis-KV/PV immer voll abziehbar', status: 'gilt', q: 'estg' },
         { k: 'Sparer-Pauschbetrag', v: '1.000 € (Paare 2.000 €)', alt: '', status: 'gilt', q: 'estg' },
         { k: 'Abgeltungsteuer', v: '25 % + 5,5 % Soli (+ ggf. KiSt)', alt: 'max. 26,375 % ohne KiSt', status: 'gilt', q: 'estg' },
-        { k: 'Versorgungsfreibetrag (Pension, Beginn 2027)', v: '12,4 %, max. 930 € + Zuschlag 279 €', alt: '§ 19 Abs. 2 EStG; Beginn 2026: 12,8 %, 960 € + 288 €', status: 'gilt', q: 'estg19' },
+        { k: 'Versorgungsfreibetrag (Pension, Beginn 2027)', v: '12,4 %, max. 930 € + Zuschlag 279 €', alt: '§ 19 Abs. 2 EStG; Beginn 2026: 12,8 %, 960 € + 288 €; Beginn 2028: 12,0 %, 900 € + 270 €', status: 'gilt', q: 'estg19' },
         { k: 'bAV steuerfrei 2027 (§ 3 Nr. 63)', v: '8 % BBG = 8.496 €/Jahr (708 €/Monat)', alt: 'Vorjahr: 8.112 €', status: 'gilt', q: 'estg' },
         { k: 'bAV sozialabgabenfrei 2027', v: '4 % BBG = 4.248 €/Jahr (354 €/Monat)', alt: 'Vorjahr: 4.056 €', status: 'gilt', q: 'estg' },
         { k: 'bAV-Förderbetrag (§ 100 EStG)', v: '30 % von max. 1.200 € AG-Beitrag = max. 360 €', alt: 'Einkommensgrenze 3 % der jährl. BBG = 3.186 €/Monat (bisher 2.575 €); bisher max. 960 € / 288 €', status: 'gilt', q: 'p100' }
@@ -77,10 +77,14 @@ window.F_ZAHLEN = {
       werte: [
         { k: 'Anpassung Besoldung und Versorgung Bayern', v: '+2,82 % seit 01.10.2026 · +2,0 % ab 01.09.2027 · +1,0 % ab 01.01.2028', alt: 'Gesetz zur Anpassung der Bezüge 2026/2027/2028 vom 09.11.2026; Versorgungsbezüge steigen entsprechend', status: 'beschlossen', q: 'baybez' },
         { k: 'Ruhegehaltssatz je Dienstjahr', v: '1,79375 %', alt: 'Art. 26 BayBeamtVG', status: 'gilt', q: 'bay' },
-        { k: 'Höchstruhegehaltssatz', v: '71,75 % (nach 40 Jahren)', alt: 'Mindestversorgung 35 %', status: 'gilt', q: 'bay' },
-        { k: 'Versorgungsabschlag', v: '3,6 % je Jahr vorzeitig, max. 10,8 %', alt: 'dauerhaft', status: 'gilt', q: 'bay' },
+        { k: 'Höchstruhegehaltssatz', v: '71,75 % (nach 40 Jahren)', alt: 'Art. 26 Abs. 1 BayBeamtVG', status: 'gilt', q: 'bayvg' },
+        { k: 'Mindestversorgung Bayern', v: '35 % der ruhegehaltfähigen Bezüge', alt: 'oder, wenn günstiger, 66,5 % der Endstufe A 3; erst ab 5 Dienstjahren (außer bei Dienstbeschädigung)', status: 'gilt', q: 'bayvg' },
+        { k: 'Versorgungsabschlag', v: '3,6 % je Jahr vorzeitig, max. 10,8 %', alt: 'dauerhaft; entfällt ab 64 mit 45 Dienstjahren (40 bei Dienstunfähigkeit oder Schwerbehinderung)', status: 'gilt', q: 'bayvg' },
+        { k: 'Versorgungsaufschlag Bayern', v: '3,6 % je vollem Jahr über der Altersgrenze', alt: 'Art. 26 Abs. 4 BayBeamtVG', status: 'gilt', q: 'bayvg' },
         { k: 'Altersgrenze / Antragsruhestand', v: '67 / auf Antrag ab 64 (schwerbehindert ab 60)', alt: 'Art. 62, 64 BayBG', status: 'gilt', q: 'bay' },
-        { k: 'Beihilfe Bayern', v: 'aktiv 50 %, ab 2 Kindern 70 %, Pension 70 %, Partner 70 %, Kinder 80 %', alt: 'Bayerische Beihilfeverordnung', status: 'gilt', q: 'bay' },
+        { k: 'Beihilfe Bayern', v: 'aktiv 50 %, ab 2 Kindern 70 %, Pension 70 %, Partner 70 %, Kinder 80 %', alt: 'Art. 96 BayBG; in Elternzeit 70 %; keine pauschale Beihilfe', status: 'gilt', q: 'baybg' },
+        { k: 'Beihilfe: Einkommensgrenze für Ehepartner', v: '22.648 € Gesamtbetrag der Einkünfte (Bayern)', alt: 'maßgeblich ist das zweite Jahr vor dem Antrag; der Bund hat zum 01.01.2027 auf 23.608 € erhöht – ein neuer Wert für Bayern war am 02.01.2027 nicht auffindbar, vor Gesprächen prüfen', status: 'gilt', q: 'lff' },
+        { k: 'PKV-Beiträge in Beihilfetarifen 2027', v: 'im Schnitt +11,4 % bei betroffenen Tarifen', alt: 'vorläufige Angabe des PKV-Verbands zum 01.01.2027; übrige Tarife +15,3 %. Insgesamt sind rund 53 % der Privatversicherten betroffen', status: 'gilt', q: 'pkv' },
         { k: 'Zusatzversorgung (VBL/BVK)', v: 'Punktemodell: Messbetrag 4 € je Versorgungspunkt', alt: 'fiktive Beitragsleistung 4 % des Entgelts', status: 'gilt', q: 'bvk' }
       ]
     },
@@ -101,6 +105,7 @@ window.F_ZAHLEN = {
         { k: 'Mindestlohn 2027', v: '14,60 €/Stunde', alt: 'Vorjahr: 13,90 €', status: 'gilt', q: 'mlv' },
         { k: 'Minijob-Grenze 2027', v: '633 €/Monat', alt: 'Midijob: 633,01 € bis 2.000 €; Vorjahr: 603 €', status: 'gilt', q: 'mlv' },
         { k: 'Krankengeld', v: '70 % brutto, max. 90 % netto, bis 78 Wochen', alt: 'max. 148,75 € brutto am Tag; endet der Job während der Krankheit: nur noch 60 % des Nettos (mit Kind 67 %)', status: 'gilt', q: 'krg' },
+        { k: 'Höchstrechnungszins für Neuverträge', v: '1,0 %', alt: '§ 2 DeckRV; seit 2025, 2027 unverändert (Empfehlung der Aktuarvereinigung)', status: 'gilt', q: 'deckrv' },
         { k: 'Weiterbildungspflicht (IDD)', v: '15 Stunden pro Jahr', alt: 'für Vermittler und Beratende', status: 'gilt', q: 'gewo' }
       ]
     }
@@ -134,6 +139,11 @@ window.F_ZAHLEN = {
     p100: { t: 'Haufe – bAV-Förderbetrag ab 2027', u: 'https://www.haufe.de/id/beitrag/jahreswechsel-20262027-lohnsteuerliche-aenderungen-21-erhoehung-bav-foerderbetrag-HI17368678.html' },
     bmffs: { t: 'BMF – Die Frühstartrente', u: 'https://www.bundesfinanzministerium.de/neue-altersvorsorge/fruehstartrente/start.html' },
     estg19: { t: '§ 19 EStG', u: 'https://www.gesetze-im-internet.de/estg/__19.html' },
+    bayvg: { t: 'Art. 26 BayBeamtVG', u: 'https://www.gesetze-bayern.de/Content/Document/BayBeamtVG-26' },
+    baybg: { t: 'Art. 96 BayBG', u: 'https://www.gesetze-bayern.de/Content/Document/BayBG-96' },
+    lff: { t: 'Landesamt für Finanzen – Beihilfeantrag; BVA für den Bund', u: 'https://www.bva.bund.de/DE/Services/Bundesbedienstete/Gesundheit-Vorsorge/Beihilfe/_documents/Einkommensgrenze_2025.html' },
+    pkv: { t: 'PKV-Verband, Auswertung zum 01.01.2027 (Überblick)', u: 'https://kvoptimal.de/blog/beitragsanpassung/pkv-beitragserhoehung-2027/' },
+    deckrv: { t: '§ 2 Deckungsrückstellungsverordnung', u: 'https://www.gesetze-im-internet.de/deckrv_2016/__2.html' },
     gewo: { t: '§ 34d Abs. 9 GewO', u: 'https://www.gesetze-im-internet.de/gewo/__34d.html' },
     baybez: { t: 'GVBl. Bayern 2026 S. 642 – Anpassung der Bezüge 2026/2027/2028', u: 'https://www.verkuendung-bayern.de/gvbl/2026-642/' }
   }

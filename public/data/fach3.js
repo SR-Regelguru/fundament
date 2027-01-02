@@ -61,12 +61,13 @@ Der Unterschied zwischen 0,3 und 1,5 % beträgt fast 38.000 € – mehr als die
 <ul><li><strong>Basis</strong> als Standarddepot (Effektivkosten laut Union rund 0,65 %)</li>
 <li><strong>Pro</strong> ohne Garantie mit aktivem Management (rund 1,50 % laut Auskunft an Vergleichsportale)</li>
 <li><strong>Garantie</strong> mit 100 % Beitragsgarantie (rund 1,50 %)</li></ul>
-<p>Werte sind Stand Anfang Januar 2027 und vor jedem Gespräch im aktuellen Basisinformationsblatt zu prüfen. Zum Start zahlt Union einmalig 150 € Vorsorgebonus bei Abschluss bis 30.06.2027; Voraussetzung sind unter anderem ein Sparplan, eine Registrierung und eine Mindestsparleistung im ersten Jahr (laut Berichten 600 €).</p>` },
+<p>Werte sind Stand Anfang Januar 2027 und vor jedem Gespräch im aktuellen Basisinformationsblatt zu prüfen. Zum Start zahlt Union einmalig 150 € Vorsorgebonus bei Abschluss bis 30.06.2027; Voraussetzung sind mindestens 600 € aus regelmäßigen Lastschriften in den ersten zwölf Monaten (Einmalzahlungen zählen nicht) und eine Registrierung mit dem Code aus einem Anschreiben. Gutgeschrieben wird der Bonus im Oktober 2028, Zulagen gibt es darauf nicht.</p>` },
     { t: 'Die Württembergische im Überblick', h: `
-<ul><li><strong>ZukunftsGarant:</strong> Garantieprodukt mit 80 oder 100 %, Kombination aus Sicherungsguthaben, Wertsicherungsfonds und Fonds; Beiträge von 120 bis 6.840 € im Jahr; Ablaufmanagement und lebenslange Rente mit wählbarer Rentengarantiezeit.</li>
-<li><strong>ZukunftsDepot:</strong> ohne Garantie, große Fondsauswahl, bis zu zehn Fonds gleichzeitig.</li>
+<ul><li><strong>ZukunftsGarant:</strong> Garantieprodukt mit 80 %, je nach Laufzeit auch 100 %, Kombination aus Sicherungsguthaben, Wertsicherungsfonds und Fonds; Beiträge von 120 bis 6.840 € im Jahr; Ablaufmanagement und lebenslange Rente mit wählbarer Rentengarantiezeit.</li>
+<li><strong>ZukunftsDepot:</strong> ohne Garantie, über 60 Fonds (nur Risikostufen 1 bis 5), bis zu zehn gleichzeitig; mindestens sechs Jahre bis zum Rentenbeginn.</li>
 <li><strong>Standarddepot:</strong> online, zwei ETFs (Welt-Aktien und Geldmarkt), ab 10 € im Monat.</li>
 <li>Riester-Übertragungen in die neuen Verträge ohne eigene Gebühren der Württembergischen.</li></ul>
+<p><strong>Kosten:</strong> Die Website der Württembergischen nennt keine. FONDS professionell (Stand 16.12.2026) gibt für das Standarddepot höchstens 0,45 % und für das ZukunftsDepot Gesamtkosten von höchstens 3,0 % pro Jahr an. Das sind Obergrenzen, keine Effektivkosten – für einen fairen Vergleich die Produktinformationsblätter heranziehen.</p>
 <p>Für 2027 hat die Württembergische Leben die Gesamtverzinsung im Sicherungsvermögen auf durchschnittlich 3,66 % angehoben.</p>` },
     { t: 'Fair positionieren', h: `
 <ul><li><strong>Rollen kennen:</strong> Union Investment gehört zur genossenschaftlichen FinanzGruppe. Die Württembergische (W&amp;W) ist Kooperationspartner der BBBank, aber kein Verbundunternehmen – der Versicherer der FinanzGruppe ist die R+V. Trotzdem nicht gegeneinander ausspielen.</li>
@@ -124,7 +125,7 @@ window.F_FACH[14] = {
   min: 13,
   teile: [
     { t: 'Produkte der Schicht 3', h: `
-<ul><li><strong>Klassische Rentenversicherung:</strong> garantierter Rechnungszins plus Überschüsse aus dem Sicherungsvermögen. Für Neuverträge liegt der Höchstrechnungszins seit 2025 bei 1,0 %.</li>
+<ul><li><strong>Klassische Rentenversicherung:</strong> garantierter Rechnungszins plus Überschüsse aus dem Sicherungsvermögen. Für Neuverträge liegt der Höchstrechnungszins seit 2025 bei 1,0 %, auch 2027.</li>
 <li><strong>Fondsgebundene Rentenversicherung:</strong> Anlage in Fonds, Chancen am Kapitalmarkt, ohne oder mit Garantie.</li>
 <li><strong>Hybridprodukte:</strong> Mischung aus Sicherungsvermögen, Wertsicherungsfonds und Fonds (z. B. Genius Vorsorge der Württembergischen mit wählbarem Garantieniveau).</li>
 <li><strong>Sofortrente:</strong> Einmalbeitrag, Rente beginnt sofort – ideal für Kapital zum Ruhestand.</li>
